@@ -78,6 +78,30 @@
   }
 
   /* ---------------------------------------------------------
+     2b) Tasarım değiştirici (klasik / editoryal)
+  --------------------------------------------------------- */
+  var designToggle = document.getElementById('design-toggle');
+
+  function applyDesign(design) {
+    if (design === 'alt') doc.setAttribute('data-design', 'alt');
+    else doc.removeAttribute('data-design');
+    if (designToggle) {
+      designToggle.setAttribute('aria-pressed', String(design === 'alt'));
+    }
+    try {
+      if (design === 'alt') localStorage.setItem('ms-design', 'alt');
+      else localStorage.removeItem('ms-design');
+    } catch (e) { /* yoksay */ }
+    drawGraphStatic(); /* tasarım değişince graf rengini yenile */
+  }
+
+  if (designToggle) {
+    designToggle.addEventListener('click', function () {
+      applyDesign(doc.getAttribute('data-design') === 'alt' ? 'classic' : 'alt');
+    });
+  }
+
+  /* ---------------------------------------------------------
      3) Üst menü: kaydırma durumu, aktif bağlantı, mobil menü
   --------------------------------------------------------- */
   var header = document.getElementById('site-header');
@@ -160,36 +184,7 @@
   revealEls.forEach(function (el) { revealObserver.observe(el); });
 
   /* ---------------------------------------------------------
-     5) İstatistik sayaçları
-  --------------------------------------------------------- */
-  function animateCount(el) {
-    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
-    if (reduceMotion) { el.textContent = String(target); return; }
-    var duration = 1400;
-    var start = null;
-    function step(ts) {
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / duration, 1);
-      var eased = 1 - Math.pow(1 - p, 3); /* easeOutCubic */
-      el.textContent = String(Math.round(eased * target));
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  var countObserver = new IntersectionObserver(function (entries, observer) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        animateCount(entry.target);
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.6 });
-
-  document.querySelectorAll('.stat-number').forEach(function (el) { countObserver.observe(el); });
-
-  /* ---------------------------------------------------------
-     6) Hero: graf ağı canvas animasyonu (tematik: graf teorisi)
+     5) Hero: graf ağı canvas animasyonu (tematik: graf teorisi)
   --------------------------------------------------------- */
   var canvas = document.getElementById('graph-canvas');
   var ctx = canvas ? canvas.getContext('2d') : null;
@@ -199,6 +194,13 @@
 
   function graphColors() {
     var dark = doc.getAttribute('data-theme') === 'dark';
+    var alt = doc.getAttribute('data-design') === 'alt';
+    if (alt) {
+      return {
+        node: dark ? 'rgba(224, 120, 86, 0.7)' : 'rgba(155, 34, 38, 0.45)',
+        edge: dark ? 'rgba(236, 229, 214, 0.08)' : 'rgba(43, 38, 32, 0.08)'
+      };
+    }
     return {
       node: dark ? 'rgba(217, 166, 46, 0.75)' : 'rgba(150, 112, 10, 0.55)',
       edge: dark ? 'rgba(207, 224, 242, 0.10)' : 'rgba(22, 50, 79, 0.10)'
@@ -320,12 +322,13 @@
   });
 
   /* ---------------------------------------------------------
-     7) Başlatma
+     6) Başlatma
   --------------------------------------------------------- */
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   applyTheme(doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  applyDesign(doc.getAttribute('data-design') === 'alt' ? 'alt' : 'classic');
   applyLang(currentLang());
   initGraph();
 })();

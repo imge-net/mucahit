@@ -14,9 +14,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style-alt.css">
 
   <script type="application/ld+json">
   {
@@ -51,6 +52,8 @@
         var l = localStorage.getItem('ms-lang');
         if (!l) l = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
         document.documentElement.setAttribute('lang', l);
+        var d = localStorage.getItem('ms-design');
+        if (d === 'alt') document.documentElement.setAttribute('data-design', 'alt');
       } catch (e) { /* yoksay */ }
     })();
   </script>
@@ -84,6 +87,9 @@
           <button type="button" id="lang-tr" aria-pressed="true">TR</button>
           <button type="button" id="lang-en" aria-pressed="false">EN</button>
         </div>
+        <button type="button" class="icon-btn" id="design-toggle" aria-label="Tasarımı değiştir" title="Alternatif tasarımı dene" data-tr-aria="Tasarımı değiştir" data-en-aria="Switch design">
+          <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+        </button>
         <button type="button" class="icon-btn" id="theme-toggle" aria-label="Tema değiştir">
           <i class="fa-solid fa-moon" aria-hidden="true"></i>
         </button>
@@ -146,38 +152,6 @@
             <span data-tr="Malatya, Türkiye" data-en="Malatya, Türkiye">Malatya, Türkiye</span>
           </figcaption>
         </figure>
-      </div>
-    </section>
-
-    <!-- ======================= İSTATİSTİKLER ======================= -->
-    <section class="stats" id="stats" aria-label="Akademik göstergeler">
-      <div class="container stats-grid">
-        <div class="stat-card reveal">
-          <span class="stat-number" data-count="9">0</span>
-          <span class="stat-label" data-tr="Makaleler" data-en="Journal Articles">Makaleler</span>
-        </div>
-        <div class="stat-card reveal">
-          <span class="stat-number" data-count="6">0</span>
-          <span class="stat-label" data-tr="Bildiriler" data-en="Conference Papers">Bildiriler</span>
-        </div>
-        <div class="stat-card reveal">
-          <span class="stat-number" data-count="4">0</span>
-          <span class="stat-label" data-tr="Projeler" data-en="Projects">Projeler</span>
-        </div>
-        <div class="stat-card reveal">
-          <span class="stat-number" data-count="104">0</span>
-          <span class="stat-label" data-tr="Atıflar" data-en="Citations">Atıflar</span>
-        </div>
-        <div class="stat-card reveal">
-          <span class="stat-number" data-count="5">0</span>
-          <span class="stat-label" data-tr="h-indeks · Scholar" data-en="h-index · Scholar">h-indeks · Scholar</span>
-        </div>
-        <div class="stat-card reveal">
-          <span class="stat-number" data-count="4">0</span>
-          <span class="stat-label"
-               data-tr="h-indeks · Scopus &amp; WoS"
-               data-en="h-index · Scopus &amp; WoS">h-indeks · Scopus &amp; WoS</span>
-        </div>
       </div>
     </section>
 

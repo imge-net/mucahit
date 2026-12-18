@@ -1,0 +1,478 @@
+/* ============================================================
+   Alternatif Tasarım — "Editoryal"
+   Sıcak kâğıt tonları, koyu mürekkep, bordo vurgu.
+   Köşeler keskin, gölgeler yok; hairline çizgiler ve
+   tipografi odaklı, akademik-dergi estetiği.
+   Tüm kurallar html[data-design="alt"] altında kalır.
+   ============================================================ */
+
+/* ---------- Tasarım Değişkenleri ---------- */
+html[data-design="alt"] {
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --accent: #9b2226;
+  --accent-strong: #7f1d20;
+  --accent-soft: rgba(155, 34, 38, 0.09);
+  --primary: #2b2620;
+  --primary-soft: rgba(43, 38, 32, 0.07);
+
+  --bg: #f6f2e9;
+  --bg-alt: #efe9dc;
+  --surface: #fbf8f1;
+  --surface-2: #f3eee2;
+  --text: #211d18;
+  --text-muted: #6b6355;
+  --border: rgba(33, 29, 24, 0.16);
+  --border-strong: rgba(33, 29, 24, 0.34);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+
+  --radius: 3px;
+  --radius-sm: 3px;
+}
+
+html[data-design="alt"][data-theme="dark"] {
+  --accent: #e07856;
+  --accent-strong: #eb9678;
+  --accent-soft: rgba(224, 120, 86, 0.13);
+  --primary: #e8e0d0;
+  --primary-soft: rgba(232, 224, 208, 0.08);
+
+  --bg: #17140f;
+  --bg-alt: #1d1913;
+  --surface: #211c15;
+  --surface-2: #262019;
+  --text: #ece5d6;
+  --text-muted: #a89d89;
+  --border: rgba(236, 229, 214, 0.14);
+  --border-strong: rgba(236, 229, 214, 0.3);
+}
+
+/* ---------- Tipografi ---------- */
+html[data-design="alt"] h1,
+html[data-design="alt"] h2,
+html[data-design="alt"] h3,
+html[data-design="alt"] h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+html[data-design="alt"] body {
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+html[data-design="alt"] ::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ---------- Üst Menü ---------- */
+html[data-design="alt"] .site-header {
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: saturate(1.1) blur(8px);
+  -webkit-backdrop-filter: saturate(1.1) blur(8px);
+}
+
+html[data-design="alt"] .site-header.scrolled {
+  border-bottom: 1px solid var(--border-strong);
+  box-shadow: none;
+}
+
+html[data-design="alt"] .brand-mark {
+  border-radius: 2px;
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: none;
+}
+
+html[data-design="alt"] .brand-text {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+html[data-design="alt"] .brand-dot { color: var(--accent); }
+
+html[data-design="alt"] .main-nav a {
+  border-radius: 2px;
+  text-transform: uppercase;
+  font-size: .76rem;
+  letter-spacing: .09em;
+  font-weight: 600;
+}
+
+html[data-design="alt"] .main-nav a:hover {
+  background: var(--primary-soft);
+}
+
+html[data-design="alt"] .main-nav a.active {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+html[data-design="alt"] .lang-switch,
+html[data-design="alt"] .icon-btn {
+  border-radius: 2px;
+}
+
+html[data-design="alt"] .lang-switch button {
+  letter-spacing: .08em;
+}
+
+html[data-design="alt"] .lang-switch button[aria-pressed="true"],
+html[data-design="alt"] .icon-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+html[data-design="alt"] .icon-btn:active { transform: none; }
+
+/* ---------- Hero ---------- */
+html[data-design="alt"] .hero {
+  background:
+    repeating-linear-gradient(to right, var(--primary-soft) 0 1px, transparent 1px 56px),
+    repeating-linear-gradient(to bottom, var(--primary-soft) 0 1px, transparent 1px 56px),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: clamp(3.5rem, 9vh, 6.5rem) 0 clamp(3rem, 7vh, 5rem);
+}
+
+html[data-design="alt"] #graph-canvas { opacity: .3; }
+
+html[data-design="alt"] .hero-kicker {
+  border-radius: 2px;
+  border: 1px solid var(--border-strong);
+  box-shadow: none;
+  letter-spacing: .12em;
+}
+
+html[data-design="alt"] .hero-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+html[data-design="alt"] .hero-title::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 4px;
+  background: var(--accent);
+  margin-top: 1rem;
+}
+
+html[data-design="alt"] .hero-affiliation {
+  margin-top: 1rem;
+  font-size: .86rem;
+  color: var(--text-muted);
+}
+
+html[data-design="alt"] .hero-desc {
+  font-size: 1.08rem;
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+/* Butonlar: keskin, düz */
+html[data-design="alt"] .btn {
+  border-radius: 2px;
+  letter-spacing: .04em;
+}
+
+html[data-design="alt"] .btn:hover { transform: none; }
+html[data-design="alt"] .btn:active { transform: none; }
+
+html[data-design="alt"] .btn-primary {
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: none;
+  border-color: var(--text);
+}
+
+html[data-design="alt"] .btn-primary:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  box-shadow: none;
+}
+
+html[data-design="alt"] .btn-ghost {
+  background: transparent;
+  border-color: var(--border-strong);
+  box-shadow: none;
+}
+
+html[data-design="alt"] .btn-ghost:hover {
+  background: var(--primary-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+html[data-design="alt"] .profile-pills a {
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+html[data-design="alt"] .profile-pills a:hover {
+  transform: none;
+  background: var(--accent-soft);
+}
+
+html[data-design="alt"] .hero-social a {
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+html[data-design="alt"] .hero-social a:hover {
+  transform: none;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Portre: kâğıda yapıştırılmış çerçeve */
+html[data-design="alt"] .hero-portrait img {
+  border-radius: 2px;
+  border: 1px solid var(--text);
+  box-shadow: 10px 10px 0 0 var(--accent-soft), 10px 10px 0 1px var(--border-strong);
+  animation: none;
+  filter: saturate(.92) contrast(1.02);
+}
+
+html[data-design="alt"] .portrait-ring { display: none; }
+
+html[data-design="alt"] .portrait-caption {
+  border-radius: 2px;
+  border: 1px solid var(--text);
+  box-shadow: 4px 4px 0 0 var(--accent-soft);
+}
+
+/* ---------- Bölüm Yapısı ---------- */
+html[data-design="alt"] .section-alt {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+html[data-design="alt"] .kicker {
+  letter-spacing: .18em;
+  color: var(--accent);
+}
+
+html[data-design="alt"] .kicker::before {
+  content: "— ";
+  color: var(--border-strong);
+}
+
+html[data-design="alt"] .section-head h2 {
+  font-weight: 600;
+  font-size: clamp(1.8rem, 3.8vw, 2.6rem);
+}
+
+/* ---------- Hakkımda ---------- */
+html[data-design="alt"] .about-text p:first-of-type::first-letter {
+  font-family: var(--font-display);
+  color: var(--accent);
+}
+
+html[data-design="alt"] .about-text p:first-of-type::first-line {
+  font-variant: small-caps;
+  letter-spacing: .02em;
+}
+
+html[data-design="alt"] .info-card,
+html[data-design="alt"] .feature-card,
+html[data-design="alt"] .project-card,
+html[data-design="alt"] .thesis-card,
+html[data-design="alt"] .contact-card,
+html[data-design="alt"] .skill-group {
+  border-radius: 3px;
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+
+html[data-design="alt"] .info-card:hover,
+html[data-design="alt"] .feature-card:hover,
+html[data-design="alt"] .project-card:hover,
+html[data-design="alt"] .thesis-card:hover {
+  transform: translate(-3px, -3px);
+  border-color: var(--text);
+  box-shadow: 5px 5px 0 0 var(--accent-soft);
+}
+
+html[data-design="alt"] .info-card:hover {
+  transform: translateX(3px);
+}
+
+html[data-design="alt"] a.contact-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 5px 5px 0 0 var(--accent-soft);
+  border-color: var(--text);
+}
+
+html[data-design="alt"] .feature-icon,
+html[data-design="alt"] .info-icon,
+html[data-design="alt"] .contact-icon {
+  border-radius: 2px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* ---------- Yayınlar: editoryal liste ---------- */
+html[data-design="alt"] .pub-item {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  padding: 1.1rem .4rem;
+  margin-bottom: 0;
+}
+
+html[data-design="alt"] .pub-item:hover {
+  transform: none;
+  border-color: var(--accent);
+  box-shadow: none;
+  background: var(--accent-soft);
+}
+
+html[data-design="alt"] .pub-year span {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+}
+
+html[data-design="alt"] .pub-year::after {
+  background: linear-gradient(to right, var(--border-strong), transparent);
+}
+
+html[data-design="alt"] .pub-body h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.06rem;
+}
+
+html[data-design="alt"] .pub-body h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html[data-design="alt"] .pub-badge,
+html[data-design="alt"] .thesis-type,
+html[data-design="alt"] .pub-cites,
+html[data-design="alt"] .chip {
+  border-radius: 2px;
+}
+
+html[data-design="alt"] .badge-article {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+html[data-design="alt"] .badge-conf {
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+}
+
+html[data-design="alt"] [data-theme="dark"] .badge-conf { color: var(--text-muted); }
+
+html[data-design="alt"] .badge-thesis {
+  background: transparent;
+  border: 1px solid #1f7a37;
+  color: #1f7a37;
+}
+
+html[data-design="alt"] [data-theme="dark"] .badge-thesis {
+  border-color: #57c477;
+  color: #57c477;
+}
+
+html[data-design="alt"] .pub-jcr { border-radius: 2px; }
+
+/* ---------- Zaman Çizelgesi ---------- */
+html[data-design="alt"] .timeline-marker {
+  border-radius: 2px;
+  border-color: var(--text);
+  color: var(--accent);
+  box-shadow: none;
+}
+
+html[data-design="alt"] .timeline-item:hover .timeline-marker {
+  transform: none;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  box-shadow: none;
+}
+
+html[data-design="alt"] .timeline::before {
+  background: linear-gradient(to bottom, var(--accent), var(--border));
+}
+
+html[data-design="alt"] .timeline-content {
+  border-radius: 3px;
+  box-shadow: none;
+}
+
+html[data-design="alt"] .timeline-item:hover .timeline-content {
+  transform: translate(-3px, -3px);
+  border-color: var(--text);
+  box-shadow: 5px 5px 0 0 var(--accent-soft);
+}
+
+/* ---------- Projeler & Çipler ---------- */
+html[data-design="alt"] .chip:hover { border-color: var(--border-strong); }
+
+html[data-design="alt"] .chip-lg {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- Footer ---------- */
+html[data-design="alt"] .site-footer {
+  border-top: 1px solid var(--border-strong);
+}
+
+html[data-design="alt"] .footer-social a {
+  border-radius: 2px;
+}
+
+html[data-design="alt"] .footer-social a:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+html[data-design="alt"] .to-top {
+  border-radius: 2px;
+  box-shadow: none;
+  border: 1px solid var(--text);
+  background: var(--surface);
+}
+
+html[data-design="alt"] .to-top:hover {
+  transform: none;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* ---------- Linkler ---------- */
+html[data-design="alt"] a { color: var(--accent); }
+html[data-design="alt"] a:hover { color: var(--accent-strong); }
+
+html[data-design="alt"] .card-link {
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 1px;
+  align-self: flex-start;
+}
+
+html[data-design="alt"] .card-link:hover {
+  border-bottom-color: var(--accent);
+}

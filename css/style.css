@@ -715,6 +715,29 @@ p { margin: 0 0 1em; }
 }
 .pub-cites i { font-size: .6rem; }
 
+.pub-jcr {
+  display: inline-flex;
+  align-items: center;
+  margin-left: .5rem;
+  padding: .1rem .55rem;
+  border-radius: 6px;
+  border: 1px solid rgba(37, 99, 235, .35);
+  background: rgba(37, 99, 235, .1);
+  color: #1d4ed8;
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  white-space: nowrap;
+  cursor: help;
+  vertical-align: 1px;
+}
+[data-theme="dark"] .pub-jcr {
+  border-color: rgba(96, 165, 250, .4);
+  background: rgba(96, 165, 250, .12);
+  color: #93c5fd;
+}
+
 /* ---------- Zaman Çizelgesi ---------- */
 .timeline {
   position: relative;

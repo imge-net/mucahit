@@ -78,30 +78,6 @@
   }
 
   /* ---------------------------------------------------------
-     2b) Tasarım değiştirici (klasik / editoryal)
-  --------------------------------------------------------- */
-  var designToggle = document.getElementById('design-toggle');
-
-  function applyDesign(design) {
-    if (design === 'alt') doc.setAttribute('data-design', 'alt');
-    else doc.removeAttribute('data-design');
-    if (designToggle) {
-      designToggle.setAttribute('aria-pressed', String(design === 'alt'));
-    }
-    try {
-      if (design === 'alt') localStorage.setItem('ms-design', 'alt');
-      else localStorage.removeItem('ms-design');
-    } catch (e) { /* yoksay */ }
-    drawGraphStatic(); /* tasarım değişince graf rengini yenile */
-  }
-
-  if (designToggle) {
-    designToggle.addEventListener('click', function () {
-      applyDesign(doc.getAttribute('data-design') === 'alt' ? 'classic' : 'alt');
-    });
-  }
-
-  /* ---------------------------------------------------------
      3) Üst menü: kaydırma durumu, aktif bağlantı, mobil menü
   --------------------------------------------------------- */
   var header = document.getElementById('site-header');
@@ -194,13 +170,6 @@
 
   function graphColors() {
     var dark = doc.getAttribute('data-theme') === 'dark';
-    var alt = doc.getAttribute('data-design') === 'alt';
-    if (alt) {
-      return {
-        node: dark ? 'rgba(224, 120, 86, 0.7)' : 'rgba(155, 34, 38, 0.45)',
-        edge: dark ? 'rgba(236, 229, 214, 0.08)' : 'rgba(43, 38, 32, 0.08)'
-      };
-    }
     return {
       node: dark ? 'rgba(217, 166, 46, 0.75)' : 'rgba(150, 112, 10, 0.55)',
       edge: dark ? 'rgba(207, 224, 242, 0.10)' : 'rgba(22, 50, 79, 0.10)'
@@ -328,7 +297,6 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   applyTheme(doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
-  applyDesign(doc.getAttribute('data-design') === 'alt' ? 'alt' : 'classic');
   applyLang(currentLang());
   initGraph();
 })();

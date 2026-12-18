@@ -14,10 +14,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/style-alt.css">
 
   <script type="application/ld+json">
   {
@@ -52,8 +51,6 @@
         var l = localStorage.getItem('ms-lang');
         if (!l) l = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
         document.documentElement.setAttribute('lang', l);
-        var d = localStorage.getItem('ms-design');
-        if (d === 'alt') document.documentElement.setAttribute('data-design', 'alt');
       } catch (e) { /* yoksay */ }
     })();
   </script>
@@ -87,9 +84,6 @@
           <button type="button" id="lang-tr" aria-pressed="true">TR</button>
           <button type="button" id="lang-en" aria-pressed="false">EN</button>
         </div>
-        <button type="button" class="icon-btn" id="design-toggle" aria-label="Tasarımı değiştir" title="Alternatif tasarımı dene" data-tr-aria="Tasarımı değiştir" data-en-aria="Switch design">
-          <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
-        </button>
         <button type="button" class="icon-btn" id="theme-toggle" aria-label="Tema değiştir">
           <i class="fa-solid fa-moon" aria-hidden="true"></i>
         </button>

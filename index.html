@@ -1,716 +1,741 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Mucahit Soylu</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="" />
-	<meta name="keywords" content="" />
-	<meta name="author" content="" />
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Mücahit Soylu — İnönü Üniversitesi</title>
+  <meta name="description" content="Dr. Öğretim Üyesi Mücahit Soylu — İnönü Üniversitesi, Yazılım Mühendisliği. Graf teorisi, geometrik derin öğrenme ve siber güvenlik araştırmaları.">
+  <meta name="author" content="Mücahit Soylu">
+  <meta property="og:title" content="Dr. Mücahit Soylu — İnönü Üniversitesi">
+  <meta property="og:description" content="Graf teorisi, geometrik derin öğrenme, siber güvenlik ve kurumsal yazılım geliştirme.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="images/avatar.png">
+  <link rel="icon" href="images/avatar.png" type="image/png">
 
-	<link rel="icon" href="images/2.jpg" type="image/jpg"> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 
-	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
-	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mücahit Soylu",
+    "jobTitle": "Dr. Öğretim Üyesi / Assistant Professor",
+    "email": "mailto:mucahit@inonu.edu.tr",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "İnönü Üniversitesi",
+      "department": "Yazılım Mühendisliği"
+    },
+    "sameAs": [
+      "https://orcid.org/0000-0002-4114-1390",
+      "https://scholar.google.com/citations?user=ifl37bMAAAAJ",
+      "https://www.scopus.com/authid/detail.uri?authorId=58316107100",
+      "https://www.webofscience.com/wos/author/record/3050431",
+      "https://github.com/imge-net",
+      "https://www.linkedin.com/in/imge-net"
+    ]
+  }
+  </script>
 
+  <script>
+    /* Tema ve dil tercihini ilk boyamadan önce uygula (flash'ı önler) */
+    (function () {
+      try {
+        var t = localStorage.getItem('ms-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+        var l = localStorage.getItem('ms-lang');
+        if (!l) l = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+        document.documentElement.setAttribute('lang', l);
+      } catch (e) { /* yoksay */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-tr="İçeriğe atla" data-en="Skip to content">İçeriğe atla</a>
 
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
-	
+  <!-- ======================= ÜST MENÜ ======================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Mücahit Soylu">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-text">Mücahit&nbsp;Soylu<span class="brand-dot">.</span></span>
+      </a>
 
+      <nav class="main-nav" id="main-nav" aria-label="Ana menü">
+        <ul>
+          <li><a href="#about" data-tr="Hakkımda" data-en="About">Hakkımda</a></li>
+          <li><a href="#research" data-tr="Araştırma" data-en="Research">Araştırma</a></li>
+          <li><a href="#publications" data-tr="Yayınlar" data-en="Publications">Yayınlar</a></li>
+          <li><a href="#education" data-tr="Eğitim" data-en="Education">Eğitim</a></li>
+          <li><a href="#experience" data-tr="Deneyim" data-en="Experience">Deneyim</a></li>
+          <li><a href="#courses" data-tr="Dersler" data-en="Courses">Dersler</a></li>
+          <li><a href="#projects" data-tr="Projeler" data-en="Projects">Projeler</a></li>
+          <li><a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+        </ul>
+      </nav>
 
-	</head>
-	<body>
-	<div id="colorlib-page">
-		<div class="container-wrap">
-			<button id="menu-toggle"><i class="fa fa-bars" aria-hidden="true"></i></button>
-			<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
-				<div class="text-center">
-					<div class="author-img" style="background-image: url(images/2.jpg);"></div>
-					<h1 id="colorlib-logo" style="text-decoration: none;"><a href="#">Mücahit Soylu</a></h1>
-					<span class="position">Software Developer & Lecturer</span>
-				</div>
-				<nav id="colorlib-main-menu" role="navigation" class="navbar">
-					<button class="navbar-toggle" onclick="toggleMenu()">☰ Details</button>
-					<div id="navbar" class="collapse">
-						<ul>
-							<li><a href="#" data-nav-section="home">Home</a></li>
-							<li ><a href="#about" data-nav-section="about">About</a></li>
-							<li><a href="#service" data-nav-section="service">Services</a></li>
-							<li><a href="#skills" data-nav-section="skills">Skills</a></li>
-							<li><a href="#articles" data-nav-section="articles">Articles</a></li>
-							<li><a href="#education" data-nav-section="education">Education</a></li>
-							<li><a href="#thesis" data-nav-section="thesis">Thesis</a></li>
-							<li><a href="#experience" data-nav-section="experience">Experience</a></li>
-							<li><a href="#stillActive" data-nav-section="stillActive">Still Active</a></li>
-						</ul>
-				    </div>
-				</nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Dil / Language">
+          <button type="button" id="lang-tr" aria-pressed="true">TR</button>
+          <button type="button" id="lang-en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Tema değiştir">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-label="Menü" aria-expanded="false" aria-controls="main-nav">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
 
-				<div class="colorlib-footer">
-					
+  <main id="main">
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="hero">
+      <canvas id="graph-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-tr="Dr. Öğretim Üyesi" data-en="Assistant Professor">Dr. Öğretim Üyesi</span>
+          </p>
+          <h1 class="hero-title reveal">Mücahit&nbsp;Soylu</h1>
+          <p class="hero-affiliation reveal"
+             data-tr="İnönü Üniversitesi · Mühendislik Fakültesi · Yazılım Mühendisliği Bölümü"
+             data-en="İnönü University · Faculty of Engineering · Department of Software Engineering">İnönü Üniversitesi · Mühendislik Fakültesi · Yazılım Mühendisliği Bölümü</p>
+          <p class="hero-desc reveal"
+             data-tr="Graf teorisi, geometrik derin öğrenme ve siber güvenlik alanlarında araştırma yürütüyor; üniversitenin kurumsal otomasyon sistemlerini uçtan uca kendisi geliştiriyor."
+             data-en="He conducts research on graph theory, geometric deep learning and cyber security, while designing and developing the university's enterprise automation systems end to end.">Graf teorisi, geometrik derin öğrenme ve siber güvenlik alanlarında araştırma yürütüyor; üniversitenin kurumsal otomasyon sistemlerini uçtan uca kendisi geliştiriyor.</p>
 
-					<ul >
-						<li><a target="_blank" href="https://github.com/imge-net"><i class="fa-brands fa-github"></i></a></li>
-						<li><a target="_blank" href="https://www.linkedin.com/in/imge-net"><i class="fa-brands fa-linkedin-in"></i></a></li>
-					</ul> 
-						
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#publications">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span data-tr="Yayınlarım" data-en="Publications">Yayınlarım</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <span data-tr="İletişim" data-en="Contact">İletişim</span>
+            </a>
+          </div>
 
-					<div class="sun">
-						<button id="mode-toggle"><i class="fas fa-moon"></i> Light Mode</button>
-					</div>
-				</div>
-			</aside>
+          <div class="profile-pills reveal" aria-label="Akademik profiller">
+            <a href="https://orcid.org/0000-0002-4114-1390" target="_blank" rel="noopener"><i class="fa-brands fa-orcid" aria-hidden="true"></i> ORCID</a>
+            <a href="https://scholar.google.com/citations?user=ifl37bMAAAAJ" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=58316107100" target="_blank" rel="noopener"><i class="fa-solid fa-book" aria-hidden="true"></i> Scopus</a>
+            <a href="https://www.webofscience.com/wos/author/record/3050431" target="_blank" rel="noopener"><i class="fa-solid fa-globe" aria-hidden="true"></i> Web of Science</a>
+            <a href="https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&amp;authorId=2E7A3AA10D204287" target="_blank" rel="noopener"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> YÖKSİS</a>
+          </div>
 
-		<div id="colorlib-main">
-			<section id="home" data-section="home"></section>
-			<section class="colorlib-about" id="about" data-section="about" > 
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">			
-							<div class="row row-bottom-padded-sm "  data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<span class="heading-meta">About Me</span>
-										<h2>Who Am I?</h2>
-										<p><strong>Hi I'm Mücahit Soylu</strong>,  Since my university years, I have been actively involved in software development. In 2010, I turned
-											my focus towards the professional realm of software and began my career as an academic at İnönü
-											University. Since I started, in addition to my role as an academician, I have independently managed
-											every stage of the automation projects mentioned in the projects section, from server setup to
-											software development, as required by the university. My goal was to combine my academic work
-											with my software development skills, to stand out in the academic world and make a difference in
-											the industry. In line with this goal, I continuously strive to learn and improve myself, working to
-											acquire any knowledge that will contribute to my future projects.
-										</p>							
-									</div>
-								</div>
-							</div>
-							<div class="row">
-								<div class="col-md-3 " data-animate-effect="fadeInLeft">
-									<div class="services color-1">
-										<span class="icon2"><i class="icon-bulb"></i></span>
-										<h3>Graph Theory</h3>
-									</div>
-								</div>
-								<div class="col-md-3 " data-animate-effect="fadeInRight">
-									<div class="services color-2">
-										<span class="icon2"><i class="icon-globe-outline"></i></span>
-										<h3>Graph Neural Network</h3>
-									</div>
-								</div>
-								<div class="col-md-3 " data-animate-effect="fadeInTop">
-									<div class="services color-3">
-										<span class="icon2"><i class="icon-data"></i></span>
-										<h3>Graph Visualization</h3>
-									</div>
-								</div>
-								<div class="col-md-3 " data-animate-effect="fadeInBottom">
-									<div class="services color-4">
-										<span class="icon2"><i class="icon-phone3"></i></span>
-										<h3>Graph Data Science</h3>
-									</div>
-								</div>
-							</div>
-						
-							<div class="row"> 
-								<div class="col-md-3 " data-animate-effect="fadeInLeft">
-									<div class="services color-1">
-										<span class="icon2"><i class="fa-solid fa-user-secret"></i></span>
-										<h3>Cyber Security</h3>
-									</div>
-								</div>
-								<div class="col-md-3 " data-animate-effect="fadeInRight">
-									<div class="services color-2">
-										<span class="icon2"><i class="icon-globe-outline"></i></span>
-										<h3>Web Design</h3>
-									</div>
-								</div>
-								<div class="col-md-3 " data-animate-effect="fadeInTop">
-									<div class="services color-3">
-										<span class="icon2"><i class="icon-data"></i></span>
-										<h3>Web Developer</h3>
-									</div>
-								</div>
-								<div class="col-md-3 " data-animate-effect="fadeInBottom">
-									<div class="services color-4">
-										<span class="icon2"><i class="icon-phone3"></i></span>
-										<h3>Cyber Security</h3>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-		
-			<section id="service" data-section="service"></section>
-			<section class="colorlib-services"> 
-				
-				<div class="colorlib-narrow-content">
-					
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 " data-animate-effect="fadeInLeft">
-							<span class="heading-meta">What I do?</span>
-							<h3 class="colorlib-heading" style="letter-spacing: 0px;">Here are some of my expertise</h3>
-						</div>
-					</div>
-					<div class="row row-pt-md">
-						
-						<div class="col-md-4 text-center ">
-							<div class="services color-1" style="min-height: 220px; margin-bottom: 70px;">
-								<span class="icon">
-									<i class="fa-brands fa-java"></i>
-								</span>
-								<div class="desc">
-									<h3>Java</h3>
-									<p>I am very experienced in Java</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center ">
-							<div class="services color-2" style="max-height: 220px; margin-bottom: 70px;">
-								<span class="icon">
-									<i class="fa-brands fa-python"></i>
-								</span>
-								<div class="desc">
-									<h3>Python</h3>
-									<p>My choice for artificial intelligence</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center ">
-							<div class="services color-3" style="max-height: 220px; margin-bottom: 70px;">
-								<span class="icon">
-									<i class="icon-phone3"></i>
-								</span>
-								<div class="desc">
-									<h3>Julia</h3>
-									<p> My choice for artificial intelligence</p>									
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center ">
-							<div class="services color-4" style="min-height: 220px; margin-bottom: 70px;">
-								<span class="icon">
-									<i class="fa-brands fa-js"></i>
-								</span>
-								<div class="desc">
-									<h3>JavaScript</h3>
-									<p>My choice for visualization</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center ">
-							<div class="services color-5" style="max-height: 220px; margin-bottom: 70px;">
-								<span class="icon">
-									<i class="icon-data"></i>
-								</span>
-								<div class="desc">
-									<h3>Latex</h3>
-									<p>My choice for academic writing</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center ">
-							<div class="services color-6" style="max-height: 220px; margin-bottom: 70px;">
-								<span class="icon">
-									<i class="fa-brands fa-apple"></i>
-								</span>
-								<div class="desc">
-									<h3>MacOS</h3>
-									<p>My choice when developing software</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center ">
-							<div class="services color-6" style="max-height: 220px; margin-bottom: 70px;">
-								<span class="icon">
-									<i class="fa-brands fa-linux"></i>
-								</span>
-								<div class="desc">
-									<h3>Linux</h3>
-									<p>My choice for server and desktop</p>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			    
-			</section>
-			
-			<section class="colorlib-skills" data-section="skills" id="skills">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 " data-animate-effect="fadeInLeft">
-							<span class="heading-meta">My Specialty</span>
-							<h2 class="colorlib-heading ">My Skills</h2>
-						</div>
-					</div>
-					<div class="row">
-						
-						<div class="col-md-6 " data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Java</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-1" role="progressbar" aria-valuenow="100"
-								  	aria-valuemin="0" aria-valuemax="100" style="width:100%">
-								    <span>100%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 " data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>Python</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-2" role="progressbar" aria-valuenow="80"
-								  	aria-valuemin="0" aria-valuemax="100" style="width:80%">
-								    <span>80%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 " data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Julia</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-3" role="progressbar" aria-valuenow="40"
-								  	aria-valuemin="0" aria-valuemax="100" style="width:40%">
-								    <span>40%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 " data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>JavaScript</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-4" role="progressbar" aria-valuenow="80"
-								  	aria-valuemin="0" aria-valuemax="100" style="width:80%">
-								    <span>80%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 " data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Latex</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-5" role="progressbar" aria-valuenow="80"
-								  	aria-valuemin="0" aria-valuemax="100" style="width:80%">
-								    <span>80%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 " data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>MacOS</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-5" role="progressbar" aria-valuenow="100"
-								  	aria-valuemin="0" aria-valuemax="100" style="width:100%">
-								    <span>100%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 " data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>Linux</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-6" role="progressbar" aria-valuenow="80"
-								  	aria-valuemin="0" aria-valuemax="100" style="width:80%">
-								    <span>80%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
+          <div class="hero-social reveal">
+            <a href="mailto:mucahit@inonu.edu.tr" aria-label="E-posta"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            <a href="https://github.com/imge-net" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/imge-net" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </div>
 
-			<section class="colorlib-education" data-section="articles" id="articles">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 " data-animate-effect="fadeInLeft">
-							<span class="heading-meta">My Acedemic Articles</span>
-							<h2 class="colorlib-heading ">Articles</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="article">
-						<a href="https://scholar.google.com/citations?user=ifl37bMAAAAJ&hl=tr&oi=ao">Scholar</a>
-						</div>	
-					</div>
-				</div>
-			</section>
+        <figure class="hero-portrait reveal">
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <img src="images/avatar.png" alt="Mücahit Soylu profil fotoğrafı" width="300" height="300" fetchpriority="high">
+          <figcaption class="portrait-caption">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <span data-tr="Malatya, Türkiye" data-en="Malatya, Türkiye">Malatya, Türkiye</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
 
-			<section class="colorlib-experience" data-section="education" id="education">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 " data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Education</span>
-							<h2 class="colorlib-heading ">Education</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12">
-				         <div class="timeline-centered">
-					         <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2>Doctorate <span>2019-2025</span></h2>
-					                  <p>Software Engineering, Fırat University, Elazığ Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
+    <!-- ======================= İSTATİSTİKLER ======================= -->
+    <section class="stats" id="stats" aria-label="Akademik göstergeler">
+      <div class="container stats-grid">
+        <div class="stat-card reveal">
+          <span class="stat-number" data-count="9">0</span>
+          <span class="stat-label" data-tr="Makaleler" data-en="Journal Articles">Makaleler</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-number" data-count="6">0</span>
+          <span class="stat-label" data-tr="Bildiriler" data-en="Conference Papers">Bildiriler</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-number" data-count="4">0</span>
+          <span class="stat-label" data-tr="Projeler" data-en="Projects">Projeler</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-number" data-count="104">0</span>
+          <span class="stat-label" data-tr="Atıflar" data-en="Citations">Atıflar</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-number" data-count="5">0</span>
+          <span class="stat-label" data-tr="h-indeks · Scholar" data-en="h-index · Scholar">h-indeks · Scholar</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-number" data-count="4">0</span>
+          <span class="stat-label"
+               data-tr="h-indeks · Scopus &amp; WoS"
+               data-en="h-index · Scopus &amp; WoS">h-indeks · Scopus &amp; WoS</span>
+        </div>
+      </div>
+    </section>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Master’s Degree <span>2016-2018</span></h2>
-					                  <p>Topology, Mathematics, İnönü University, Malatya Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
+    <!-- ======================= HAKKIMDA ======================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="01 · Hakkımda" data-en="01 · About">01 · Hakkımda</p>
+          <h2 data-tr="Akademi ile sanayiyi birleştiren bir yazılım mühendisi"
+              data-en="A software engineer bridging academia and industry">Akademi ile sanayiyi birleştiren bir yazılım mühendisi</h2>
+        </div>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-3">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Degree <span>2008-2010</span></h2>
-					                  <p>Educational Sciences, İnönü University, Malatya Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p data-tr="Merhaba, ben Mücahit Soylu. Üniversite yıllarımdan bu yana yazılım geliştirmeye yoğunlaşan; 2010'dan bu yana İnönü Üniversitesi bünyesinde akademisyenlik yapan, 2025 yılında Dr. Öğretim Üyesi unvanını alan bir yazılım mühendisiyim. Fırat Üniversitesi'nde Yazılım Mühendisliği alanında doktora, İnönü Üniversitesi'nde Matematik (Topoloji) alanında yüksek lisans eğitimimi tamamladım."
+               data-en="Hello, I am Mücahit Soylu. I completed my PhD in Software Engineering at Fırat University and my MSc in Mathematics (Topology) at İnönü University. I have been actively involved in software development since my university years and an academic at İnönü University since 2010, where I earned the title of Dr. Öğretim Üyesi (Assistant Professor) in 2025.">Merhaba, ben Mücahit Soylu. Üniversite yıllarımdan bu yana yazılım geliştirmeye yoğunlaşan; 2010'dan bu yana İnönü Üniversitesi bünyesinde akademisyenlik yapan, 2025 yılında Dr. Öğretim Üyesi unvanını alan bir yazılım mühendisiyim. Fırat Üniversitesi'nde Yazılım Mühendisliği alanında doktora, İnönü Üniversitesi'nde Matematik (Topoloji) alanında yüksek lisans eğitimimi tamamladım.</p>
+            <p data-tr="Araştırmalarımı graf teorisi, graf veri bilimi ve geometrik derin öğrenme ekseninde yürütüyor; siber saldırıların çizge görselleştirmesi ve graf sinir ağlarıyla tahmini üzerine çalışmalar yapıyorum. Öğretim görevimin yanı sıra, üniversitenin ihtiyaç duyduğu kurumsal otomasyon sistemlerinde sunucu kurulumundan yazılım geliştirmeye kadar tüm süreçleri bağımsız olarak yönetiyorum. Akademik çalışmamı yazılım geliştirme becerilerimle birleştirme hedefiyle öğrenmeye ve kendimi geliştirmeye sürekli devam ediyorum."
+               data-en="My research centers on graph theory, graph data science and geometric deep learning, with a focus on graph visualization and graph-neural-network based prediction of cyber attacks. Beyond teaching, I independently manage every stage of the university's enterprise automation projects, from server setup to software development. Guided by the goal of combining academic work with software engineering practice, I continuously learn and improve myself.">Araştırmalarımı graf teorisi, graf veri bilimi ve geometrik derin öğrenme ekseninde yürütüyor; siber saldırıların çizge görselleştirmesi ve graf sinir ağlarıyla tahmini üzerine çalışmalar yapıyorum. Öğretim görevimin yanı sıra, üniversitenin ihtiyaç duyduğu kurumsal otomasyon sistemlerinde sunucu kurulumundan yazılım geliştirmeye kadar tüm süreçleri bağımsız olarak yönetiyorum. Akademik çalışmamı yazılım geliştirme becerilerimle birleştirme hedefiyle öğrenmeye ve kendimi geliştirmeye sürekli devam ediyorum.</p>
+          </div>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInTop">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-4">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Licence <span>2003-2007</span></h2>
-					                  <p>Department of Mathematics, İnönü University, Malatya Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
+          <div class="about-cards">
+            <article class="info-card reveal">
+              <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-flask"></i></span>
+              <h3 data-tr="Araştırma" data-en="Research">Araştırma</h3>
+              <p data-tr="Graf teorisi, graf sinir ağları, geometrik derin öğrenme ve siber tehdit görselleştirmesi alanlarında makale ve bildiri yayınları."
+                 data-en="Publications on graph theory, graph neural networks, geometric deep learning and cyber threat visualization.">Graf teorisi, graf sinir ağları, geometrik derin öğrenme ve siber tehdit görselleştirmesi alanlarında makale ve bildiri yayınları.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <h3 data-tr="Öğretim" data-en="Teaching">Öğretim</h3>
+              <p data-tr="Veritabanı Yönetim Sistemleri ve Bilgisayar Sistemlerine Giriş derslerini Vermektedir; 2010'dan bu yana lisans öğrencilerine eğitim vermektedir."
+                 data-en="Instructor of Database Management Systems and Introduction to Computer Systems; teaching undergraduate students since 2010.">Veritabanı Yönetim Sistemleri ve Bilgisayar Sistemlerine Giriş derslerini vermekte; 2010'dan bu yana lisans öğrencilerine eğitim vermektedir.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+              <h3 data-tr="Yazılım Geliştirme" data-en="Software Engineering">Yazılım Geliştirme</h3>
+              <p data-tr="Jakarta EE tabanlı kurumsal otomasyon sistemleri, PostgreSQL veritabanı mimarileri ve Fedora Linux sunucu yönetimi."
+                 data-en="Jakarta EE based enterprise automation systems, PostgreSQL database architectures and Fedora Linux server administration.">Jakarta EE tabanlı kurumsal otomasyon sistemleri, PostgreSQL veritabanı mimarileri ve Fedora Linux sunucu yönetimi.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ======================= ARAŞTIRMA ======================= -->
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="02 · Araştırma" data-en="02 · Research">02 · Araştırma</p>
+          <h2 data-tr="Çalışma Alanlarım" data-en="Research Interests">Çalışma Alanlarım</h2>
+        </div>
 
-					         <article class="timeline-entry begin " data-animate-effect="fadeInBottom">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-none">
-					               </div>
-					            </div>
-					         </article>
-					      </div>
-					   </div>
-				   </div>
-				</div>
-			</section>
+        <div class="cards-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></span>
+            <h3 data-tr="Graf Teorisi" data-en="Graph Theory">Graf Teorisi</h3>
+            <p data-tr="Spektral çizge bölümleme, özdeğer yöntemleri ve ilişkilerin graf temelli modellenmesi."
+               data-en="Spectral graph partitioning, eigenvalue methods and graph-based modeling of relations.">Spektral çizge bölümleme, özdeğer yöntemleri ve ilişkilerin graf temelli modellenmesi.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span>
+            <h3 data-tr="Geometrik Derin Öğrenme" data-en="Geometric Deep Learning">Geometrik Derin Öğrenme</h3>
+            <p data-tr="Graf dikkat ağları ve hibrit GNN modelleri ile yapısal verilerin derin öğrenmesi."
+               data-en="Graph attention networks and hybrid GNN models for deep learning on structured data.">Graf dikkat ağları ve hibrit GNN modelleri ile yapısal verilerin derin öğrenmesi.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+            <h3 data-tr="Siber Güvenlik" data-en="Cyber Security">Siber Güvenlik</h3>
+            <p data-tr="Siber tehdit istihbaratının analizi, saldırı tahmini ve akış tabanlı IDS geçerliliği."
+               data-en="Cyber threat intelligence analysis, attack prediction and deployment validity of flow-based IDS.">Siber tehdit istihbaratının analizi, saldırı tahmini ve akış tabanlı IDS geçerliliği.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-circle-nodes"></i></span>
+            <h3 data-tr="Graf Görselleştirme" data-en="Graph Visualization">Graf Görselleştirme</h3>
+            <p data-tr="Karmaşık ağ ve bilgi grafilerinin etkileşimli, anlaşılır görsel temsilleri."
+               data-en="Interactive, comprehensible visual representations of complex networks and knowledge graphs.">Karmaşık ağ ve bilgi grafilerinin etkileşimli, anlaşılır görsel temsilleri.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-database"></i></span>
+            <h3 data-tr="Graf Veri Bilimi" data-en="Graph Data Science">Graf Veri Bilimi</h3>
+            <p data-tr="Bilimsel çalışmalarda graf tabanlı analiz yöntemleri ve büyük veri uygulamaları."
+               data-en="Graph-based analysis methods in scientific studies and big data applications.">Bilimsel çalışmalarda graf tabanlı analiz yöntemleri ve büyük veri uygulamaları.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-server"></i></span>
+            <h3 data-tr="Kurumsal Yazılım" data-en="Enterprise Software">Kurumsal Yazılım</h3>
+            <p data-tr="Jakarta EE ekosistemiyle yüksek öğretim kurumları için bilgi ve otomasyon sistemleri."
+               data-en="Information and automation systems for higher education institutions built on the Jakarta EE ecosystem.">Jakarta EE ekosistemiyle yüksek öğretim kurumları için bilgi ve otomasyon sistemleri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-			<section data-section="thesis" id="thesis">
-			<section class="colorlib-about">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm " data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">																			
-										<h2>Master’s Thesis</h2>
-										<h3>Modeling the Relations between Countries with Graph Theory and Possible Separations</h3>
-										<p>The aim of this study is to examine present-day countries’ economic, political
-											and religious relationships, and also to examine conflicts between these countries
-											by transferring the conflicts to a graph. With the help of the eigenvalues and
-											eigenvectors of the matrix obtained from the graph, the study aims to identify where
-											the graph could be divided. By making use of this division, which is a result of
-											weak ties between countries, the study aims to find out which weak ties should be
-											analyzed in order not for a division to take place.
-										</p>									
-									</div>
-								</div>
-							</div>						
-						</div>
-					</div>
-				</div>
-			</section>
+    <!-- ======================= YAYINLAR ======================= -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <p class="kicker" data-tr="03 · Yayınlar" data-en="03 · Publications">03 · Yayınlar</p>
+            <h2 data-tr="Akademik Yayınlar" data-en="Selected Publications">Akademik Yayınlar</h2>
+          </div>
+          <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=ifl37bMAAAAJ" target="_blank" rel="noopener">
+            <i class="fa-brands fa-google-scholar" aria-hidden="true"></i>
+            <span data-tr="Google Scholar'da gör" data-en="View on Google Scholar">Google Scholar'da gör</span>
+          </a>
+        </div>
 
-			<section class="colorlib-about">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm " data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<h2>Doctoral Thesis</h2>
-										<h3>Graph Visualization of Cyber Attacks: New Approaches Based on Geometric Deep Learning</h3>
-										<p>The aim of this work is to use geometric deep learning techniques to clearly and
-											accurately analyze complex cyber threat and cyber intelligence data, such as network
-											attacks, and graph visualization techniques for the visualization of this data. This
-											approach aims to provide a better understanding of the data and facilitate decision
-											making based on the insights derived from the analysis.
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-		 </section>
+        <div class="pub-list">
+          <!-- 2026 -->
+          <div class="pub-year reveal"><span>2026</span></div>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:5nxA0vEk-isC" target="_blank" rel="noopener">Auditable thermal descriptors for machine-learning-assisted supercapacitor electrode design: A critical review and framework for sustainable energy storage</a></h3>
+              <p class="pub-meta">A. Bingöl, H. Kaya, <strong>M. Soylu</strong>, S. O. Ismail · <em>Journal of Energy Storage</em>, 183</p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:0EnyYjriUFMC" target="_blank" rel="noopener">Noise Regime Determines Model Choice: A Frequency-Selective Robustness Benchmark for Lithium-Ion Battery Prognostics</a></h3>
+              <p class="pub-meta">A. Bingöl, <strong>M. Soylu</strong> · <em>Journal of Energy Storage</em></p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:LkGwnXOMwfcC" target="_blank" rel="noopener">Regime-Aware Deployment Validity of Flow-Based IDS</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong> · <em>Turkish Journal of Science and Technology</em>, 21(2), 449–468</p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-conf" data-tr="Bildiri" data-en="Paper">Bildiri</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:hqOjcs7Dif8C" target="_blank" rel="noopener">Cyberattacks as Topological Distortions: A Spectral-Curvature Framework for Geometric Deep Learning-Based Security Analysis</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong> · 10th International Artificial Intelligence and Data Processing Symposium (IDAP)</p>
+            </div>
+          </article>
 
-			<section class="colorlib-experience" data-section="experience" id="experience"> 
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 " data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Experience</span>
-							<h2 class="colorlib-heading ">Experience</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12">
-				         <div class="timeline-centered">
-    						<article class="timeline-entry " data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Assistant Professor <span>2025-</span></h2>
-					                  <p>Department of Software Engineering, İnönü University, Malatya Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
-							 
-					         <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
+          <!-- 2025 -->
+          <div class="pub-year reveal"><span>2025</span></div>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:eQOLeE2rZwMC" target="_blank" rel="noopener">Prediction and graph visualization of cyber attacks using graph attention networks</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong>, R. Das · <em>Computers &amp; Security</em>, 157, 104534 · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 18</span></p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:WF5omc3nYNoC" target="_blank" rel="noopener">A hybrid graph neural network model for predicting cyber attacks from heterogeneous and dynamic network data</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong>, R. Das · <em>IEEE Access</em> · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 15</span></p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-conf" data-tr="Bildiri" data-en="Paper">Bildiri</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:ufrVoPGSRksC" target="_blank" rel="noopener">Knowledge Graph Visualization: Methods, Interactivity and Practical Considerations</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong>, R. Daş · 9th International Artificial Intelligence and Data Processing Symposium (IDAP) · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 1</span></p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-thesis" data-tr="Doktora Tezi" data-en="PhD Thesis">Doktora Tezi</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:_FxGoFyzp5QC" target="_blank" rel="noopener">Siber saldırıların çizge görselleştirmesinde geometrik derin öğrenme temelli yeni yaklaşımların geliştirilmesi</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong> · Fırat Üniversitesi, Fen Bilimleri Enstitüsü</p>
+            </div>
+          </article>
 
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-pen2"></i>
-					               </div>
+          <!-- 2023 -->
+          <div class="pub-year reveal"><span>2023</span></div>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:W7OEmFMy1HYC" target="_blank" rel="noopener">A key review on graph data science: The power of graphs in scientific studies</a></h3>
+              <p class="pub-meta">R. Das, <strong>M. Soylu</strong> · <em>Chemometrics and Intelligent Laboratory Systems</em>, 104896 · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 88</span></p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:Tyk-4Ss8FVUC" target="_blank" rel="noopener">A new approach to recognizing the use of attitude markers by authors of academic journal articles</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong>, A. Soylu, R. Das · <em>Expert Systems with Applications</em>, 120538 · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 19</span></p>
+            </div>
+          </article>
 
-					               <div class="timeline-label">
-					                  <h2>Software Developer <span>2008-Present</span></h2>
-					                  <p>IT Department, İnönü University, Malatya Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
+          <!-- 2022 -->
+          <div class="pub-year reveal"><span>2022</span></div>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:9yKSN-GCB0IC" target="_blank" rel="noopener">Graph Visualization of Cyber Threat Intelligence Data for Analysis of Cyber Attacks</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong>, R. Das · <em>Balkan Journal of Electrical and Computer Engineering</em>, 10(3), 300–306 · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 21</span></p>
+            </div>
+          </article>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-article" data-tr="Makale" data-en="Article">Makale</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener">QR Algoritması Kullanarak Spektral Çizge Bölümleme</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong>, R. Das · <em>Fırat Üniversitesi Fen Bilimleri Dergisi</em>, 34(2), 207–218 · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 2</span></p>
+            </div>
+          </article>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Lecturer <span>2010-2025</span></h2>
-					                  <p>Department of Computer Technology, İnönü University, Malatya Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
+          <!-- 2016 -->
+          <div class="pub-year reveal"><span>2016</span></div>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-thesis" data-tr="Yüksek Lisans Tezi" data-en="Master's Thesis">Yüksek Lisans Tezi</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">İkinci Dünya Savaşı'nda aktif rol alan ülkeler arasındaki ilişkilerin graf teorisi ile modellenmesi ve ayrışımı</a></h3>
+              <p class="pub-meta"><strong>M. Soylu</strong> · İnönü Üniversitesi, Fen Bilimleri Enstitüsü · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 2</span></p>
+            </div>
+          </article>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-3">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Software Developer <span>2012-2016</span></h2>
-					                  <p> İmleç inc.(Self-employed company within Inonu University
-										Technopark), Malatya, Turkiye</p>
-					               </div>
-					            </div>
-					         </article>
-					      </div>
-					   </div>
-				   </div>
-				</div>
-			</section>
-			
-			<section data-section="stillActive" id="stillActive">
-			<section class="colorlib-about">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm " data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">																			
-										<h3>The Technologies I Actively Use</h3>
-										<p> Jakarta EE technologies that I actively use include Jakarta Servlet, Jakarta Faces (JSF), Enterprise
-											Jakarta Beans (EJB), Jakarta Persistence API (JPA), Jakarta Transaction API (JTA), Jakarta
-											Message Service (JMS), Jakarta Security, Jakarta Mail API, Jakarta RESTful Web Services (JAX
-										   RS), Jakarta WebSocket (JAX-WS) and Contexts and Dependency Injection (CDI). In addition, I
-											use PostgreSql as a database. On the server side, I work with Fedora, an open source Linux-based
-											operating system. For the machine learning part of my PhD, I used Julia and Python, and for the
-											graph visualization part, I used JavaScript libraries. For my academic writing, I use Latex. I am
-											constantly improving myself by following updates in these technologies and try to incorporate the
-											best and most up-to-date practices into my projects.
-										 </p>
-									</div>
-								</div>
-							</div>										
-						</div>
-					</div>
-				</div>
-			</section>
-			</section>
-			<section class="colorlib-experience" >
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 " data-animate-effect="fadeInLeft">					
-							<h2 class="colorlib-heading ">Still Active</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12">
-				         <div class="timeline-centered">
-					         <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2>Jakarta EE <span>2023</span></h2>
-					                  <p> İnönü University Academic (Advertisement,Data,Incentive) System (Jakarta EE)</p>
-					               </div>
-					            </div>
-					         </article>
+          <!-- 2011 -->
+          <div class="pub-year reveal"><span>2011</span></div>
+          <article class="pub-item reveal">
+            <span class="pub-badge badge-conf" data-tr="Bildiri" data-en="Paper">Bildiri</span>
+            <div class="pub-body">
+              <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ifl37bMAAAAJ&amp;citation_for_view=ifl37bMAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">Graf Tabanlı Biyolojik Dizilerde Örüntü Keşfi</a></h3>
+              <p class="pub-meta">M. Sülü, K. İnce, N. Alpaslan, O. Boy, A. Karcı, İ. İçen · Elektrik-Elektronik ve Bilgisayar Sempozyumu (EEBES), 252–254 · <span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 3</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Java (Jakarta EE) <span>2023</span></h2>
-					                  <p> Family Health Center Information System, <a href="https://asmbul.com/" target="_blank">asmbul.com</a></p>
-					               </div>
-					            </div>
-					         </article>
+    <!-- ======================= EĞİTİM ======================= -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="04 · Eğitim" data-en="04 · Education">04 · Eğitim</p>
+          <h2 data-tr="Eğitim Hayatım" data-en="Academic Background">Eğitim Hayatım</h2>
+        </div>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-3">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Java (Jakarta EE), VueJS <span>2023</span></h2>
-					                  <p> İnönü University Alumni Information System (Java (Jakarta EE), VueJS)</p>
-					               </div>
-					            </div>
-					         </article>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2019 – 2025</span>
+              <h3 data-tr="Doktora" data-en="PhD">Doktora</h3>
+              <p data-tr="Yazılım Mühendisliği · Fırat Üniversitesi, Elazığ, Türkiye"
+                 data-en="Software Engineering · Fırat University, Elazığ, Türkiye">Yazılım Mühendisliği · Fırat Üniversitesi, Elazığ, Türkiye</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2016 – 2018</span>
+              <h3 data-tr="Yüksek Lisans" data-en="MSc">Yüksek Lisans</h3>
+              <p data-tr="Matematik (Topoloji) · İnönü Üniversitesi, Malatya, Türkiye"
+                 data-en="Mathematics (Topology) · İnönü University, Malatya, Türkiye">Matematik (Topoloji) · İnönü Üniversitesi, Malatya, Türkiye</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2008 – 2010</span>
+              <h3 data-tr="Eğitim Bilimleri" data-en="Educational Sciences">Eğitim Bilimleri</h3>
+              <p data-tr="Öğretmenlik Programı · İnönü Üniversitesi, Malatya, Türkiye"
+                 data-en="Teacher Education Program · İnönü University, Malatya, Türkiye">Öğretmenlik Programı · İnönü Üniversitesi, Malatya, Türkiye</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2003 – 2007</span>
+              <h3 data-tr="Lisans" data-en="BSc">Lisans</h3>
+              <p data-tr="Matematik Bölümü · İnönü Üniversitesi, Malatya, Türkiye"
+                 data-en="Department of Mathematics · İnönü University, Malatya, Türkiye">Matematik Bölümü · İnönü Üniversitesi, Malatya, Türkiye</p>
+            </div>
+          </article>
+        </div>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInTop">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-4">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Java (Jakarta EE) <span>2019</span></h2>
-					                  <p> İnönü University Ethics Committees Automation</p>
-					               </div>
-					            </div>
-					         </article>
+        <div class="thesis-grid">
+          <article class="thesis-card reveal">
+            <span class="thesis-type" data-tr="Doktora Tezi · 2025" data-en="PhD Thesis · 2025">Doktora Tezi · 2025</span>
+            <h3 data-tr="Siber Saldırıların Çizge Görselleştirmesinde Geometrik Derin Öğrenme Temelli Yeni Yaklaşımlar"
+                data-en="Graph Visualization of Cyber Attacks: New Approaches Based on Geometric Deep Learning">Siber Saldırıların Çizge Görselleştirmesinde Geometrik Derin Öğrenme Temelli Yeni Yaklaşımlar</h3>
+            <p data-tr="Bu çalışmanın amacı, ağ saldırıları gibi karmaşık siber tehdit ve siber istihbarat verilerini geometrik derin öğrenme teknikleriyle açık ve doğru biçimde analiz etmek; bu verilerin görselleştirilmesi için çizge görselleştirme tekniklerini kullanmaktır. Bu yaklaşımın, verinin daha iyi anlaşılmasını ve analizden çıkarılan iç görilere dayalı karar verme süreçlerini kolaylaştırması hedeflenmektedir."
+               data-en="This work aims to analyze complex cyber threat and cyber intelligence data, such as network attacks, clearly and accurately using geometric deep learning techniques, and to visualize this data with graph visualization techniques. The approach aims to provide a better understanding of the data and facilitate decision making based on the insights derived from the analysis.">Bu çalışmanın amacı, ağ saldırıları gibi karmaşık siber tehdit ve siber istihbarat verilerini geometrik derin öğrenme teknikleriyle açık ve doğru biçimde analiz etmek; bu verilerin görselleştirilmesi için çizge görselleştirme tekniklerini kullanmaktır. Bu yaklaşımın, verinin daha iyi anlaşılmasını ve analizden çıkarılan iç görilere dayalı karar verme süreçlerini kolaylaştırması hedeflenmektedir.</p>
+          </article>
+          <article class="thesis-card reveal">
+            <span class="thesis-type" data-tr="Yüksek Lisans Tezi · 2018" data-en="Master's Thesis · 2018">Yüksek Lisans Tezi · 2018</span>
+            <h3 data-tr="Ülkeler Arası İlişkilerin Graf Teorisi ile Modellenmesi ve Olası Ayrışmalar"
+                data-en="Modeling the Relations between Countries with Graph Theory and Possible Separations">Ülkeler Arası İlişkilerin Graf Teorisi ile Modellenmesi ve Olası Ayrışmalar</h3>
+            <p data-tr="Bu çalışmanın amacı, günümüz ülkeleri arasındaki ekonomik, siyasi ve dini ilişkileri incelemek; ülkeler arasındaki çatışmaları bir çizgeye aktararak analiz etmektir. Çizgeden elde edilen matrisin özdeğerleri ve özvektörleriyle çizgenin hangi noktadan ayrılabileceği belirlenmeye çalışılır. Bu ayrışmanın sonucu ortaya çıkan zayıf bağları kullanarak, bir ayrışmanın yaşanmaması için hangi zayıf bağların analiz edilmesi gerektiği ortaya konulur."
+               data-en="The aim of this study is to examine present-day countries' economic, political and religious relationships, and to examine conflicts between these countries by transferring the conflicts to a graph. With the help of the eigenvalues and eigenvectors of the matrix obtained from the graph, the study identifies where the graph could be divided. Making use of this division, which results from weak ties between countries, the study aims to find out which weak ties should be analyzed in order for a division not to take place.">Bu çalışmanın amacı, günümüz ülkeleri arasındaki ekonomik, siyasi ve dini ilişkileri incelemek; ülkeler arasındaki çatışmaları bir çizgeye aktararak analiz etmektir. Çizgeden elde edilen matrisin özdeğerleri ve özvektörleriyle çizgenin hangi noktadan ayrılabileceği belirlenmeye çalışılır. Bu ayrışmanın sonucu ortaya çıkan zayıf bağları kullanarak, bir ayrışmanın yaşanmaması için hangi zayıf bağların analiz edilmesi gerektiği ortaya konulur.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-							 <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
+    <!-- ======================= DENEYİM ======================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="05 · Deneyim" data-en="05 · Experience">05 · Deneyim</p>
+          <h2 data-tr="Deneyimlerim" data-en="Professional Experience">Deneyimlerim</h2>
+        </div>
 
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-pen2"></i>
-					               </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2025 – <span data-tr="Günümüz" data-en="Present">Günümüz</span></span>
+              <h3 data-tr="Dr. Öğretim Üyesi" data-en="Assistant Professor">Dr. Öğretim Üyesi</h3>
+              <p data-tr="Yazılım Mühendisliği Bölümü · İnönü Üniversitesi, Malatya, Türkiye"
+                 data-en="Department of Software Engineering · İnönü University, Malatya, Türkiye">Yazılım Mühendisliği Bölümü · İnönü Üniversitesi, Malatya, Türkiye</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2008 – <span data-tr="Günümüz" data-en="Present">Günümüz</span></span>
+              <h3 data-tr="Yazılım Geliştirici" data-en="Software Developer">Yazılım Geliştirici</h3>
+              <p data-tr="Bilgi İşlem Daire Başkanlığı · İnönü Üniversitesi, Malatya, Türkiye"
+                 data-en="IT Department · İnönü University, Malatya, Türkiye">Bilgi İşlem Daire Başkanlığı · İnönü Üniversitesi, Malatya, Türkiye</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-chalkboard"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2010 – 2025</span>
+              <h3 data-tr="Öğretim Görevlisi" data-en="Lecturer">Öğretim Görevlisi</h3>
+              <p data-tr="Bilgisayar Öğretmenliği Bölümü · İnönü Üniversitesi, Malatya, Türkiye"
+                 data-en="Department of Computer Education and Instructional Technologies · İnönü University, Malatya, Türkiye">Bilgisayar Öğretmenliği Bölümü · İnönü Üniversitesi, Malatya, Türkiye</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><i class="fa-solid fa-building"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2012 – 2016</span>
+              <h3 data-tr="Yazılım Geliştirici" data-en="Software Developer">Yazılım Geliştirici</h3>
+              <p data-tr="İmleç Bilişim A.Ş. · İnönü Üniversitesi Teknopark bünyesinde kurulan kendi şirketim · Malatya, Türkiye"
+                 data-en="İmleç Inc. · My own company founded within İnönü University Technopark · Malatya, Türkiye">İmleç Bilişim A.Ş. · İnönü Üniversitesi Teknopark bünyesinde kurulan kendi şirketim · Malatya, Türkiye</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-					               <div class="timeline-label">
-					                  <h2>Java (Jakarta EE) <span>2019</span></h2>
-					                  <p>  İnönü University Senate Automation (Java (Jakarta EE))</p>
-					               </div>
-					            </div>
-					         </article>
+    <!-- ======================= DERSLER ======================= -->
+    <section class="section section-alt" id="courses">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="06 · Dersler" data-en="06 · Courses">06 · Dersler</p>
+          <h2 data-tr="2025 – 2026 Eğitim-Öğretim Yılı Derslerim" data-en="Current Courses 2025 – 2026">2025 – 2026 Eğitim-Öğretim Yılı Derslerim</h2>
+        </div>
 
+        <div class="cards-grid cards-grid-2">
+          <article class="feature-card course-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-database"></i></span>
+            <h3 data-tr="Veritabanı Yönetim Sistemleri" data-en="Database Management Systems">Veritabanı Yönetim Sistemleri</h3>
+            <p data-tr="Verinin modellenmesi, ilişkisel veritabanı tasarımı ve normalizasyon, ileri düzey SQL ve PostgreSQL, işlem yönetimi ile eşzamanlılık (ACID, MVCC), veri ambarları (OLAP) ve NoSQL / dağıtık veri mimarileri."
+               data-en="Data modeling, relational database design and normalization, advanced SQL with PostgreSQL, transaction management and concurrency (ACID, MVCC), data warehousing (OLAP) and NoSQL / distributed data architectures.">Verinin modellenmesi, ilişkisel veritabanı tasarımı ve normalizasyon, ileri düzey SQL ve PostgreSQL, işlem yönetimi ile eşzamanlılık (ACID, MVCC), veri ambarları (OLAP) ve NoSQL / dağıtık veri mimarileri.</p>
+            <a class="card-link" href="https://akademi.inonu.edu.tr/mucahit/menu/64/veritabani-yonetim-sistemleri" target="_blank" rel="noopener">
+              <span data-tr="Ders sayfası" data-en="Course page">Ders sayfası</span> <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="feature-card course-card reveal">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-microchip"></i></span>
+            <h3 data-tr="Bilgisayar Sistemlerine Giriş" data-en="Introduction to Computer Systems">Bilgisayar Sistemlerine Giriş</h3>
+            <p data-tr="Veri temsili, bilgisayar mimarisi, işletim sistemleri, ağlar ve bulut altyapısı, algoritmalar, yapay zekâ ve büyük dil modeli (LLM) temelleri; yazılım mühendisliğine giriş, UML, test ve yazılım güvenliği."
+               data-en="Data representation, computer architecture, operating systems, networks and cloud infrastructure, algorithms, AI and large language model (LLM) fundamentals; introduction to software engineering, UML, testing and software security.">Veri temsili, bilgisayar mimarisi, işletim sistemleri, ağlar ve bulut altyapısı, algoritmalar, yapay zekâ ve büyük dil modeli (LLM) temelleri; yazılım mühendisliğine giriş, UML, test ve yazılım güvenliği.</p>
+            <a class="card-link" href="https://akademi.inonu.edu.tr/mucahit/menu/65/bilgisayar-sistemlerine-giris" target="_blank" rel="noopener">
+              <span data-tr="Ders sayfası" data-en="Course page">Ders sayfası</span> <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Java (Jakarta EE) <span>2019</span></h2>
-					                  <p> İnönü University Protocol Automation (Java (Jakarta EE))</p>
-					               </div>
-					            </div>
-					         </article>
+    <!-- ======================= PROJELER ======================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="07 · Projeler" data-en="07 · Projects">07 · Projeler</p>
+          <h2 data-tr="Aktif ve Sürekli Geliştirdiğim Sistemler" data-en="Active & Continuously Maintained Systems">Aktif ve Sürekli Geliştirdiğim Sistemler</h2>
+          <p class="section-sub"
+             data-tr="Üniversitenin talebi doğrultusunda sunucu kurulumundan yazılım geliştirmeye kadar tüm aşamaları bağımsız olarak yönettiğim Jakarta EE tabanlı kurumsal sistemler:"
+             data-en="Enterprise systems built on Jakarta EE, which I independently manage end to end — from server setup to software development:">Üniversitenin talebi doğrultusunda sunucu kurulumundan yazılım geliştirmeye kadar tüm aşamaları bağımsız olarak yönettiğim Jakarta EE tabanlı kurumsal sistemler:</p>
+        </div>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-3">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Java (Jakarta EE), VueJS <span>2008</span></h2>
-					                  <p>  İnönü University Content Management System (Java (Jakarta EE), VueJS)</p>
-					               </div>
-					            </div>
-					         </article>
+        <div class="cards-grid cards-grid-3">
+          <article class="project-card reveal">
+            <div class="project-head">
+              <h3 data-tr="Akademik Veri Sistemi" data-en="Academic Data System">Akademik Veri Sistemi</h3>
+              <span class="project-year">2023 –</span>
+            </div>
+            <p data-tr="İnönü Üniversitesi'nin akademik profil, yayın ve görev yönetimi sistemi; bu sitenin içerik kaynağı."
+               data-en="İnönü University's academic profile, publication and duty management system; the content source of this website.">İnönü Üniversitesi'nin akademik profil, yayın ve görev yönetimi sistemi; bu sitenin içerik kaynağı.</p>
+            <div class="chip-row">
+              <span class="chip">Jakarta EE</span><span class="chip">JSF</span><span class="chip">PostgreSQL</span>
+            </div>
+            <a class="card-link" href="https://akademi.inonu.edu.tr/mucahit" target="_blank" rel="noopener">
+              <span data-tr="akademi.inonu.edu.tr" data-en="akademi.inonu.edu.tr">akademi.inonu.edu.tr</span> <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </article>
 
-					         <article class="timeline-entry " data-animate-effect="fadeInTop">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-4">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Java (Jakarta EE) <span>2008</span></h2>
-					                  <p> İnönü University Academic Information System (Java (Jakarta EE))</p>
-					               </div>
-					            </div>
-					         </article>
+          <article class="project-card reveal">
+            <div class="project-head">
+              <h3 data-tr="Mezun Bilgi Sistemi" data-en="Alumni Information System">Mezun Bilgi Sistemi</h3>
+              <span class="project-year">2023 –</span>
+            </div>
+            <p data-tr="Üniversite mezunlarının kayıt, iletişim ve etkinlik yönetimini içeren bilgi sistemi."
+               data-en="Information system for university alumni registration, communication and event management.">Üniversite mezunlarının kayıt, iletişim ve etkinlik yönetimini içeren bilgi sistemi.</p>
+            <div class="chip-row">
+              <span class="chip">Jakarta EE</span><span class="chip">Vue.js</span>
+            </div>
+          </article>
 
-							 <article class="timeline-entry " data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2>Java (Jakarta EE) <span>2008</span></h2>
-					                  <p>  İnönü University Tender Automation (Java (Jakarta EE))</p>
-					               </div>
-					            </div>
-					         </article>
+          <article class="project-card reveal">
+            <div class="project-head">
+              <h3 data-tr="ASM Bilişim Sistemi" data-en="Family Health Center System">ASM Bilişim Sistemi</h3>
+              <span class="project-year">2023 –</span>
+            </div>
+            <p data-tr="Aile Sağlığı Merkezi bilgi yönetim sistemi; hasta kayıt ve merkez operasyonlarını dijitalleştirir."
+               data-en="Family Health Center information management system digitizing patient registration and center operations.">Aile Sağlığı Merkezi bilgi yönetim sistemi; hasta kayıt ve merkez operasyonlarını dijitalleştirir.</p>
+            <div class="chip-row">
+              <span class="chip">Jakarta EE</span>
+            </div>
+            <a class="card-link" href="https://asmbul.com/" target="_blank" rel="noopener">
+              <span>asmbul.com</span> <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </article>
 
-					         <article class="timeline-entry begin " data-animate-effect="fadeInBottom">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-none">
-					               </div>
-					            </div>
-					         </article>
-					      </div>
-					   </div>
-				   </div>
-				</div>
-			</section>
-		</section>
+          <article class="project-card reveal">
+            <div class="project-head">
+              <h3 data-tr="Etik Kurulları Otomasyonu" data-en="Ethics Committees Automation">Etik Kurulları Otomasyonu</h3>
+              <span class="project-year">2019 –</span>
+            </div>
+            <p data-tr="Üniversite etik kurullarının başvuru, değerlendirme ve karar süreçlerini yürüten otomasyon sistemi."
+               data-en="Automation system running the application, review and decision processes of the university ethics committees.">Üniversite etik kurullarının başvuru, değerlendirme ve karar süreçlerini yürüten otomasyon sistemi.</p>
+            <div class="chip-row">
+              <span class="chip">Jakarta EE</span>
+            </div>
+          </article>
 
-	</div><!-- end:colorlib-main -->
-	</div><!-- end:container-wrap -->
-	</div><!-- end:colorlib-page -->
+          <article class="project-card reveal">
+            <div class="project-head">
+              <h3 data-tr="Senato & Protokol Otomasyonu" data-en="Senate & Protocol Automation">Senato &amp; Protokol Otomasyonu</h3>
+              <span class="project-year">2019 –</span>
+            </div>
+            <p data-tr="Üniversite senato işleleri ve protokol yazışmalarının dijital olarak yürütüldüğü otomasyon sistemleri."
+               data-en="Automation systems digitizing university senate proceedings and protocol correspondence.">Üniversite senato işleleri ve protokol yazışmalarının dijital olarak yürütüldüğü otomasyon sistemleri.</p>
+            <div class="chip-row">
+              <span class="chip">Jakarta EE</span>
+            </div>
+          </article>
 
+          <article class="project-card reveal">
+            <div class="project-head">
+              <h3 data-tr="Kurumsal Bilgi & İçerik Sistemleri" data-en="Enterprise Info & Content Systems">Kurumsal Bilgi &amp; İçerik Sistemleri</h3>
+              <span class="project-year">2008 –</span>
+            </div>
+            <p data-tr="İçerik yönetim sistemi, akademik bilgi sistemi ve ihale otomasyonunu kapsayan, yıllar içinde sürekli genişletilen kurumsal sistem grubu."
+               data-en="A family of enterprise systems continuously extended over the years: content management system, academic information system and tender automation.">İçerik yönetim sistemi, akademik bilgi sistemi ve ihale otomasyonunu kapsayan, yıllar içinde sürekli genişletilen kurumsal sistem grubu.</p>
+            <div class="chip-row">
+              <span class="chip">Jakarta EE</span><span class="chip">Vue.js</span><span class="chip">PostgreSQL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-	
-	<script src="js/script.js"></script>
-	<script src="js/toggleMenu.js"></script>
-	</body>
+    <!-- ======================= YETENEKLER ======================= -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="08 · Yetenekler" data-en="08 · Skills">08 · Yetenekler</p>
+          <h2 data-tr="Teknolojiler & Yetkinlikler" data-en="Technologies & Expertise">Teknolojiler &amp; Yetkinlikler</h2>
+          <p class="section-sub"
+             data-tr="Projelerimde aktif kullandığım Jakarta EE teknolojileri: Servlet, Faces (JSF), EJB, JPA, JTA, JMS, Security, Mail, JAX-RS, WebSocket ve CDI. Veritabanı olarak PostgreSQL, sunucu tarafında Fedora Linux kullanıyorum."
+             data-en="Jakarta EE technologies I actively use: Servlet, Faces (JSF), EJB, JPA, JTA, JMS, Security, Mail, JAX-RS, WebSocket and CDI. I work with PostgreSQL as the database and Fedora Linux on the server side.">Projelerimde aktif kullandığım Jakarta EE teknolojileri: Servlet, Faces (JSF), EJB, JPA, JTA, JMS, Security, Mail, JAX-RS, WebSocket ve CDI. Veritabanı olarak PostgreSQL, sunucu tarafında Fedora Linux kullanıyorum.</p>
+        </div>
 
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-code" aria-hidden="true"></i> <span data-tr="Programlama Dilleri" data-en="Programming Languages">Programlama Dilleri</span></h3>
+            <div class="chip-row">
+              <span class="chip chip-lg">Java</span><span class="chip chip-lg">Python</span><span class="chip chip-lg">Julia</span><span class="chip chip-lg">JavaScript</span><span class="chip chip-lg">SQL</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-cubes" aria-hidden="true"></i> <span data-tr="Jakarta EE & Backend" data-en="Jakarta EE & Backend">Jakarta EE &amp; Backend</span></h3>
+            <div class="chip-row">
+              <span class="chip">Jakarta Faces (JSF)</span><span class="chip">EJB</span><span class="chip">JPA</span><span class="chip">JTA</span><span class="chip">JMS</span><span class="chip">JAX-RS</span><span class="chip">WebSocket</span><span class="chip">CDI</span><span class="chip">Jakarta Security</span><span class="chip">Jakarta Mail</span><span class="chip">Servlet</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-chart-line" aria-hidden="true"></i> <span data-tr="Yapay Zekâ & Veri" data-en="AI & Data">Yapay Zekâ &amp; Veri</span></h3>
+            <div class="chip-row">
+              <span class="chip">Graph Theory</span><span class="chip">Graph Neural Networks</span><span class="chip">Geometric Deep Learning</span><span class="chip">Graph Visualization</span><span class="chip">PostgreSQL</span><span class="chip">Vue.js</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-terminal" aria-hidden="true"></i> <span data-tr="Araçlar & Platformlar" data-en="Tools & Platforms">Araçlar &amp; Platformlar</span></h3>
+            <div class="chip-row">
+              <span class="chip">Linux (Fedora)</span><span class="chip">macOS</span><span class="chip">LaTeX</span><span class="chip">Git</span><span class="chip" data-tr="Sunucu kurulumu &amp; yönetimi" data-en="Server setup &amp; administration">Sunucu kurulumu &amp; yönetimi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= İLETİŞİM ======================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-tr="09 · İletişim" data-en="09 · Contact">09 · İletişim</p>
+          <h2 data-tr="Benimle İletişime Geçin" data-en="Get in Touch">Benimle İletişime Geçin</h2>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card reveal" href="mailto:mucahit@inonu.edu.tr">
+            <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+            <h3>E-posta</h3>
+            <p>mucahit@inonu.edu.tr</p>
+          </a>
+          <div class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+            <h3 data-tr="Ofis" data-en="Office">Ofis</h3>
+            <p data-tr="İnönü Üniversitesi, Mühendislik Fakültesi, Yazılım Mühendisliği Bölümü, Malatya, Türkiye"
+               data-en="İnönü University, Faculty of Engineering, Department of Software Engineering, Malatya, Türkiye">İnönü Üniversitesi, Mühendislik Fakültesi, Yazılım Mühendisliği Bölümü, Malatya, Türkiye</p>
+          </div>
+          <div class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-id-card"></i></span>
+            <h3 data-tr="Akademik Profiller" data-en="Academic Profiles">Akademik Profiller</h3>
+            <p class="contact-links">
+              <a href="https://orcid.org/0000-0002-4114-1390" target="_blank" rel="noopener">ORCID</a> ·
+              <a href="https://scholar.google.com/citations?user=ifl37bMAAAAJ" target="_blank" rel="noopener">Scholar</a> ·
+              <a href="https://www.scopus.com/authid/detail.uri?authorId=58316107100" target="_blank" rel="noopener">Scopus</a> ·
+              <a href="https://www.webofscience.com/wos/author/record/3050431" target="_blank" rel="noopener">WoS</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Mücahit Soylu ·
+        <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span>
+      </p>
+      <div class="footer-social">
+        <a href="mailto:mucahit@inonu.edu.tr" aria-label="E-posta"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://github.com/imge-net" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/imge-net" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+      </div>
+      <button type="button" class="to-top" id="to-top" aria-label="Yukarı dön" data-tr-aria="Yukarı dön" data-en-aria="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </button>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
-

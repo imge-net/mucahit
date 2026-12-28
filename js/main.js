@@ -290,6 +290,7 @@
   var showcaseDots = [];
   var stageProgress = null;
   var showcaseActive = -1;
+  var stageScenes = [];
 
   if (showcase) {
     showcaseSlides = Array.prototype.slice.call(showcase.querySelectorAll('.stage-slide'));
@@ -326,6 +327,9 @@
       });
       showcaseDots.forEach(function (dot, i) {
         dot.classList.toggle('is-active', i === best);
+      });
+      stageScenes.forEach(function (sc, i) {
+        if (sc) sc.activate(i === best);
       });
     }
 
@@ -665,154 +669,297 @@
   }
 
   /* ---------------------------------------------------------
-     11) Araştırma sahnesi — yıldız tozu ve yörünge izleri
-     "7" sahnesindeki gibi: sahnede süzülen parıltılı yıldızlar
-     ve yavaşça dalgalanan yörünge izleri. Tuval, slayt
-     görsellerinin arkasında şeffaf zeminde çalışır; renkler
-     referans palettir.
+     11) Araştırma sahnesi — "7" gibi oluşan graf parçacıkları
+     Hero'daki 7 sahnesiyle aynı motor: ışık noktaları saçılmış
+     yörüngeden toplanarak az düğümlü bir graf kurar, bekler,
+     dağılır ve döngüye girer. Sahnenin etkin slaytının tuvali
+     çalışır; renkler referans palettir (koyu sahne zemini).
      --------------------------------------------------------- */
-  var stageStars = document.querySelector('.stage-stars');
-  if (stageStars) initStageStars(stageStars);
+  var SHAPES = {
+    partition: {
+      seed: 6101,
+      nodes: [
+        { x: 215, y: 240, r: 24, c: 0 }, { x: 335, y: 288, r: 24, c: 0 },
+        { x: 200, y: 425, r: 24, c: 0 }, { x: 320, y: 458, r: 24, c: 0 },
+        { x: 487, y: 243, r: 24, c: 1 }, { x: 603, y: 288, r: 24, c: 1 },
+        { x: 472, y: 430, r: 24, c: 1 }, { x: 588, y: 460, r: 24, c: 1 }
+      ],
+      edges: [
+        [215, 240, 335, 288, 0, 0.86], [335, 288, 320, 458, 0, 0.86],
+        [320, 458, 200, 425, 0, 0.86], [200, 425, 215, 240, 0, 0.86],
+        [215, 240, 320, 458, 0, 0.86],
+        [487, 243, 603, 288, 1, 0.86], [603, 288, 588, 460, 1, 0.86],
+        [588, 460, 472, 430, 1, 0.86], [472, 430, 487, 243, 1, 0.86],
+        [487, 243, 588, 460, 1, 0.86],
+        [335, 288, 487, 243, 3, 0.96], [320, 458, 472, 430, 3, 0.96]
+      ]
+    },
+    gnn: {
+      seed: 6202,
+      nodes: [
+        { x: 210, y: 250, r: 22, c: 1 }, { x: 210, y: 345, r: 22, c: 3 }, { x: 210, y: 440, r: 22, c: 1 },
+        { x: 400, y: 215, r: 22, c: 0 }, { x: 400, y: 315, r: 22, c: 0 },
+        { x: 400, y: 415, r: 22, c: 3 }, { x: 400, y: 515, r: 22, c: 0 },
+        { x: 590, y: 250, r: 22, c: 2 }, { x: 590, y: 345, r: 22, c: 3 }, { x: 590, y: 440, r: 22, c: 2 }
+      ],
+      edges: [
+        [210, 250, 400, 215, 1, 0.82], [210, 250, 400, 315, 1, 0.82],
+        [210, 345, 400, 315, 1, 0.82], [210, 440, 400, 415, 1, 0.82],
+        [210, 440, 400, 515, 1, 0.82],
+        [400, 215, 590, 250, 0, 0.82], [400, 315, 590, 250, 0, 0.82],
+        [400, 315, 590, 345, 0, 0.82], [400, 515, 590, 440, 0, 0.82],
+        [210, 345, 400, 415, 3, 1], [400, 415, 590, 345, 3, 1]
+      ]
+    },
+    cyber: {
+      seed: 6303,
+      nodes: [
+        { x: 400, y: 355, r: 30, c: 3 },
+        { x: 225, y: 245, r: 23, c: 1 },
+        { x: 580, y: 235, r: 23, c: 0 },
+        { x: 235, y: 480, r: 23, c: 0 },
+        { x: 585, y: 470, r: 23, c: 1 }
+      ],
+      edges: [
+        [400, 355, 225, 245, 3, 1], [400, 355, 580, 235, 0, 0.82],
+        [400, 355, 235, 480, 0, 0.82], [400, 355, 585, 470, 3, 1],
+        [225, 245, 235, 480, 1, 0.75], [580, 235, 585, 470, 0, 0.7],
+        [225, 245, 580, 235, 1, 0.65]
+      ]
+    },
+    viz: {
+      seed: 6404,
+      nodes: [
+        { x: 400, y: 350, r: 32, c: 0 },
+        { x: 400, y: 165, r: 22, c: 1 },
+        { x: 623, y: 292, r: 22, c: 0 },
+        { x: 538, y: 505, r: 22, c: 3 },
+        { x: 262, y: 505, r: 22, c: 2 },
+        { x: 177, y: 292, r: 22, c: 3 },
+        { x: 672, y: 470, r: 15, c: 0 }
+      ],
+      edges: [
+        [400, 350, 400, 165, 1, 0.86], [400, 350, 623, 292, 0, 0.86],
+        [400, 350, 538, 505, 3, 0.92], [400, 350, 262, 505, 2, 0.86],
+        [400, 350, 177, 292, 3, 0.92], [538, 505, 672, 470, 3, 0.85]
+      ]
+    }
+  };
 
-  function initStageStars(canvas) {
+  var shapeCanvases = document.querySelectorAll('.stage-shape');
+  if (shapeCanvases.length) {
+    Array.prototype.forEach.call(shapeCanvases, function (cv) {
+      var scene = initShapeScene(cv, SHAPES[cv.getAttribute('data-shape')]);
+      if (scene) stageScenes.push(scene);
+    });
+    if ('IntersectionObserver' in window && showcase) {
+      new IntersectionObserver(function (entries) {
+        var vis = entries[0].isIntersecting;
+        stageScenes.forEach(function (sc) { sc.setVisible(vis); });
+      }, { threshold: 0.05 }).observe(showcase.querySelector('.showcase-stage'));
+    }
+  }
+
+  function initShapeScene(canvas, def) {
     var ctx = canvas.getContext('2d');
-    if (!ctx) return;
+    if (!ctx || !def) return null;
 
-    var TAU = Math.PI * 2;
-    var DUR = 16;
-    var seed = 5027;
+    var LW = 800, LH = 680, CX = 400, CY = 345;
+    var TAU = Math.PI * 2, DURATION = 10, HOLD = 7.04;
+    var seed = def.seed || 7027;
     function rand() { seed = (Math.imul(1664525, seed) + 1013904223) >>> 0; return seed / 4294967296; }
+    function ease(x) { return x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x); }
 
-    function sprite(rgb) {
+    function makeSprite(rgb) {
       var c = document.createElement('canvas');
-      c.width = c.height = 32;
+      c.width = c.height = 48;
       var k = c.getContext('2d');
-      var g = k.createRadialGradient(16, 16, 0, 16, 16, 16);
-      [[0, 1], [0.16, 1], [0.3, 0.65], [0.5, 0.18], [0.75, 0.04], [1, 0]].forEach(function (s) {
+      var g = k.createRadialGradient(24, 24, 0, 24, 24, 24);
+      [[0, 1], [0.14, 1], [0.23, 0.77], [0.35, 0.22], [0.58, 0.06], [1, 0]].forEach(function (s) {
         g.addColorStop(s[0], 'rgba(' + rgb + ',' + s[1] + ')');
       });
       k.fillStyle = g;
-      k.fillRect(0, 0, 32, 32);
+      k.fillRect(0, 0, 48, 48);
       return c;
     }
-    var inks = {
-      teal: sprite('50,241,215'),
-      blue: sprite('86,173,255'),
-      mint: sprite('169,255,246'),
-      amber: sprite('255,187,91')
-    };
-    var keys = ['teal', 'teal', 'teal', 'blue', 'blue', 'mint', 'amber'];
+    // 0 turkuaz, 1 mavi, 2 nane, 3 kehribar (referans palet)
+    var ink = ['32,241,215', '86,173,255', '169,255,246', '255,187,91'].map(makeSprite);
 
-    var stars = [];
-    seed = 5027;
-    for (var i = 0; i < 64; i++) {
-      stars.push({
-        nx: rand(), ny: rand(), p: rand() * TAU, tw: 1.1 + rand() * 1.8,
-        s: 1.3 + Math.pow(rand(), 2.2) * 5.2,
-        color: keys[Math.floor(rand() * keys.length)],
-        amp: 0.38 + rand() * 0.5
+    // --- hedef noktalar: düğüm diskleri + kenar çizgileri
+    var points = [];
+    function addPoint(x, y, c, s, w) {
+      points.push({
+        x: x - CX, y: y - CY, c: c, s: s, w: w,
+        a: rand() * TAU, r: 229 + rand() * 106,
+        z: (rand() - 0.5) * 45, phase: rand(),
+        delay: 0.54 * Math.min(1, Math.max(0, (y - 120) / 430)) + 0.46 * rand()
       });
     }
+    def.nodes.forEach(function (n) {
+      var step = 4.2;
+      for (var gy = -n.r; gy <= n.r; gy += step) {
+        for (var gx = -n.r; gx <= n.r; gx += step) {
+          var jx = gx + (rand() - 0.5) * step, jy = gy + (rand() - 0.5) * step;
+          var dd = Math.sqrt(jx * jx + jy * jy) / n.r;
+          if (dd > 1) continue;
+          if (rand() > 0.55 + 0.45 * (1 - dd * dd)) continue;
+          addPoint(n.x + jx, n.y + jy, n.c, (5.4 + rand() * 4.4) * (1.04 - 0.28 * dd), 1);
+        }
+      }
+    });
+    (def.edges || []).forEach(function (e) {
+      var x1 = e[0], y1 = e[1], x2 = e[2], y2 = e[3], c = e[4], w = e[5] || 0.72;
+      var dx = x2 - x1, dy = y2 - y1, len = Math.sqrt(dx * dx + dy * dy) || 1;
+      var ux = dx / len, uy = dy / len, nx = -uy, ny = ux;
+      var n = Math.max(1, Math.round(len / 5));
+      for (var i = 0; i < n; i++) {
+        var d0 = (i + 0.5) * len / n;
+        for (var k = 0; k < 2; k++) {
+          var off = (rand() - 0.5) * 5.5;
+          var al = d0 + (rand() - 0.5) * (len / n);
+          addPoint(x1 + ux * al + nx * off, y1 + uy * al + ny * off, c, 4.0 + rand() * 2.6, w);
+        }
+      }
+    });
 
-    var running = false, inView = true, job = 0, begin = 0, prev = -1, at = 0;
-    var cw = 0, ch = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
-
-    function resize() {
-      var w = canvas.clientWidth, h = canvas.clientHeight;
-      if (!w || !h) return;
-      cw = w; ch = h;
-      canvas.width = Math.round(w * dpr);
-      canvas.height = Math.round(h * dpr);
-      if (!running) draw(at || 3.2);
+    // --- yıldız tozu
+    var stars = [];
+    for (var si = 0; si < 250; si++) {
+      stars.push({ x: rand() * LW, y: rand() * LH, p: rand() * TAU, s: Math.pow(rand(), 3) * 7 + 2 });
     }
 
     function draw(t) {
-      var w = canvas.width, h = canvas.height;
-      if (!w || !h) return;
-      var sc = dpr;
-      var a = t * TAU / DUR;
-
-      ctx.clearRect(0, 0, w, h);
+      var cw = canvas.width, chh = canvas.height;
+      if (!cw || !chh) return;
+      ctx.setTransform(cw / LW, 0, 0, chh / LH, 0, 0);
+      ctx.clearRect(0, 0, LW, LH);
       ctx.globalCompositeOperation = 'lighter';
+      ctx.globalAlpha = 1;
+      var a = t * TAU / DURATION;
 
-      function dot(x, y, r, key, b) {
-        if (b <= 0.01) return;
-        ctx.globalAlpha = b > 1 ? 1 : b;
-        ctx.drawImage(inks[key], x - r, y - r, r * 2, r * 2);
+      function dot(x, y, r, c, b) {
+        ctx.globalAlpha = b * ease(x / 105) * ease((LW - x) / 72) * ease(y / 80) * ease((LH - y) / 80);
+        ctx.drawImage(ink[c], x - r, y - r, r * 2, r * 2);
       }
 
-      // İki yörünge izi: hafifçe dalgalanan elipsler + üzerlerinde süzülen noktalar
+      for (var i = 0; i < stars.length; i++) {
+        var st = stars[i];
+        dot(st.x + 11 * Math.cos(a + st.p), st.y + 14 * Math.sin(a + st.p), st.s, 1, 0.36 + 0.22 * Math.sin(2 * a + st.p));
+      }
+
+      // İki yörüngede ilerleyen ince ışık izleri
       for (var j = 0; j < 2; j++) {
-        var rx = w * 0.41 + Math.sin(a * 0.5 + j * 2.1) * w * 0.012;
-        var ry = h * 0.3 + Math.cos(a * 0.43 + j) * h * 0.014;
-        var cy = h * 0.44;
-        ctx.strokeStyle = j ? 'rgb(86,173,255)' : 'rgb(50,241,215)';
-        ctx.lineWidth = Math.max(0.6, sc * 0.7);
-        ctx.globalAlpha = 0.075;
-        ctx.beginPath();
-        ctx.ellipse(w / 2, cy, rx, ry, 0, 0, TAU);
-        ctx.stroke();
-        for (var k = 0; k < 14; k++) {
-          var u = (j ? -0.7 : 0.9) * a + TAU * k / 14 + j * 0.6;
-          var px = w / 2 + Math.cos(u) * rx;
-          var py = cy + Math.sin(u) * ry;
-          var pr = (1.4 + 1.7 * Math.abs(Math.sin(u * 2 + a))) * sc;
-          dot(px, py, pr, j ? 'blue' : 'teal', 0.3 + 0.22 * Math.sin(a * 2 + k * 1.3 + j));
+        for (var k = 0; k < 18; k++) {
+          var b = k / 18 * TAU + 0.4 * Math.sin(a);
+          var ang = (j ? -0.64 : 0.49) + 0.08 * Math.cos(a + j);
+          var ca = Math.cos(ang), sa = Math.sin(ang);
+          ctx.lineWidth = 0.85;
+          ctx.strokeStyle = j ? '#43bafa' : '#29efcf';
+          ctx.beginPath();
+          for (var q = 0; q <= 110; q++) {
+            var u = q / 110 * TAU;
+            var rr = 332 + 19 * Math.sin(3 * u + b + a) + 13 * Math.cos(b);
+            var xx = rr * Math.cos(u), yy = (232 + 26 * Math.cos(b)) * Math.sin(u) + 22 * Math.sin(u * 2 + a + b);
+            var px = CX + xx * ca - yy * sa, py = CY + xx * sa + yy * ca;
+            ctx.lineTo(px, py);
+            if (k % 3 === 0 && (q + 7 * k) % 17 === 0) dot(px, py, 5 + k * 0.19, j, 0.52);
+          }
+          ctx.globalAlpha = 0.105;
+          ctx.stroke();
         }
       }
-      ctx.globalAlpha = 1;
 
-      // Yıldız tozu: sahnede yavaşça süzülüp parıldar
-      for (var n = 0; n < stars.length; n++) {
-        var st = stars[n];
-        var x = st.nx * w + Math.cos(a + st.p) * 9 * sc;
-        var y = st.ny * h + Math.sin(a * 1.1 + st.p) * 11 * sc;
-        var alpha = st.amp * (0.3 + 0.5 * (0.5 + 0.5 * Math.sin(a * st.tw + st.p)));
-        dot(x, y, st.s * sc * 1.55, st.color, alpha);
+      // Parçacıklar: saçılmış yörüngeden hedefe yaklaşıp grafı kurar, sonra dağılır
+      for (var n = 0; n < points.length; n++) {
+        var p = points[n];
+        var f = ease((t - 0.12 - 1.58 * p.delay) / 1.56) * (1 - ease((t - HOLD - 1.38 * p.phase) / 1.58));
+        var u2 = p.a + a * 2 + p.r * 0.011;
+        var b2 = 1.2 * Math.sin(u2 * 2 + a) + p.phase * 5;
+        var r2 = p.r + 25 * Math.cos(b2), v2 = r2 * Math.sin(u2);
+        var ox = r2 * Math.cos(u2), oy = v2 * 0.86 + 53 * Math.cos(b2 + u2), oz = 117 * Math.sin(u2) + 65 * Math.sin(b2);
+        var theta = 0.15 * Math.sin(a * 2);
+        var tx = p.x * Math.cos(theta) + p.z * Math.sin(theta);
+        var tz = p.z * Math.cos(theta) - p.x * Math.sin(theta);
+        var zz = oz + (tz - oz) * f;
+        var depth = 1050 / (1050 - zz);
+        var fx = CX + (ox + (tx - ox) * f) * depth;
+        var fy = CY + (oy + (p.y - oy) * f) * depth + 6 * Math.sin(a);
+        var alpha = p.w * (0.39 + 0.32 * f) * (0.84 + 0.16 * Math.sin(a * 3 + p.a));
+        dot(fx, fy, p.s * depth, p.c, alpha);
       }
+
+      // Çevrede dönen iri parıltılar
+      for (var h = 0; h < 15; h++) {
+        var hu = a + TAU * h / 15, hr = 318 + 24 * Math.cos(h * 4 + a);
+        dot(CX + Math.cos(hu) * hr, CY + Math.sin(hu) * hr * 0.88, 14 + 8 * Math.cos(a + h), h % 5 === 0 ? 3 : 0, 0.82);
+      }
+
       ctx.globalAlpha = 1;
       ctx.globalCompositeOperation = 'source-over';
     }
 
+    var active = false, visible = true, running = false, job = 0, begin = 0, at = 0, prev = -1;
+
+    function resize() {
+      var w = canvas.clientWidth, h = canvas.clientHeight;
+      if (!w || !h) return;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var nw = Math.round(w * dpr), nh = Math.round(h * dpr);
+      if (canvas.width !== nw || canvas.height !== nh) {
+        canvas.width = nw;
+        canvas.height = nh;
+      }
+    }
+
     function frame(now) {
       if (!running) return;
-      if (now - prev > 1000 / 30) {
-        at = ((now - begin) / 1000) % DUR;
+      if (now - prev > 1000 / 32) {
+        at = ((now - begin) / 1000) % DURATION;
         draw(at);
         prev = now;
       }
       job = requestAnimationFrame(frame);
     }
-    function start() {
-      cancelAnimationFrame(job);
-      if (reduceMotion || !inView || document.hidden) { draw(3.2); return; }
-      begin = performance.now() - 1000 * at;
-      prev = -1;
-      running = true;
-      job = requestAnimationFrame(frame);
-    }
-    function stop() { running = false; cancelAnimationFrame(job); }
 
-    // Not: yıldızlar normalize koordinatlarla çizilir; resize bir sonraki karede yansır
+    function sync() {
+      var should = active && visible && !document.hidden && !reduceMotion;
+      if (should) {
+        if (!running) {
+          begin = performance.now() - at * 1000;
+          prev = -1;
+          running = true;
+          job = requestAnimationFrame(frame);
+        }
+      } else {
+        running = false;
+        cancelAnimationFrame(job);
+        if (active && reduceMotion && canvas.width) draw(HOLD);
+      }
+    }
+
     resize();
-    if (reduceMotion) draw(3.2);
-    else start();
-
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) {
-        inView = entries[0].isIntersecting;
-        if (inView && !reduceMotion) start(); else stop();
-      }, { threshold: 0.05 }).observe(canvas);
-    }
-    document.addEventListener('visibilitychange', function () {
-      if (document.hidden) stop();
-      else if (!reduceMotion && inView) start();
-    });
+    document.addEventListener('visibilitychange', sync);
     var resizeTimer = 0;
     window.addEventListener('resize', function () {
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(function () { resize(); if (!running) draw(at || 3.2); }, 150);
+      resizeTimer = setTimeout(function () {
+        resize();
+        if (!running && active && canvas.width) draw(at || HOLD);
+      }, 150);
     });
+
+    return {
+      activate: function (on) {
+        active = on;
+        if (on) {
+          at = 0;
+          resize();
+          if (ctx) ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+        sync();
+      },
+      setVisible: function (v) { visible = v; sync(); }
+    };
   }
 
   var yearEl = document.getElementById('year');

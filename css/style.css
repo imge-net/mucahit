@@ -22,8 +22,8 @@
   --fs-step: clamp(1.5rem, 2.5vw, 1.875rem);   /* 24–30   adım başlığı */
   --fs-section: clamp(2rem, 4.2vw, 3rem);      /* 32–48   tüm bölüm başlıkları */
   --fs-statement: clamp(1.625rem, 3.3vw, 2.5rem); /* 26–40 büyük ifade */
-  --fs-display: clamp(3rem, 8.2vw, 6rem);      /* 48–96   hero başlığı */
-  --fs-cta: clamp(2.5rem, 6.5vw, 4.5rem);      /* 40–72   kapanış başlığı */
+  --fs-display: clamp(2.5rem, 5.2vw, 4rem);      /* 40–64   hero başlığı */
+  --fs-cta: clamp(2.25rem, 5vw, 3.5rem);         /* 36–56   kapanış başlığı */
 
   /* Boşluk & ölçü ritmi */
   --space-1: 0.25rem;

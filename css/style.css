@@ -715,14 +715,27 @@ h2 {
   align-items: start;
 }
 
+/* Araştırma sahnesi — tema uyumlu renkler (açık/koyu) */
+:root {
+  --stage-halo: radial-gradient(closest-side at 50% 46%, rgba(50, 241, 215, 0.26) 0%, rgba(86, 173, 255, 0.11) 46%, rgba(86, 173, 255, 0) 100%);
+  --stage-accent: #b8740e;
+  --stage-dot: rgba(29, 29, 31, 0.3);
+  --stage-dot-active: #0fae98;
+}
+[data-theme="dark"] {
+  --stage-halo: radial-gradient(closest-side at 50% 46%, #0c3a55 0%, #062739 44%, rgba(6, 20, 35, 0) 100%);
+  --stage-accent: #ffbb5b;
+  --stage-dot: rgba(169, 255, 246, 0.32);
+  --stage-dot-active: #32f1d7;
+}
+
 .showcase-stage {
   position: sticky;
   top: calc(var(--header-h) + 24px);
   height: min(58vh, 484px);
   /* Kenarları görünmeyen yumuşak hale: closest-side → dikdörtgen sınırına
      ulaşmadan şeffaflığa karışır, çerçeve/köşe görünmez. */
-  background:
-    radial-gradient(closest-side at 50% 46%, #0c3a55 0%, #062739 44%, rgba(6, 20, 35, 0) 100%);
+  background: var(--stage-halo);
   isolation: isolate;
 }
 .stage-slide {
@@ -752,7 +765,7 @@ h2 {
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  color: #eafcff;
+  color: var(--text);
   font-family: var(--font-display);
   font-size: var(--fs-card);
   font-weight: 600;
@@ -761,7 +774,7 @@ h2 {
 }
 .slide-num {
   flex-shrink: 0;
-  color: #ffbb5b;
+  color: var(--stage-accent);
   font-family: var(--font-text);
   font-size: var(--fs-badge);
   font-weight: 700;
@@ -780,13 +793,13 @@ h2 {
   width: 7px;
   height: 7px;
   border-radius: var(--radius-pill);
-  background: rgba(169, 255, 246, 0.32);
+  background: var(--stage-dot);
   transition: width 0.4s var(--ease-out), background-color 0.35s ease;
 }
 .stage-dots span.is-active {
   width: 24px;
-  background: #32f1d7;
-  box-shadow: 0 0 12px rgba(50, 241, 215, 0.85);
+  background: var(--stage-dot-active);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--stage-dot-active) 60%, transparent);
 }
 
 .showcase-steps { display: flex; flex-direction: column; }

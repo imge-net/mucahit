@@ -782,8 +782,17 @@
       k.fillRect(0, 0, 48, 48);
       return c;
     }
-    // 0 turkuaz, 1 mavi, 2 nane, 3 kehribar (referans palet)
-    var ink = ['32,241,215', '86,173,255', '169,255,246', '255,187,91'].map(makeSprite);
+    // 0 turkuaz, 1 mavi, 2 nane, 3 kehribar — koyu temada referans palet,
+    // açık temada aynı tonların açık zeminde okunur koyu varyantı
+    var PALETTES = {
+      dark: ['32,241,215', '86,173,255', '169,255,246', '255,187,91'],
+      light: ['0,150,134', '40,112,204', '24,146,134', '186,116,16']
+    };
+    var sprites = {};
+    Object.keys(PALETTES).forEach(function (th) {
+      sprites[th] = PALETTES[th].map(makeSprite);
+    });
+    function currentTheme() { return doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
 
     // --- hedef noktalar: düğüm diskleri + kenar çizgileri
     var points = [];
@@ -822,51 +831,21 @@
       }
     });
 
-    // --- yıldız tozu
-    var stars = [];
-    for (var si = 0; si < 250; si++) {
-      stars.push({ x: rand() * LW, y: rand() * LH, p: rand() * TAU, s: Math.pow(rand(), 3) * 7 + 2 });
-    }
-
     function draw(t) {
       var cw = canvas.width, chh = canvas.height;
       if (!cw || !chh) return;
+      var th = currentTheme();
+      var ink = sprites[th];
+      var light = th === 'light';
       ctx.setTransform(cw / LW, 0, 0, chh / LH, 0, 0);
       ctx.clearRect(0, 0, LW, LH);
-      ctx.globalCompositeOperation = 'lighter';
+      ctx.globalCompositeOperation = light ? 'source-over' : 'lighter';
       ctx.globalAlpha = 1;
       var a = t * TAU / DURATION;
 
       function dot(x, y, r, c, b) {
         ctx.globalAlpha = b * ease(x / 105) * ease((LW - x) / 72) * ease(y / 80) * ease((LH - y) / 80);
         ctx.drawImage(ink[c], x - r, y - r, r * 2, r * 2);
-      }
-
-      for (var i = 0; i < stars.length; i++) {
-        var st = stars[i];
-        dot(st.x + 11 * Math.cos(a + st.p), st.y + 14 * Math.sin(a + st.p), st.s, 1, 0.36 + 0.22 * Math.sin(2 * a + st.p));
-      }
-
-      // İki yörüngede ilerleyen ince ışık izleri
-      for (var j = 0; j < 2; j++) {
-        for (var k = 0; k < 18; k++) {
-          var b = k / 18 * TAU + 0.4 * Math.sin(a);
-          var ang = (j ? -0.64 : 0.49) + 0.08 * Math.cos(a + j);
-          var ca = Math.cos(ang), sa = Math.sin(ang);
-          ctx.lineWidth = 0.85;
-          ctx.strokeStyle = j ? '#43bafa' : '#29efcf';
-          ctx.beginPath();
-          for (var q = 0; q <= 110; q++) {
-            var u = q / 110 * TAU;
-            var rr = 332 + 19 * Math.sin(3 * u + b + a) + 13 * Math.cos(b);
-            var xx = rr * Math.cos(u), yy = (232 + 26 * Math.cos(b)) * Math.sin(u) + 22 * Math.sin(u * 2 + a + b);
-            var px = CX + xx * ca - yy * sa, py = CY + xx * sa + yy * ca;
-            ctx.lineTo(px, py);
-            if (k % 3 === 0 && (q + 7 * k) % 17 === 0) dot(px, py, 5 + k * 0.19, j, 0.52);
-          }
-          ctx.globalAlpha = 0.105;
-          ctx.stroke();
-        }
       }
 
       // Parçacıklar: saçılmış yörüngeden hedefe yaklaşıp grafı kurar, sonra dağılır
@@ -885,13 +864,8 @@
         var fx = CX + (ox + (tx - ox) * f) * depth;
         var fy = CY + (oy + (p.y - oy) * f) * depth + 6 * Math.sin(a);
         var alpha = p.w * (0.39 + 0.32 * f) * (0.84 + 0.16 * Math.sin(a * 3 + p.a));
+        if (light) alpha = alpha * 1.16;
         dot(fx, fy, p.s * depth, p.c, alpha);
-      }
-
-      // Çevrede dönen iri parıltılar
-      for (var h = 0; h < 15; h++) {
-        var hu = a + TAU * h / 15, hr = 318 + 24 * Math.cos(h * 4 + a);
-        dot(CX + Math.cos(hu) * hr, CY + Math.sin(hu) * hr * 0.88, 14 + 8 * Math.cos(a + h), h % 5 === 0 ? 3 : 0, 0.82);
       }
 
       ctx.globalAlpha = 1;
@@ -939,6 +913,10 @@
 
     resize();
     document.addEventListener('visibilitychange', sync);
+    // Tema değişince (açık/koyu) sahne paleti de değişir; duraklamışsa anında yeniden çiz
+    new MutationObserver(function () {
+      if (!running && active && canvas.width) draw(at || HOLD);
+    }).observe(doc, { attributes: true, attributeFilter: ['data-theme'] });
     var resizeTimer = 0;
     window.addEventListener('resize', function () {
       clearTimeout(resizeTimer);

@@ -1,6 +1,6 @@
 /* ============================================================
    Mücahit Soylu — Akademik Kişisel Site
-   Dil (TR/EN), tema, grafik animasyonu ve etkileşimler
+   Dil, tema, kaydırma etkileşimleri, vitrin, filtre, karusel
    ============================================================ */
 (function () {
   'use strict';
@@ -9,22 +9,41 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------------------------------------------------------
-     1) Dil yönetimi (TR / EN)
+     1) Dil (TR / EN)
   --------------------------------------------------------- */
   var TITLES = {
     tr: 'Dr. Mücahit Soylu — İnönü Üniversitesi',
     en: 'Dr. Mücahit Soylu — İnönü University'
   };
-
   var langTr = document.getElementById('lang-tr');
   var langEn = document.getElementById('lang-en');
+  var scrollWordEls = Array.prototype.slice.call(document.querySelectorAll('[data-scroll-words]'));
+
+  function splitScrollWords(el) {
+    var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+    if (!text) return;
+    var words = text.split(' ');
+    el.textContent = '';
+    var frag = document.createDocumentFragment();
+    words.forEach(function (w, i) {
+      var s = document.createElement('span');
+      s.className = 'sw';
+      s.textContent = w;
+      frag.appendChild(s);
+      if (i < words.length - 1) frag.appendChild(document.createTextNode(' '));
+    });
+    el.appendChild(frag);
+    el._words = Array.prototype.slice.call(el.children);
+  }
+
+  function rebuildScrollWords() {
+    scrollWordEls.forEach(function (el) { splitScrollWords(el); });
+  }
 
   function applyLang(lang) {
     if (lang !== 'tr' && lang !== 'en') lang = 'tr';
-
     doc.setAttribute('lang', lang);
 
-    /* Metin ve aria-label çevirileri */
     document.querySelectorAll('[data-tr]').forEach(function (el) {
       var value = el.getAttribute('data-' + lang);
       if (value !== null) el.textContent = value;
@@ -42,6 +61,12 @@
     }
 
     try { localStorage.setItem('ms-lang', lang); } catch (e) { /* yoksay */ }
+
+    rebuildScrollWords();
+    updateScrollWords();
+
+    var activeLink = document.querySelector('.main-nav a.active');
+    if (activeLink) moveIndicator(activeLink);
   }
 
   function currentLang() {
@@ -56,7 +81,7 @@
   if (langEn) langEn.addEventListener('click', function () { applyLang('en'); });
 
   /* ---------------------------------------------------------
-     2) Tema yönetimi (açık / koyu)
+     2) Tema (açık / koyu)
   --------------------------------------------------------- */
   var themeToggle = document.getElementById('theme-toggle');
 
@@ -68,7 +93,6 @@
       themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Açık temaya geç' : 'Switch to dark theme');
     }
     try { localStorage.setItem('ms-theme', theme); } catch (e) { /* yoksay */ }
-    drawGraphStatic(); /* graf rengini temaya göre yenile */
   }
 
   if (themeToggle) {
@@ -78,18 +102,75 @@
   }
 
   /* ---------------------------------------------------------
-     3) Üst menü: kaydırma durumu, aktif bağlantı, mobil menü
+     3) Kaydırma, üst menü, kayan gösterge, mobil menü
   --------------------------------------------------------- */
   var header = document.getElementById('site-header');
   var navToggle = document.getElementById('nav-toggle');
   var mainNav = document.getElementById('main-nav');
   var toTop = document.getElementById('to-top');
+  var progressBar = document.getElementById('scroll-progress-bar');
+  var toTopRingCircle = toTop ? toTop.querySelector('.to-top-ring circle') : null;
+  var navIndicator = document.querySelector('.nav-indicator');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var scrollTicking = false;
 
-  window.addEventListener('scroll', function () {
+  function moveIndicator(link) {
+    if (!navIndicator || !link || !link.parentElement) return;
+    if (window.matchMedia('(max-width: 880px)').matches) return;
+    navIndicator.style.width = link.offsetWidth + 'px';
+    navIndicator.style.transform = 'translateX(' + link.offsetLeft + 'px)';
+    navIndicator.classList.add('ready');
+  }
+
+  function updateScroll() {
     var y = window.scrollY || doc.scrollTop;
+    var max = Math.max(1, doc.scrollHeight - window.innerHeight);
+    var p = Math.min(1, Math.max(0, y / max));
+
     if (header) header.classList.toggle('scrolled', y > 8);
-    if (toTop) toTop.classList.toggle('visible', y > 600);
-  }, { passive: true });
+
+    if (toTop) {
+      toTop.classList.toggle('visible', y > 600);
+      if (toTopRingCircle) {
+        toTopRingCircle.style.strokeDashoffset = String(125.66 * (1 - p));
+      }
+    }
+    if (progressBar) progressBar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+
+    if (y < window.innerHeight * 0.45) {
+      navLinks.forEach(function (a) { a.classList.remove('active'); });
+      if (navIndicator) navIndicator.classList.remove('ready');
+    }
+
+    var heroSection = document.getElementById('hero');
+    if (heroSection) {
+      var hp = Math.min(1, Math.max(0, y / Math.max(1, heroSection.offsetHeight)));
+      heroSection.style.setProperty('--hp', hp.toFixed(3));
+    }
+
+    updateShowcase();
+    updateScrollWords();
+
+    scrollTicking = false;
+  }
+
+  function requestScrollUpdate() {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      requestAnimationFrame(updateScroll);
+    }
+  }
+
+  window.addEventListener('scroll', requestScrollUpdate, { passive: true });
+  window.addEventListener('resize', requestScrollUpdate, { passive: true });
+
+  function closeMobileNav() {
+    if (!mainNav || !navToggle) return;
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    var icon = navToggle.querySelector('i');
+    if (icon) icon.className = 'fa-solid fa-bars';
+  }
 
   if (navToggle && mainNav) {
     navToggle.addEventListener('click', function () {
@@ -99,12 +180,10 @@
       if (icon) icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
     });
     mainNav.addEventListener('click', function (e) {
-      if (e.target.closest('a')) {
-        mainNav.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
-        var icon = navToggle.querySelector('i');
-        if (icon) icon.className = 'fa-solid fa-bars';
-      }
+      if (e.target.closest('a')) closeMobileNav();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeMobileNav();
     });
   }
 
@@ -114,8 +193,7 @@
     });
   }
 
-  /* Bölüm vurgusu (nav active) */
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  /* Bölüm vurgusu (nav active + kayan gösterge) */
   var sectionMap = {};
   navLinks.forEach(function (a) {
     var id = a.getAttribute('href').slice(1);
@@ -128,7 +206,10 @@
       if (entry.isIntersecting) {
         navLinks.forEach(function (a) { a.classList.remove('active'); });
         var link = sectionMap[entry.target.id];
-        if (link) link.classList.add('active');
+        if (link) {
+          link.classList.add('active');
+          moveIndicator(link);
+        }
       }
     });
   }, { rootMargin: '-40% 0px -55% 0px' });
@@ -138,11 +219,10 @@
   });
 
   /* ---------------------------------------------------------
-     4) Görünüm animasyonları (reveal) — hafif kademeli
+     4) Görünüm animasyonları (reveal)
   --------------------------------------------------------- */
   var revealEls = document.querySelectorAll('.reveal');
-  revealEls.forEach(function (el, i) {
-    /* Aynı ebeveyn içindeki kardeşlere küçük gecikme ver */
+  revealEls.forEach(function (el) {
     var siblings = el.parentElement ? el.parentElement.children : [];
     var idx = Array.prototype.indexOf.call(siblings, el);
     el.style.setProperty('--reveal-delay', Math.min(idx * 70, 350) + 'ms');
@@ -160,143 +240,242 @@
   revealEls.forEach(function (el) { revealObserver.observe(el); });
 
   /* ---------------------------------------------------------
-     5) Hero: graf ağı canvas animasyonu (tematik: graf teorisi)
+     5) Zaman çizelgesi: scroll ile çizilen çizgi
   --------------------------------------------------------- */
-  var canvas = document.getElementById('graph-canvas');
-  var ctx = canvas ? canvas.getContext('2d') : null;
-  var nodes = [];
-  var W = 0, H = 0, dpr = 1;
-  var animRunning = false;
-
-  function graphColors() {
-    var dark = doc.getAttribute('data-theme') === 'dark';
-    return {
-      node: dark ? 'rgba(217, 166, 46, 0.75)' : 'rgba(150, 112, 10, 0.55)',
-      edge: dark ? 'rgba(207, 224, 242, 0.10)' : 'rgba(22, 50, 79, 0.10)'
-    };
-  }
-
-  function sizeCanvas() {
-    if (!canvas || !canvas.parentElement) return;
-    var rect = canvas.parentElement.getBoundingClientRect();
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
-    W = rect.width;
-    H = rect.height;
-    canvas.width = Math.round(W * dpr);
-    canvas.height = Math.round(H * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  }
-
-  function buildNodes() {
-    nodes = [];
-    var count = Math.max(22, Math.min(46, Math.round(W * H / 26000)));
-    for (var i = 0; i < count; i++) {
-      nodes.push({
-        x: Math.random() * W,
-        y: Math.random() * H,
-        vx: (Math.random() - 0.5) * 0.28,
-        vy: (Math.random() - 0.5) * 0.28,
-        r: 1.4 + Math.random() * 2.2
-      });
-    }
-  }
-
-  function drawGraph() {
-    if (!ctx) return;
-    var colors = graphColors();
-    ctx.clearRect(0, 0, W, H);
-
-    var linkDist = Math.min(W, H) * 0.28;
-
-    /* Kenarlar */
-    ctx.lineWidth = 1;
-    for (var i = 0; i < nodes.length; i++) {
-      for (var j = i + 1; j < nodes.length; j++) {
-        var dx = nodes[i].x - nodes[j].x;
-        var dy = nodes[i].y - nodes[j].y;
-        var d = Math.sqrt(dx * dx + dy * dy);
-        if (d < linkDist) {
-          ctx.strokeStyle = colors.edge;
-          ctx.globalAlpha = 1 - d / linkDist;
-          ctx.beginPath();
-          ctx.moveTo(nodes[i].x, nodes[i].y);
-          ctx.lineTo(nodes[j].x, nodes[j].y);
-          ctx.stroke();
+  var timelines = document.querySelectorAll('.timeline');
+  if ('IntersectionObserver' in window && timelines.length) {
+    var timelineObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
         }
-      }
-    }
-    ctx.globalAlpha = 1;
-
-    /* Düğümler */
-    ctx.fillStyle = colors.node;
-    for (var k = 0; k < nodes.length; k++) {
-      var n = nodes[k];
-      ctx.beginPath();
-      ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-      ctx.fill();
-    }
+      });
+    }, { threshold: 0.08 });
+    timelines.forEach(function (t) { timelineObserver.observe(t); });
+  } else {
+    timelines.forEach(function (t) { t.classList.add('in-view'); });
   }
-
-  function stepGraph() {
-    for (var i = 0; i < nodes.length; i++) {
-      var n = nodes[i];
-      n.x += n.vx;
-      n.y += n.vy;
-      if (n.x < -20) n.x = W + 20; else if (n.x > W + 20) n.x = -20;
-      if (n.y < -20) n.y = H + 20; else if (n.y > H + 20) n.y = -20;
-    }
-    drawGraph();
-  }
-
-  function loop() {
-    if (!animRunning) return;
-    stepGraph();
-    requestAnimationFrame(loop);
-  }
-
-  function drawGraphStatic() {
-    if (ctx && W > 0) drawGraph();
-  }
-
-  function initGraph() {
-    if (!canvas || !ctx) return;
-    sizeCanvas();
-    buildNodes();
-    drawGraph();
-    if (!reduceMotion && !animRunning) {
-      animRunning = true;
-      requestAnimationFrame(loop);
-    }
-  }
-
-  var resizeTimer = null;
-  window.addEventListener('resize', function () {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function () {
-      if (!canvas) return;
-      sizeCanvas();
-      buildNodes();
-      drawGraph();
-    }, 180);
-  });
-
-  /* Sekme gizliyken animasyonu durdur */
-  document.addEventListener('visibilitychange', function () {
-    if (document.hidden) {
-      animRunning = false;
-    } else if (!reduceMotion && nodes.length) {
-      animRunning = true;
-      requestAnimationFrame(loop);
-    }
-  });
 
   /* ---------------------------------------------------------
-     6) Başlatma
+     6) Kaydırmayla aydınlanan metin (Hakkımda)
+  --------------------------------------------------------- */
+  function updateScrollWords() {
+    if (!scrollWordEls.length) return;
+    var vh = window.innerHeight || 800;
+    scrollWordEls.forEach(function (el) {
+      var words = el._words;
+      if (!words || !words.length) return;
+      if (reduceMotion) {
+        words.forEach(function (w) { w.style.opacity = '1'; });
+        return;
+      }
+      var r = el.getBoundingClientRect();
+      var p = (vh * 0.82 - r.top) / (Math.max(1, r.height) + vh * 0.32);
+      p = Math.min(1, Math.max(0, p));
+      var lit = p * words.length;
+      for (var i = 0; i < words.length; i++) {
+        var o = Math.min(1, Math.max(0, lit - i));
+        words[i].style.opacity = (0.16 + o * 0.84).toFixed(3);
+      }
+    });
+  }
+
+  /* ---------------------------------------------------------
+     7) Araştırma vitrini (kaydırdıkça değişen figür + adımlar)
+  --------------------------------------------------------- */
+  var showcase = document.querySelector('.research-showcase');
+  var showcaseSlides = [];
+  var showcaseSteps = [];
+  var showcaseDots = [];
+  var stageProgress = null;
+  var showcaseActive = -1;
+
+  if (showcase) {
+    showcaseSlides = Array.prototype.slice.call(showcase.querySelectorAll('.stage-slide'));
+    showcaseSteps = Array.prototype.slice.call(showcase.querySelectorAll('.research-step'));
+    showcaseDots = Array.prototype.slice.call(showcase.querySelectorAll('.stage-dots span'));
+    stageProgress = showcase.querySelector('.stage-progress span');
+  }
+
+  function updateShowcase() {
+    if (!showcase || !showcaseSteps.length) return;
+
+    var vh = window.innerHeight || 800;
+    var center = vh * 0.5;
+    var best = 0;
+    var bestDist = Infinity;
+
+    showcaseSteps.forEach(function (step, i) {
+      var rect = step.getBoundingClientRect();
+      var mid = rect.top + rect.height * 0.5;
+      var dist = Math.abs(mid - center);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = i;
+      }
+    });
+
+    if (best !== showcaseActive) {
+      showcaseActive = best;
+      showcaseSlides.forEach(function (slide, i) {
+        slide.classList.toggle('is-active', i === best);
+      });
+      showcaseSteps.forEach(function (step, i) {
+        step.classList.toggle('is-current', i === best);
+      });
+      showcaseDots.forEach(function (dot, i) {
+        dot.classList.toggle('is-active', i === best);
+      });
+    }
+
+    var activeRect = showcaseSteps[best].getBoundingClientRect();
+    var sp = Math.min(1, Math.max(0, (center - activeRect.top) / Math.max(1, activeRect.height)));
+    showcase.style.setProperty('--sp', sp.toFixed(3));
+
+    if (stageProgress) {
+      var sr = showcase.getBoundingClientRect();
+      var p = Math.min(1, Math.max(0, (center - sr.top) / Math.max(1, sr.height)));
+      stageProgress.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    }
+  }
+
+  /* ---------------------------------------------------------
+     8) Yayın filtresi (Tümü / Makale / Bildiri / Tez)
+  --------------------------------------------------------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var pubList = document.querySelector('.pub-list');
+
+  if (pubList && filterBtns.length) {
+    var pubItems = Array.prototype.slice.call(pubList.querySelectorAll('.pub-item'));
+    var yearHeadings = Array.prototype.slice.call(pubList.querySelectorAll('.pub-year'));
+
+    var itemType = function (item) {
+      var b = item.querySelector('.pub-badge');
+      if (b && b.classList.contains('badge-conf')) return 'conf';
+      if (b && b.classList.contains('badge-thesis')) return 'thesis';
+      return 'article';
+    };
+
+    var groups = yearHeadings.map(function (yh) {
+      var items = [];
+      var el = yh.nextElementSibling;
+      while (el && !el.classList.contains('pub-year')) {
+        if (el.classList.contains('pub-item')) items.push(el);
+        el = el.nextElementSibling;
+      }
+      return { year: yh, items: items };
+    });
+
+    var counts = { all: pubItems.length, article: 0, conf: 0, thesis: 0 };
+    pubItems.forEach(function (it) { counts[itemType(it)]++; });
+    filterBtns.forEach(function (btn) {
+      var key = btn.getAttribute('data-filter');
+      var c = btn.querySelector('.filter-count');
+      if (c && counts[key] !== undefined) c.textContent = String(counts[key]);
+    });
+
+    var hideEl = function (el) {
+      clearTimeout(el._ft);
+      el.classList.add('filter-out');
+      el._ft = setTimeout(function () { el.hidden = true; }, 230);
+    };
+
+    var showEl = function (el) {
+      clearTimeout(el._ft);
+      if (el.hidden) {
+        el.hidden = false;
+        el.classList.add('visible');
+        el.classList.add('filter-out');
+        void el.offsetWidth;
+        requestAnimationFrame(function () { el.classList.remove('filter-out'); });
+      } else {
+        el.classList.remove('filter-out');
+      }
+    };
+
+    var applyFilter = function (filter) {
+      groups.forEach(function (g) {
+        var anyVisible = false;
+        g.items.forEach(function (it) {
+          var match = filter === 'all' || itemType(it) === filter;
+          if (match) {
+            anyVisible = true;
+            showEl(it);
+          } else {
+            hideEl(it);
+          }
+        });
+        if (anyVisible) showEl(g.year);
+        else hideEl(g.year);
+      });
+    };
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var filter = btn.getAttribute('data-filter');
+        filterBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        applyFilter(filter);
+      });
+    });
+  }
+
+  /* ---------------------------------------------------------
+     9) Projeler: yatay kaydırmalı galeri (karusel)
+  --------------------------------------------------------- */
+  var track = document.getElementById('projects-track');
+  var prevBtn = document.getElementById('proj-prev');
+  var nextBtn = document.getElementById('proj-next');
+
+  if (track && prevBtn && nextBtn) {
+    var stepSize = function () {
+      var card = track.querySelector('.project-card');
+      if (!card) return track.clientWidth * 0.8;
+      var cs = getComputedStyle(track);
+      var gap = parseFloat(cs.columnGap || cs.gap) || 16;
+      return card.getBoundingClientRect().width + gap;
+    };
+    var updateCarouselButtons = function () {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      prevBtn.disabled = track.scrollLeft <= 2;
+      nextBtn.disabled = track.scrollLeft >= max;
+    };
+    prevBtn.addEventListener('click', function () {
+      track.scrollBy({ left: -stepSize(), behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+    nextBtn.addEventListener('click', function () {
+      track.scrollBy({ left: stepSize(), behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+    track.addEventListener('scroll', function () {
+      requestAnimationFrame(updateCarouselButtons);
+    }, { passive: true });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); nextBtn.click(); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); prevBtn.click(); }
+    });
+    window.addEventListener('resize', updateCarouselButtons);
+    updateCarouselButtons();
+  }
+
+  /* ---------------------------------------------------------
+     10) Başlatma
   --------------------------------------------------------- */
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   applyTheme(doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
   applyLang(currentLang());
-  initGraph();
+  updateShowcase();
+  updateScroll();
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () {
+      var activeLink = document.querySelector('.main-nav a.active');
+      if (activeLink) moveIndicator(activeLink);
+    });
+  }
 })();

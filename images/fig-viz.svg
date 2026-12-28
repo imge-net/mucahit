@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 760" width="960" height="760" role="img">
+  <style>
+    text { font-family: Georgia, 'Times New Roman', 'STIX Two Text', serif; }
+    .sans { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .flow { stroke-dasharray: 7 7; animation: figflow 2.1s linear infinite; }
+    @keyframes figflow { to { stroke-dashoffset: -28; } }
+    .dashwalk { stroke-dasharray: 3 6; animation: dashwalk 1.6s linear infinite; }
+    @keyframes dashwalk { to { stroke-dashoffset: -18; } }
+  </style>
+  <defs>
+  </defs>
+  <rect width="960" height="760" fill="#ffffff"/>
+  <text x="64" y="58" font-size="13" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="2.8">GRAPH VISUALIZATION &amp; KNOWLEDGE GRAPHS</text>
+  <text x="896" y="60" font-size="19" fill="#141417" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="end" font-style="italic">Fig. 4</text>
+<line x1="64.0" y1="78.0" x2="896.0" y2="78.0" stroke="#141417" stroke-width="1" stroke-opacity="0.22" stroke-linecap="round"/><line x1="64.0" y1="78.0" x2="204.0" y2="78.0" stroke="#141417" stroke-width="2.6" stroke-opacity="0.85" stroke-linecap="round"/>  <text x="64" y="128" font-size="16" fill="#141417" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif"><tspan font-weight="700">(a)</tspan></text>
+<line x1="262.0" y1="356.0" x2="262.0" y2="201.4" stroke="#141417" stroke-width="1.15" stroke-opacity="0.5" stroke-linecap="round"/><line x1="262.0" y1="356.0" x2="424.4" y2="267.3" stroke="#141417" stroke-width="1.15" stroke-opacity="0.5" stroke-linecap="round"/><line x1="262.0" y1="356.0" x2="99.6" y2="267.3" stroke="#141417" stroke-width="1.15" stroke-opacity="0.5" stroke-linecap="round"/><line x1="262.0" y1="356.0" x2="448.3" y2="408.9" stroke="#141417" stroke-width="1.15" stroke-opacity="0.5" stroke-linecap="round"/><line x1="262.0" y1="356.0" x2="75.7" y2="408.9" stroke="#141417" stroke-width="1.15" stroke-opacity="0.5" stroke-linecap="round"/><line x1="262.0" y1="356.0" x2="336.3" y2="499.3" stroke="#141417" stroke-width="1.15" stroke-opacity="0.5" stroke-linecap="round"/><line x1="262.0" y1="356.0" x2="187.7" y2="499.3" stroke="#141417" stroke-width="1.15" stroke-opacity="0.5" stroke-linecap="round"/>  <text x="262.0" y="272.72" font-size="12" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-style="italic">appears-in</text>
+  <text x="343.1943506299249" y="305.67401299879117" font-size="12" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-style="italic">written-by</text>
+  <text x="355.1423325722992" y="376.43131667620764" font-size="12" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-style="italic">about</text>
+  <text x="168.85766742770076" y="376.4313166762077" font-size="12" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-style="italic">about</text>
+  <text x="299.1310055393852" y="421.65276828092135" font-size="12" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-style="italic">uses</text>
+  <text x="224.8689944606148" y="421.65276828092135" font-size="12" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-style="italic">uses</text>
+<rect x="254.5" y="193.94" width="15.0" height="15.0" fill="#141417"/>  <text x="262.0" y="185.44" font-size="12" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Venue</text>
+<circle cx="424.4" cy="267.3" r="8.5" fill="#141417"/>  <text x="424.38870125984977" y="251.34802599758234" font-size="12" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Author</text>
+<circle cx="99.6" cy="267.3" r="8.5" fill="#141417"/>  <text x="99.61129874015026" y="251.34802599758228" font-size="12" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Author</text>
+<path d="M 448.2846651445985 400.36263335241534 L 456.7846651445985 408.86263335241534 L 448.2846651445985 417.36263335241534 L 439.7846651445985 408.86263335241534 Z" fill="#141417"/>  <text x="448.2846651445985" y="392.86263335241534" font-size="12" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Topic</text>
+<path d="M 75.71533485540152 400.3626333524154 L 84.21533485540152 408.8626333524154 L 75.71533485540152 417.3626333524154 L 67.21533485540152 408.8626333524154 Z" fill="#141417"/>  <text x="75.71533485540152" y="392.8626333524154" font-size="12" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Topic</text>
+<path d="M 336.2620110787704 490.8055365618427 L 344.7620110787704 506.8055365618427 L 327.7620110787704 506.8055365618427 Z" fill="#141417"/>  <text x="336.2620110787704" y="483.3055365618427" font-size="12" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Method</text>
+<path d="M 187.7379889212296 490.8055365618427 L 196.2379889212296 506.8055365618427 L 179.2379889212296 506.8055365618427 Z" fill="#141417"/>  <text x="187.7379889212296" y="483.3055365618427" font-size="12" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Method</text>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 262 356" to="360 262 356" dur="60s" repeatCount="indefinite"/>
+    <circle cx="262" cy="356" r="52" fill="none" stroke="#55555a" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.7"/>
+  </g>
+<circle cx="262.0" cy="356.0" r="30.0" fill="#ffffff" stroke="#141417" stroke-width="2" stroke-opacity="1.0"/>  <text x="262" y="361" font-size="14" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600">Paper</text>
+  <text x="262" y="378" font-size="10.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="1.4">entity</text>
+  <text x="262" y="600" font-size="15.5" fill="#3a3a3f" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle">(a) Knowledge graph with typed entities.</text>
+<circle cx="118.0" cy="648.0" r="7.0" fill="#141417"/>  <text x="134" y="652.5" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Author</text>
+<rect x="230" y="642" width="12" height="12" fill="#141417"/>  <text x="252" y="652.5" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Venue</text>
+<path d="M 354 641 L 361 648 L 354 655 L 347 648 Z" fill="#141417"/>  <text x="370" y="652.5" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Topic</text>
+<path d="M 472 641 L 479 654 L 465 654 Z" fill="#141417"/>  <text x="488" y="652.5" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Method</text>
+  <text x="560" y="128" font-size="16" fill="#141417" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif"><tspan font-weight="700">(b)</tspan></text>
+  <rect x="627" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.68"/>
+  <rect x="658" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.65"/>
+  <rect x="689" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="720" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="751" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="782" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="813" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="844" y="168" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="596" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.62"/>
+  <rect x="658" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.70"/>
+  <rect x="689" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="720" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="751" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="782" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="813" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="844" y="199" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="596" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.74"/>
+  <rect x="627" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.81"/>
+  <rect x="689" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="720" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="751" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.10"/>
+  <rect x="782" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="813" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="844" y="230" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="596" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="627" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="658" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="720" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.40"/>
+  <rect x="751" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.33"/>
+  <rect x="782" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="813" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="844" y="261" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="596" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="627" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="658" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="689" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.34"/>
+  <rect x="751" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.39"/>
+  <rect x="782" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="813" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="844" y="292" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="596" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="627" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="658" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="689" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.39"/>
+  <rect x="720" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.34"/>
+  <rect x="782" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="813" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="844" y="323" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="596" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="627" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="658" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.10"/>
+  <rect x="689" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.06"/>
+  <rect x="720" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="751" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="813" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.49"/>
+  <rect x="844" y="354" width="28.5" height="28.5" fill="#141417" fill-opacity="0.54"/>
+  <rect x="596" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.05"/>
+  <rect x="627" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="658" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="689" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="720" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="751" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="782" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.57"/>
+  <rect x="844" y="385" width="28.5" height="28.5" fill="#141417" fill-opacity="0.56"/>
+  <rect x="596" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="627" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="658" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.09"/>
+  <rect x="689" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.10"/>
+  <rect x="720" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.07"/>
+  <rect x="751" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.08"/>
+  <rect x="782" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.47"/>
+  <rect x="813" y="416" width="28.5" height="28.5" fill="#141417" fill-opacity="0.57"/>
+  <rect x="592" y="164" width="280" height="280" fill="none" stroke="#141417" stroke-width="1.2" stroke-opacity="0.85"/>
+<path d="M 584 166 l -7 0 l 0 91 l 7 0" fill="none" stroke="#141417" stroke-width="1.1" stroke-linejoin="round" stroke-opacity="0.6"/>  <text x="570" y="215.5" font-size="12.5" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="end" font-style="italic">C1</text>
+<path d="M 584 259 l -7 0 l 0 91 l 7 0" fill="none" stroke="#141417" stroke-width="1.1" stroke-linejoin="round" stroke-opacity="0.6"/>  <text x="570" y="308.5" font-size="12.5" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="end" font-style="italic">C2</text>
+<path d="M 584 352 l -7 0 l 0 91 l 7 0" fill="none" stroke="#141417" stroke-width="1.1" stroke-linejoin="round" stroke-opacity="0.6"/>  <text x="570" y="401.5" font-size="12.5" fill="#55555a" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="end" font-style="italic">C3</text>
+  <text x="731.5" y="481" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">papers ordered by cluster</text>
+  <text x="550" y="307.5" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle" transform="rotate(-90 550 307.5)">co-citation strength</text>
+  <text x="736" y="600" font-size="15.5" fill="#3a3a3f" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle">(b) Co-citation matrix reveals research clusters.</text>
+
+</svg>

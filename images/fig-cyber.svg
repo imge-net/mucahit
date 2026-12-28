@@ -6,43 +6,227 @@
     @keyframes figflow { to { stroke-dashoffset: -28; } }
     .dashwalk { stroke-dasharray: 3 6; animation: dashwalk 1.6s linear infinite; }
     @keyframes dashwalk { to { stroke-dashoffset: -18; } }
+    .tw { animation: twinkle 4s ease-in-out infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.22; } 50% { opacity: 1; } }
+    .glow { filter: drop-shadow(0 0 9px rgba(50, 241, 215, 0.5)); }
+    .glow-a { filter: drop-shadow(0 0 10px rgba(255, 187, 91, 0.55)); }
   </style>
   <defs>
+    <radialGradient id="hTeal">
+      <stop offset="0" stop-color="#32f1d7" stop-opacity="0.55"/>
+      <stop offset="0.38" stop-color="#32f1d7" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#32f1d7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hBlue">
+      <stop offset="0" stop-color="#56adff" stop-opacity="0.55"/>
+      <stop offset="0.38" stop-color="#56adff" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#56adff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hAmber">
+      <stop offset="0" stop-color="#ffbb5b" stop-opacity="0.6"/>
+      <stop offset="0.38" stop-color="#ffbb5b" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffbb5b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hMint">
+      <stop offset="0" stop-color="#a9fff6" stop-opacity="0.5"/>
+      <stop offset="0.4" stop-color="#a9fff6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#a9fff6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="areaTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#32f1d7" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#32f1d7" stop-opacity="0.02"/>
+    </linearGradient>
   </defs>
-  <rect width="960" height="760" fill="#ffffff"/>
-  <text x="64" y="58" font-size="13" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="2.8">NETWORK ATTACK TOPOLOGY</text>
-  <text x="896" y="60" font-size="19" fill="#141417" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="end" font-style="italic">Fig. 3</text>
-<line x1="64.0" y1="78.0" x2="896.0" y2="78.0" stroke="#141417" stroke-width="1" stroke-opacity="0.22" stroke-linecap="round"/><line x1="64.0" y1="78.0" x2="204.0" y2="78.0" stroke="#141417" stroke-width="2.6" stroke-opacity="0.85" stroke-linecap="round"/>  <rect x="88" y="120" width="380" height="212" rx="4" fill="none" stroke="#55555a" stroke-width="1.2" stroke-dasharray="7 5" stroke-opacity="0.8"/>
-  <text x="106" y="148" font-size="12" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="2.4">DMZ</text>
-  <rect x="88" y="386" width="784" height="252" rx="4" fill="none" stroke="#55555a" stroke-width="1.2" stroke-dasharray="7 5" stroke-opacity="0.8"/>
-  <text x="106" y="414" font-size="12" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="2.4">INTERNAL NETWORK</text>
-<path d="M 640 150 q 0 -26 30 -26 q 10 -18 34 -12 q 16 -12 34 2 q 26 -4 30 20 q 22 6 14 28 q -4 16 -26 14 l -100 0 q -20 -2 -16 -26 Z" fill="#ffffff" stroke="#141417" stroke-width="1.4"/>  <text x="706" y="158" font-size="12.5" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Internet</text>
-<circle cx="180.0" cy="226.0" r="10.0" fill="#141417" stroke="#141417" stroke-width="0" stroke-opacity="1.0"/>  <text x="180" y="256" font-size="12.5" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Mail gateway</text>
-<circle cx="360.0" cy="268.0" r="10.0" fill="#141417" stroke="#141417" stroke-width="0" stroke-opacity="1.0"/>  <text x="360" y="298" font-size="12.5" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Web server</text>
-<circle cx="240.0" cy="486.0" r="10.0" fill="#ffffff" stroke="#141417" stroke-width="1.7" stroke-opacity="1.0"/>  <text x="240" y="516" font-size="12.5" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Workstation</text>
-  <text x="240" y="533" font-size="11" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">WS-04</text>
-<circle cx="420.0" cy="545.0" r="10.0" fill="#141417" stroke="#141417" stroke-width="0" stroke-opacity="1.0"/>  <text x="420" y="575" font-size="12.5" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">File server</text>
-<circle cx="628.0" cy="486.0" r="10.0" fill="#141417" stroke="#141417" stroke-width="0" stroke-opacity="1.0"/>  <text x="628" y="516" font-size="12.5" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">DB server</text>
-<circle cx="796.0" cy="566.0" r="10.0" fill="#141417" stroke="#141417" stroke-width="0" stroke-opacity="1.0"/>  <text x="796" y="596" font-size="12.5" fill="#141417" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Domain controller</text>
-<line x1="196.0" y1="244.0" x2="344.0" y2="262.0" stroke="#141417" stroke-width="1.1" stroke-opacity="0.4" stroke-linecap="round"/><line x1="256.0" y1="504.0" x2="408.0" y2="538.0" stroke="#141417" stroke-width="1.1" stroke-opacity="0.4" stroke-linecap="round"/><line x1="644.0" y1="504.0" x2="780.0" y2="552.0" stroke="#141417" stroke-width="1.1" stroke-opacity="0.4" stroke-linecap="round"/>  <text x="268" y="240" font-size="11" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">HTTP</text>
-  <text x="326" y="536" font-size="11" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">SMB</text>
-  <text x="724" y="546" font-size="11" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">LDAP</text>
-<line x1="660.0" y1="176.0" x2="196.0" y2="214.0" stroke="#141417" stroke-width="1.9" stroke-opacity="0.9" stroke-linecap="round"/><path d="M 196 214 l 12 -1 l -6 9 Z" fill="#141417" stroke="#141417" stroke-width="0" stroke-linejoin="round"/><circle cx="430.0" cy="190.0" r="12.0" fill="#141417"/>  <text x="430" y="194.5" font-size="13.5" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">1</text>
-  <text x="430" y="232" font-size="12" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">phishing e-mail</text>
-<path d="M 186 240 L 352 278 L 246 468" fill="none" stroke="#141417" stroke-width="1.9" stroke-linejoin="round" stroke-opacity="0.9" class="flow"/><circle cx="330.0" cy="380.0" r="12.0" fill="#141417"/>  <text x="330" y="384.5" font-size="13.5" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">2</text>
-  <text x="268" y="350" font-size="11.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="end">RDP</text>
-<line x1="254.0" y1="496.0" x2="782.0" y2="556.0" stroke="#141417" stroke-width="1.9" stroke-opacity="0.9" stroke-linecap="round" class="flow"/><circle cx="520.0" cy="512.0" r="12.0" fill="#141417"/>  <text x="520" y="516.5" font-size="13.5" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">3</text>
-  <text x="590" y="572" font-size="12" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Kerberoasting / SMB</text>
-<line x1="790.0" y1="552.0" x2="642.0" y2="498.0" stroke="#141417" stroke-width="1.9" stroke-opacity="0.9" stroke-linecap="round"/><path d="M 642 498 l 12 0 l -7 -9 Z" fill="#141417" stroke="#141417" stroke-width="0" stroke-linejoin="round"/><circle cx="728.0" cy="502.0" r="12.0" fill="#141417"/>  <text x="728" y="506.5" font-size="13.5" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">4</text>
-  <text x="728" y="468" font-size="11.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">DCSync</text>
-  <text x="480" y="618" font-size="14.5" fill="#3a3a3f" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle">Reconstructed intrusion chain used for graph-based detection feature design.</text>
-<circle cx="150.0" cy="668.0" r="10.0" fill="#141417"/>  <text x="150" y="672.5" font-size="12" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">1</text>
-  <text x="168" y="673" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">E-mail entry</text>
-<circle cx="340.0" cy="668.0" r="10.0" fill="#141417"/>  <text x="340" y="672.5" font-size="12" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">2</text>
-  <text x="358" y="673" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Lateral movement</text>
-<circle cx="530.0" cy="668.0" r="10.0" fill="#141417"/>  <text x="530" y="672.5" font-size="12" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">3</text>
-  <text x="548" y="673" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Credential access</text>
-<circle cx="720.0" cy="668.0" r="10.0" fill="#141417"/>  <text x="720" y="672.5" font-size="12" fill="#ffffff" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">4</text>
-  <text x="738" y="673" font-size="12.5" fill="#55555a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Impact / exfiltration</text>
+  <text x="64" y="58" font-size="13" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="2.8">NETWORK ATTACK TOPOLOGY</text>
+  <text x="896" y="60" font-size="19" fill="#ffbb5b" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="end" font-style="italic">Fig. 3</text>
+<line x1="64.0" y1="78.0" x2="896.0" y2="78.0" stroke="#a9fff6" stroke-width="1" stroke-opacity="0.18" stroke-linecap="round"/><line x1="64.0" y1="78.0" x2="204.0" y2="78.0" stroke="#32f1d7" stroke-width="7" stroke-opacity="0.18" stroke-linecap="round"/>
+<line x1="64.0" y1="78.0" x2="204.0" y2="78.0" stroke="#32f1d7" stroke-width="2.6" stroke-opacity="0.95" stroke-linecap="round"/>  <circle cx="544.1" cy="480.1" r="6.1" fill="#56adff" opacity="0.16" style="animation-duration:4.69s;animation-delay:-0.60s" class="tw"/>
+  <circle cx="544.1" cy="480.1" r="1.8" fill="#56adff" opacity="0.92" style="animation-duration:4.69s;animation-delay:-0.60s" class="tw"/>
+  <circle cx="852.9" cy="162.8" r="11.2" fill="#a9fff6" opacity="0.16" style="animation-duration:5.62s;animation-delay:-3.73s" class="tw"/>
+  <circle cx="852.9" cy="162.8" r="3.3" fill="#a9fff6" opacity="0.92" style="animation-duration:5.62s;animation-delay:-3.73s" class="tw"/>
+  <circle cx="650.6" cy="372.4" r="6.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:4.63s;animation-delay:-3.84s" class="tw"/>
+  <circle cx="650.6" cy="372.4" r="1.8" fill="#ffbb5b" opacity="0.92" style="animation-duration:4.63s;animation-delay:-3.84s" class="tw"/>
+  <circle cx="306.0" cy="383.2" r="4.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:4.54s;animation-delay:-1.45s" class="tw"/>
+  <circle cx="306.0" cy="383.2" r="1.2" fill="#ffbb5b" opacity="0.92" style="animation-duration:4.54s;animation-delay:-1.45s" class="tw"/>
+  <circle cx="412.6" cy="632.8" r="6.1" fill="#a9fff6" opacity="0.16" style="animation-duration:5.05s;animation-delay:-4.15s" class="tw"/>
+  <circle cx="412.6" cy="632.8" r="1.8" fill="#a9fff6" opacity="0.92" style="animation-duration:5.05s;animation-delay:-4.15s" class="tw"/>
+  <circle cx="812.5" cy="257.4" r="6.1" fill="#32f1d7" opacity="0.16" style="animation-duration:5.77s;animation-delay:-5.14s" class="tw"/>
+  <circle cx="812.5" cy="257.4" r="1.8" fill="#32f1d7" opacity="0.92" style="animation-duration:5.77s;animation-delay:-5.14s" class="tw"/>
+  <circle cx="357.7" cy="495.3" r="5.1" fill="#a9fff6" opacity="0.16" style="animation-duration:3.47s;animation-delay:-5.46s" class="tw"/>
+  <circle cx="357.7" cy="495.3" r="1.5" fill="#a9fff6" opacity="0.92" style="animation-duration:3.47s;animation-delay:-5.46s" class="tw"/>
+  <circle cx="502.5" cy="246.7" r="7.5" fill="#56adff" opacity="0.16" style="animation-duration:3.19s;animation-delay:-4.89s" class="tw"/>
+  <circle cx="502.5" cy="246.7" r="2.2" fill="#56adff" opacity="0.92" style="animation-duration:3.19s;animation-delay:-4.89s" class="tw"/>
+  <circle cx="54.0" cy="651.4" r="11.2" fill="#ffbb5b" opacity="0.16" style="animation-duration:4.39s;animation-delay:-4.82s" class="tw"/>
+  <circle cx="54.0" cy="651.4" r="3.3" fill="#ffbb5b" opacity="0.92" style="animation-duration:4.39s;animation-delay:-4.82s" class="tw"/>
+  <circle cx="159.8" cy="115.2" r="6.1" fill="#32f1d7" opacity="0.16" style="animation-duration:2.78s;animation-delay:-3.99s" class="tw"/>
+  <circle cx="159.8" cy="115.2" r="1.8" fill="#32f1d7" opacity="0.92" style="animation-duration:2.78s;animation-delay:-3.99s" class="tw"/>
+  <circle cx="209.0" cy="167.3" r="11.2" fill="#56adff" opacity="0.16" style="animation-duration:4.06s;animation-delay:-2.90s" class="tw"/>
+  <circle cx="209.0" cy="167.3" r="3.3" fill="#56adff" opacity="0.92" style="animation-duration:4.06s;animation-delay:-2.90s" class="tw"/>
+  <circle cx="350.6" cy="413.8" r="6.1" fill="#56adff" opacity="0.16" style="animation-duration:2.82s;animation-delay:-2.85s" class="tw"/>
+  <circle cx="350.6" cy="413.8" r="1.8" fill="#56adff" opacity="0.92" style="animation-duration:2.82s;animation-delay:-2.85s" class="tw"/>
+  <circle cx="369.8" cy="585.7" r="4.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:5.39s;animation-delay:-5.42s" class="tw"/>
+  <circle cx="369.8" cy="585.7" r="1.2" fill="#ffbb5b" opacity="0.92" style="animation-duration:5.39s;animation-delay:-5.42s" class="tw"/>
+  <circle cx="518.5" cy="345.8" r="6.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:5.36s;animation-delay:-0.50s" class="tw"/>
+  <circle cx="518.5" cy="345.8" r="1.8" fill="#ffbb5b" opacity="0.92" style="animation-duration:5.36s;animation-delay:-0.50s" class="tw"/>
+  <circle cx="689.2" cy="374.2" r="11.2" fill="#32f1d7" opacity="0.16" style="animation-duration:5.43s;animation-delay:-0.38s" class="tw"/>
+  <circle cx="689.2" cy="374.2" r="3.3" fill="#32f1d7" opacity="0.92" style="animation-duration:5.43s;animation-delay:-0.38s" class="tw"/>
+  <circle cx="280.9" cy="229.2" r="9.2" fill="#56adff" opacity="0.16" style="animation-duration:3.43s;animation-delay:-0.68s" class="tw"/>
+  <circle cx="280.9" cy="229.2" r="2.7" fill="#56adff" opacity="0.92" style="animation-duration:3.43s;animation-delay:-0.68s" class="tw"/>
+  <circle cx="901.1" cy="373.1" r="4.1" fill="#56adff" opacity="0.16" style="animation-duration:3.62s;animation-delay:-0.24s" class="tw"/>
+  <circle cx="901.1" cy="373.1" r="1.2" fill="#56adff" opacity="0.92" style="animation-duration:3.62s;animation-delay:-0.24s" class="tw"/>
+  <circle cx="176.9" cy="712.1" r="11.2" fill="#56adff" opacity="0.16" style="animation-duration:4.59s;animation-delay:-3.93s" class="tw"/>
+  <circle cx="176.9" cy="712.1" r="3.3" fill="#56adff" opacity="0.92" style="animation-duration:4.59s;animation-delay:-3.93s" class="tw"/>
+  <circle cx="592.7" cy="571.6" r="6.1" fill="#56adff" opacity="0.16" style="animation-duration:3.99s;animation-delay:-1.05s" class="tw"/>
+  <circle cx="592.7" cy="571.6" r="1.8" fill="#56adff" opacity="0.92" style="animation-duration:3.99s;animation-delay:-1.05s" class="tw"/>
+  <circle cx="868.0" cy="648.7" r="9.2" fill="#ffbb5b" opacity="0.16" style="animation-duration:4.24s;animation-delay:-0.82s" class="tw"/>
+  <circle cx="868.0" cy="648.7" r="2.7" fill="#ffbb5b" opacity="0.92" style="animation-duration:4.24s;animation-delay:-0.82s" class="tw"/>
+  <circle cx="594.1" cy="543.5" r="5.1" fill="#56adff" opacity="0.16" style="animation-duration:2.89s;animation-delay:-4.01s" class="tw"/>
+  <circle cx="594.1" cy="543.5" r="1.5" fill="#56adff" opacity="0.92" style="animation-duration:2.89s;animation-delay:-4.01s" class="tw"/>
+  <circle cx="556.0" cy="438.0" r="5.1" fill="#32f1d7" opacity="0.16" style="animation-duration:3.24s;animation-delay:-2.15s" class="tw"/>
+  <circle cx="556.0" cy="438.0" r="1.5" fill="#32f1d7" opacity="0.92" style="animation-duration:3.24s;animation-delay:-2.15s" class="tw"/>
+  <circle cx="82.8" cy="514.1" r="4.1" fill="#a9fff6" opacity="0.16" style="animation-duration:3.99s;animation-delay:-2.60s" class="tw"/>
+  <circle cx="82.8" cy="514.1" r="1.2" fill="#a9fff6" opacity="0.92" style="animation-duration:3.99s;animation-delay:-2.60s" class="tw"/>
+  <circle cx="362.7" cy="641.3" r="5.1" fill="#56adff" opacity="0.16" style="animation-duration:2.67s;animation-delay:-5.01s" class="tw"/>
+  <circle cx="362.7" cy="641.3" r="1.5" fill="#56adff" opacity="0.92" style="animation-duration:2.67s;animation-delay:-5.01s" class="tw"/>
+  <circle cx="803.7" cy="355.4" r="4.1" fill="#a9fff6" opacity="0.16" style="animation-duration:5.10s;animation-delay:-1.15s" class="tw"/>
+  <circle cx="803.7" cy="355.4" r="1.2" fill="#a9fff6" opacity="0.92" style="animation-duration:5.10s;animation-delay:-1.15s" class="tw"/>
+  <circle cx="232.0" cy="110.3" r="6.1" fill="#32f1d7" opacity="0.16" style="animation-duration:5.16s;animation-delay:-1.43s" class="tw"/>
+  <circle cx="232.0" cy="110.3" r="1.8" fill="#32f1d7" opacity="0.92" style="animation-duration:5.16s;animation-delay:-1.43s" class="tw"/>
+  <circle cx="814.8" cy="719.3" r="11.2" fill="#32f1d7" opacity="0.16" style="animation-duration:5.18s;animation-delay:-2.76s" class="tw"/>
+  <circle cx="814.8" cy="719.3" r="3.3" fill="#32f1d7" opacity="0.92" style="animation-duration:5.18s;animation-delay:-2.76s" class="tw"/>
+  <circle cx="288.9" cy="264.2" r="9.2" fill="#32f1d7" opacity="0.16" style="animation-duration:4.90s;animation-delay:-4.96s" class="tw"/>
+  <circle cx="288.9" cy="264.2" r="2.7" fill="#32f1d7" opacity="0.92" style="animation-duration:4.90s;animation-delay:-4.96s" class="tw"/>
+  <circle cx="376.7" cy="565.1" r="6.1" fill="#32f1d7" opacity="0.16" style="animation-duration:5.38s;animation-delay:-2.60s" class="tw"/>
+  <circle cx="376.7" cy="565.1" r="1.8" fill="#32f1d7" opacity="0.92" style="animation-duration:5.38s;animation-delay:-2.60s" class="tw"/>
+  <circle cx="788.2" cy="214.0" r="5.1" fill="#56adff" opacity="0.16" style="animation-duration:4.29s;animation-delay:-4.74s" class="tw"/>
+  <circle cx="788.2" cy="214.0" r="1.5" fill="#56adff" opacity="0.92" style="animation-duration:4.29s;animation-delay:-4.74s" class="tw"/>
+  <circle cx="462.9" cy="360.3" r="6.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:4.96s;animation-delay:-5.46s" class="tw"/>
+  <circle cx="462.9" cy="360.3" r="1.8" fill="#ffbb5b" opacity="0.92" style="animation-duration:4.96s;animation-delay:-5.46s" class="tw"/>
+  <circle cx="45.5" cy="136.2" r="5.1" fill="#56adff" opacity="0.16" style="animation-duration:4.96s;animation-delay:-4.19s" class="tw"/>
+  <circle cx="45.5" cy="136.2" r="1.5" fill="#56adff" opacity="0.92" style="animation-duration:4.96s;animation-delay:-4.19s" class="tw"/>
+  <circle cx="584.2" cy="610.6" r="7.5" fill="#56adff" opacity="0.16" style="animation-duration:4.52s;animation-delay:-2.35s" class="tw"/>
+  <circle cx="584.2" cy="610.6" r="2.2" fill="#56adff" opacity="0.92" style="animation-duration:4.52s;animation-delay:-2.35s" class="tw"/>
+  <circle cx="897.3" cy="221.6" r="4.1" fill="#56adff" opacity="0.16" style="animation-duration:3.11s;animation-delay:-0.12s" class="tw"/>
+  <circle cx="897.3" cy="221.6" r="1.2" fill="#56adff" opacity="0.92" style="animation-duration:3.11s;animation-delay:-0.12s" class="tw"/>
+  <circle cx="339.3" cy="113.4" r="5.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:5.63s;animation-delay:-3.39s" class="tw"/>
+  <circle cx="339.3" cy="113.4" r="1.5" fill="#ffbb5b" opacity="0.92" style="animation-duration:5.63s;animation-delay:-3.39s" class="tw"/>
+  <circle cx="243.3" cy="300.5" r="5.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:5.14s;animation-delay:-2.66s" class="tw"/>
+  <circle cx="243.3" cy="300.5" r="1.5" fill="#ffbb5b" opacity="0.92" style="animation-duration:5.14s;animation-delay:-2.66s" class="tw"/>
+  <circle cx="743.9" cy="304.7" r="4.1" fill="#a9fff6" opacity="0.16" style="animation-duration:4.19s;animation-delay:-1.21s" class="tw"/>
+  <circle cx="743.9" cy="304.7" r="1.2" fill="#a9fff6" opacity="0.92" style="animation-duration:4.19s;animation-delay:-1.21s" class="tw"/>
+  <circle cx="820.4" cy="612.8" r="11.2" fill="#56adff" opacity="0.16" style="animation-duration:3.50s;animation-delay:-3.38s" class="tw"/>
+  <circle cx="820.4" cy="612.8" r="3.3" fill="#56adff" opacity="0.92" style="animation-duration:3.50s;animation-delay:-3.38s" class="tw"/>
+  <circle cx="308.0" cy="339.7" r="9.2" fill="#ffbb5b" opacity="0.16" style="animation-duration:4.86s;animation-delay:-3.42s" class="tw"/>
+  <circle cx="308.0" cy="339.7" r="2.7" fill="#ffbb5b" opacity="0.92" style="animation-duration:4.86s;animation-delay:-3.42s" class="tw"/>
+  <circle cx="438.1" cy="484.6" r="4.1" fill="#56adff" opacity="0.16" style="animation-duration:5.06s;animation-delay:-4.63s" class="tw"/>
+  <circle cx="438.1" cy="484.6" r="1.2" fill="#56adff" opacity="0.92" style="animation-duration:5.06s;animation-delay:-4.63s" class="tw"/>
+  <circle cx="223.2" cy="53.6" r="5.1" fill="#32f1d7" opacity="0.16" style="animation-duration:3.83s;animation-delay:-2.88s" class="tw"/>
+  <circle cx="223.2" cy="53.6" r="1.5" fill="#32f1d7" opacity="0.92" style="animation-duration:3.83s;animation-delay:-2.88s" class="tw"/>
+  <circle cx="183.8" cy="332.2" r="5.1" fill="#32f1d7" opacity="0.16" style="animation-duration:5.15s;animation-delay:-0.29s" class="tw"/>
+  <circle cx="183.8" cy="332.2" r="1.5" fill="#32f1d7" opacity="0.92" style="animation-duration:5.15s;animation-delay:-0.29s" class="tw"/>
+  <circle cx="401.8" cy="134.6" r="9.2" fill="#a9fff6" opacity="0.16" style="animation-duration:2.89s;animation-delay:-0.69s" class="tw"/>
+  <circle cx="401.8" cy="134.6" r="2.7" fill="#a9fff6" opacity="0.92" style="animation-duration:2.89s;animation-delay:-0.69s" class="tw"/>
+  <circle cx="929.4" cy="670.3" r="9.2" fill="#56adff" opacity="0.16" style="animation-duration:3.82s;animation-delay:-2.27s" class="tw"/>
+  <circle cx="929.4" cy="670.3" r="2.7" fill="#56adff" opacity="0.92" style="animation-duration:3.82s;animation-delay:-2.27s" class="tw"/>
+  <circle cx="744.9" cy="737.9" r="7.5" fill="#32f1d7" opacity="0.16" style="animation-duration:4.22s;animation-delay:-3.79s" class="tw"/>
+  <circle cx="744.9" cy="737.9" r="2.2" fill="#32f1d7" opacity="0.92" style="animation-duration:4.22s;animation-delay:-3.79s" class="tw"/>
+  <circle cx="516.6" cy="417.1" r="6.1" fill="#a9fff6" opacity="0.16" style="animation-duration:4.07s;animation-delay:-0.46s" class="tw"/>
+  <circle cx="516.6" cy="417.1" r="1.8" fill="#a9fff6" opacity="0.92" style="animation-duration:4.07s;animation-delay:-0.46s" class="tw"/>
+  <circle cx="239.2" cy="210.7" r="6.1" fill="#32f1d7" opacity="0.16" style="animation-duration:5.35s;animation-delay:-3.83s" class="tw"/>
+  <circle cx="239.2" cy="210.7" r="1.8" fill="#32f1d7" opacity="0.92" style="animation-duration:5.35s;animation-delay:-3.83s" class="tw"/>
+  <circle cx="778.2" cy="691.4" r="6.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:3.22s;animation-delay:-3.02s" class="tw"/>
+  <circle cx="778.2" cy="691.4" r="1.8" fill="#ffbb5b" opacity="0.92" style="animation-duration:3.22s;animation-delay:-3.02s" class="tw"/>
+  <circle cx="774.8" cy="205.0" r="9.2" fill="#56adff" opacity="0.16" style="animation-duration:5.39s;animation-delay:-0.37s" class="tw"/>
+  <circle cx="774.8" cy="205.0" r="2.7" fill="#56adff" opacity="0.92" style="animation-duration:5.39s;animation-delay:-0.37s" class="tw"/>
+  <circle cx="343.8" cy="114.9" r="4.1" fill="#56adff" opacity="0.16" style="animation-duration:3.61s;animation-delay:-2.49s" class="tw"/>
+  <circle cx="343.8" cy="114.9" r="1.2" fill="#56adff" opacity="0.92" style="animation-duration:3.61s;animation-delay:-2.49s" class="tw"/>
+  <circle cx="279.8" cy="616.6" r="11.2" fill="#ffbb5b" opacity="0.16" style="animation-duration:4.59s;animation-delay:-0.95s" class="tw"/>
+  <circle cx="279.8" cy="616.6" r="3.3" fill="#ffbb5b" opacity="0.92" style="animation-duration:4.59s;animation-delay:-0.95s" class="tw"/>
+  <circle cx="323.5" cy="492.8" r="6.1" fill="#32f1d7" opacity="0.16" style="animation-duration:3.53s;animation-delay:-4.87s" class="tw"/>
+  <circle cx="323.5" cy="492.8" r="1.8" fill="#32f1d7" opacity="0.92" style="animation-duration:3.53s;animation-delay:-4.87s" class="tw"/>
+  <circle cx="743.2" cy="671.1" r="4.1" fill="#ffbb5b" opacity="0.16" style="animation-duration:3.52s;animation-delay:-0.97s" class="tw"/>
+  <circle cx="743.2" cy="671.1" r="1.2" fill="#ffbb5b" opacity="0.92" style="animation-duration:3.52s;animation-delay:-0.97s" class="tw"/>
+  <circle cx="496.4" cy="258.1" r="4.1" fill="#56adff" opacity="0.16" style="animation-duration:5.27s;animation-delay:-1.84s" class="tw"/>
+  <circle cx="496.4" cy="258.1" r="1.2" fill="#56adff" opacity="0.92" style="animation-duration:5.27s;animation-delay:-1.84s" class="tw"/>
+  <circle cx="754.9" cy="279.8" r="4.1" fill="#a9fff6" opacity="0.16" style="animation-duration:2.65s;animation-delay:-2.47s" class="tw"/>
+  <circle cx="754.9" cy="279.8" r="1.2" fill="#a9fff6" opacity="0.92" style="animation-duration:2.65s;animation-delay:-2.47s" class="tw"/>
+  <circle cx="697.4" cy="507.4" r="6.1" fill="#56adff" opacity="0.16" style="animation-duration:5.76s;animation-delay:-5.07s" class="tw"/>
+  <circle cx="697.4" cy="507.4" r="1.8" fill="#56adff" opacity="0.92" style="animation-duration:5.76s;animation-delay:-5.07s" class="tw"/>
+  <rect x="88" y="120" width="380" height="212" rx="8" fill="#56adff" fill-opacity="0.05" stroke="#56adff" stroke-width="1.3" stroke-dasharray="7 5" stroke-opacity="0.72"/>
+  <text x="106" y="148" font-size="12" fill="#56adff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="2.4">DMZ</text>
+  <rect x="88" y="386" width="784" height="252" rx="8" fill="#56adff" fill-opacity="0.04" stroke="#56adff" stroke-width="1.3" stroke-dasharray="7 5" stroke-opacity="0.72"/>
+  <text x="106" y="414" font-size="12" fill="#56adff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="2.4">INTERNAL NETWORK</text>
+  <ellipse cx="708" cy="146" rx="92" ry="46" fill="url(#hBlue)" opacity="0.35"/>
+<path d="M 640 150 q 0 -26 30 -26 q 10 -18 34 -12 q 16 -12 34 2 q 26 -4 30 20 q 22 6 14 28 q -4 16 -26 14 l -100 0 q -20 -2 -16 -26 Z" fill="#0b2338" stroke="#56adff" stroke-width="1.4"/>
+  <text x="706" y="158" font-size="12.5" fill="#a9fff6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Internet</text>
+  <circle cx="180.0" cy="226.0" r="50.0" fill="url(#hAmber)" opacity="0.8"/>
+  <circle cx="180.0" cy="226.0" r="10.0" fill="#ffe3b8" stroke="#ffbb5b" stroke-width="1.4"/>
+  <text x="180" y="256" font-size="12.5" fill="#eafcff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Mail gateway</text>
+  <circle cx="360.0" cy="268.0" r="50.0" fill="url(#hAmber)" opacity="0.8"/>
+  <circle cx="360.0" cy="268.0" r="10.0" fill="#ffe3b8" stroke="#ffbb5b" stroke-width="1.4"/>
+  <text x="360" y="298" font-size="12.5" fill="#eafcff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Web server</text>
+  <circle cx="240.0" cy="486.0" r="36.0" fill="url(#hAmber)" opacity="0.62"/>
+  <circle cx="240.0" cy="486.0" r="10.0" fill="#1a1207" stroke="#ffbb5b" stroke-width="1.9"/>
+  <circle cx="240.0" cy="486.0" r="3.4" fill="#ffbb5b"/>
+  <text x="240" y="516" font-size="12.5" fill="#eafcff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Workstation</text>
+  <text x="240" y="533" font-size="11" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">WS-04</text>
+  <circle cx="420.0" cy="545.0" r="50.0" fill="url(#hTeal)" opacity="0.74"/>
+  <circle cx="420.0" cy="545.0" r="10.0" fill="#a9fff6" stroke="#32f1d7" stroke-width="1.4"/>
+  <text x="420" y="575" font-size="12.5" fill="#eafcff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">File server</text>
+  <circle cx="628.0" cy="486.0" r="50.0" fill="url(#hAmber)" opacity="0.8"/>
+  <circle cx="628.0" cy="486.0" r="10.0" fill="#ffe3b8" stroke="#ffbb5b" stroke-width="1.4"/>
+  <text x="628" y="516" font-size="12.5" fill="#eafcff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">DB server</text>
+  <circle cx="796.0" cy="566.0" r="50.0" fill="url(#hAmber)" opacity="0.8"/>
+  <circle cx="796.0" cy="566.0" r="10.0" fill="#ffe3b8" stroke="#ffbb5b" stroke-width="1.4"/>
+  <text x="796" y="596" font-size="12.5" fill="#eafcff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Domain controller</text>
+<line x1="196.0" y1="244.0" x2="344.0" y2="264.0" stroke="#56adff" stroke-width="1.3" stroke-opacity="0.52" stroke-linecap="round"/>
+<line x1="256.0" y1="504.0" x2="408.0" y2="538.0" stroke="#56adff" stroke-width="1.3" stroke-opacity="0.52" stroke-linecap="round"/>
+<line x1="644.0" y1="504.0" x2="780.0" y2="552.0" stroke="#56adff" stroke-width="1.3" stroke-opacity="0.52" stroke-linecap="round"/>
+  <text x="268" y="240" font-size="11" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">HTTP</text>
+  <text x="326" y="536" font-size="11" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">SMB</text>
+  <text x="724" y="546" font-size="11" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">LDAP</text>
+<line x1="660.0" y1="176.0" x2="196.0" y2="214.0" stroke="#ffbb5b" stroke-width="9" stroke-opacity="0.2" stroke-linecap="round"/>
+<line x1="660.0" y1="176.0" x2="196.0" y2="214.0" stroke="#ffbb5b" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 196 214 l 12 -1 l -6 9 Z" fill="#ffbb5b" stroke="#ffbb5b" stroke-width="0" stroke-linejoin="round"/>
+  <circle cx="430.0" cy="190.0" r="32" fill="url(#hAmber)" opacity="0.6"/>
+  <circle cx="430.0" cy="190.0" r="12" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="430" y="194.5" font-size="13.5" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">1</text>
+  <text x="430" y="232" font-size="12" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">phishing e-mail</text>
+<path d="M 186 240 L 352 278 L 246 468" fill="none" stroke="#ffbb5b" stroke-width="9" stroke-linejoin="round" stroke-opacity="0.2"/>
+<path d="M 186 240 L 352 278 L 246 468" fill="none" stroke="#ffbb5b" stroke-width="2.4" stroke-linejoin="round" class="flow"/>
+  <circle cx="330.0" cy="380.0" r="32" fill="url(#hAmber)" opacity="0.6"/>
+  <circle cx="330.0" cy="380.0" r="12" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="330" y="384.5" font-size="13.5" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">2</text>
+  <text x="268" y="350" font-size="11.5" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="end">RDP</text>
+<line x1="254.0" y1="496.0" x2="782.0" y2="556.0" stroke="#ffbb5b" stroke-width="9" stroke-opacity="0.2" stroke-linecap="round"/>
+<line x1="254.0" y1="496.0" x2="782.0" y2="556.0" stroke="#ffbb5b" stroke-width="2.4" stroke-linecap="round" class="flow"/>
+  <circle cx="520.0" cy="512.0" r="32" fill="url(#hAmber)" opacity="0.6"/>
+  <circle cx="520.0" cy="512.0" r="12" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="520" y="516.5" font-size="13.5" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">3</text>
+  <text x="590" y="572" font-size="12" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">Kerberoasting / SMB</text>
+<line x1="790.0" y1="552.0" x2="642.0" y2="498.0" stroke="#ffbb5b" stroke-width="9" stroke-opacity="0.2" stroke-linecap="round"/>
+<line x1="790.0" y1="552.0" x2="642.0" y2="498.0" stroke="#ffbb5b" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 642 498 l 12 0 l -7 -9 Z" fill="#ffbb5b" stroke="#ffbb5b" stroke-width="0" stroke-linejoin="round"/>
+  <circle cx="728.0" cy="502.0" r="32" fill="url(#hAmber)" opacity="0.6"/>
+  <circle cx="728.0" cy="502.0" r="12" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="728" y="506.5" font-size="13.5" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">4</text>
+  <text x="728" y="468" font-size="11.5" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">DCSync</text>
+  <text x="480" y="618" font-size="14.5" fill="#a8cfdf" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle">Reconstructed intrusion chain used for graph-based detection feature design.</text>
+  <circle cx="150.0" cy="668" r="22" fill="url(#hAmber)" opacity="0.55"/>
+  <circle cx="150.0" cy="668" r="10" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="150" y="672.5" font-size="12" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">1</text>
+  <text x="168" y="673" font-size="12.5" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">E-mail entry</text>
+  <circle cx="340.0" cy="668" r="22" fill="url(#hAmber)" opacity="0.55"/>
+  <circle cx="340.0" cy="668" r="10" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="340" y="672.5" font-size="12" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">2</text>
+  <text x="358" y="673" font-size="12.5" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Lateral movement</text>
+  <circle cx="530.0" cy="668" r="22" fill="url(#hAmber)" opacity="0.55"/>
+  <circle cx="530.0" cy="668" r="10" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="530" y="672.5" font-size="12" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">3</text>
+  <text x="548" y="673" font-size="12.5" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Credential access</text>
+  <circle cx="720.0" cy="668" r="22" fill="url(#hAmber)" opacity="0.55"/>
+  <circle cx="720.0" cy="668" r="10" fill="#ffbb5b" stroke="#ffe3b8" stroke-width="1"/>
+  <text x="720" y="672.5" font-size="12" fill="#061423" font-family="Georgia, 'Times New Roman', 'STIX Two Text', serif" text-anchor="middle" font-weight="700">4</text>
+  <text x="738" y="673" font-size="12.5" fill="#a8cfdf" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">Impact / exfiltration</text>
 
 </svg>

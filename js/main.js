@@ -664,6 +664,157 @@
     });
   }
 
+  /* ---------------------------------------------------------
+     11) Araştırma sahnesi — yıldız tozu ve yörünge izleri
+     "7" sahnesindeki gibi: sahnede süzülen parıltılı yıldızlar
+     ve yavaşça dalgalanan yörünge izleri. Tuval, slayt
+     görsellerinin arkasında şeffaf zeminde çalışır; renkler
+     referans palettir.
+     --------------------------------------------------------- */
+  var stageStars = document.querySelector('.stage-stars');
+  if (stageStars) initStageStars(stageStars);
+
+  function initStageStars(canvas) {
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    var TAU = Math.PI * 2;
+    var DUR = 16;
+    var seed = 5027;
+    function rand() { seed = (Math.imul(1664525, seed) + 1013904223) >>> 0; return seed / 4294967296; }
+
+    function sprite(rgb) {
+      var c = document.createElement('canvas');
+      c.width = c.height = 32;
+      var k = c.getContext('2d');
+      var g = k.createRadialGradient(16, 16, 0, 16, 16, 16);
+      [[0, 1], [0.16, 1], [0.3, 0.65], [0.5, 0.18], [0.75, 0.04], [1, 0]].forEach(function (s) {
+        g.addColorStop(s[0], 'rgba(' + rgb + ',' + s[1] + ')');
+      });
+      k.fillStyle = g;
+      k.fillRect(0, 0, 32, 32);
+      return c;
+    }
+    var inks = {
+      teal: sprite('50,241,215'),
+      blue: sprite('86,173,255'),
+      mint: sprite('169,255,246'),
+      amber: sprite('255,187,91')
+    };
+    var keys = ['teal', 'teal', 'teal', 'blue', 'blue', 'mint', 'amber'];
+
+    var stars = [];
+    seed = 5027;
+    for (var i = 0; i < 64; i++) {
+      stars.push({
+        nx: rand(), ny: rand(), p: rand() * TAU, tw: 1.1 + rand() * 1.8,
+        s: 1.3 + Math.pow(rand(), 2.2) * 5.2,
+        color: keys[Math.floor(rand() * keys.length)],
+        amp: 0.38 + rand() * 0.5
+      });
+    }
+
+    var running = false, inView = true, job = 0, begin = 0, prev = -1, at = 0;
+    var cw = 0, ch = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    function resize() {
+      var w = canvas.clientWidth, h = canvas.clientHeight;
+      if (!w || !h) return;
+      cw = w; ch = h;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      if (!running) draw(at || 3.2);
+    }
+
+    function draw(t) {
+      var w = canvas.width, h = canvas.height;
+      if (!w || !h) return;
+      var sc = dpr;
+      var a = t * TAU / DUR;
+
+      ctx.clearRect(0, 0, w, h);
+      ctx.globalCompositeOperation = 'lighter';
+
+      function dot(x, y, r, key, b) {
+        if (b <= 0.01) return;
+        ctx.globalAlpha = b > 1 ? 1 : b;
+        ctx.drawImage(inks[key], x - r, y - r, r * 2, r * 2);
+      }
+
+      // İki yörünge izi: hafifçe dalgalanan elipsler + üzerlerinde süzülen noktalar
+      for (var j = 0; j < 2; j++) {
+        var rx = w * 0.41 + Math.sin(a * 0.5 + j * 2.1) * w * 0.012;
+        var ry = h * 0.3 + Math.cos(a * 0.43 + j) * h * 0.014;
+        var cy = h * 0.44;
+        ctx.strokeStyle = j ? 'rgb(86,173,255)' : 'rgb(50,241,215)';
+        ctx.lineWidth = Math.max(0.6, sc * 0.7);
+        ctx.globalAlpha = 0.075;
+        ctx.beginPath();
+        ctx.ellipse(w / 2, cy, rx, ry, 0, 0, TAU);
+        ctx.stroke();
+        for (var k = 0; k < 14; k++) {
+          var u = (j ? -0.7 : 0.9) * a + TAU * k / 14 + j * 0.6;
+          var px = w / 2 + Math.cos(u) * rx;
+          var py = cy + Math.sin(u) * ry;
+          var pr = (1.4 + 1.7 * Math.abs(Math.sin(u * 2 + a))) * sc;
+          dot(px, py, pr, j ? 'blue' : 'teal', 0.3 + 0.22 * Math.sin(a * 2 + k * 1.3 + j));
+        }
+      }
+      ctx.globalAlpha = 1;
+
+      // Yıldız tozu: sahnede yavaşça süzülüp parıldar
+      for (var n = 0; n < stars.length; n++) {
+        var st = stars[n];
+        var x = st.nx * w + Math.cos(a + st.p) * 9 * sc;
+        var y = st.ny * h + Math.sin(a * 1.1 + st.p) * 11 * sc;
+        var alpha = st.amp * (0.3 + 0.5 * (0.5 + 0.5 * Math.sin(a * st.tw + st.p)));
+        dot(x, y, st.s * sc * 1.55, st.color, alpha);
+      }
+      ctx.globalAlpha = 1;
+      ctx.globalCompositeOperation = 'source-over';
+    }
+
+    function frame(now) {
+      if (!running) return;
+      if (now - prev > 1000 / 30) {
+        at = ((now - begin) / 1000) % DUR;
+        draw(at);
+        prev = now;
+      }
+      job = requestAnimationFrame(frame);
+    }
+    function start() {
+      cancelAnimationFrame(job);
+      if (reduceMotion || !inView || document.hidden) { draw(3.2); return; }
+      begin = performance.now() - 1000 * at;
+      prev = -1;
+      running = true;
+      job = requestAnimationFrame(frame);
+    }
+    function stop() { running = false; cancelAnimationFrame(job); }
+
+    // Not: yıldızlar normalize koordinatlarla çizilir; resize bir sonraki karede yansır
+    resize();
+    if (reduceMotion) draw(3.2);
+    else start();
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0].isIntersecting;
+        if (inView && !reduceMotion) start(); else stop();
+      }, { threshold: 0.05 }).observe(canvas);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop();
+      else if (!reduceMotion && inView) start();
+    });
+    var resizeTimer = 0;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () { resize(); if (!running) draw(at || 3.2); }, 150);
+    });
+  }
+
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 

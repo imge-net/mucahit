@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publication — Mücahit Soylu</title>
+  <meta name="description" content="Publication record from the academic portal of Mücahit Soylu.">
+  <link rel="canonical" href="https://mucahit.org/publication.html">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/avatar.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20270123">
+  <style>
+    .pubpage-bar { position: sticky; top: 0; z-index: 20; background: var(--glass-bg); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--border); }
+    .pubpage-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; min-height: 56px; flex-wrap: wrap; }
+    .pubpage-main { padding: clamp(2rem, 5vw, 3.25rem) 0 4rem; max-width: 900px; }
+    .pubpage-title { font-family: var(--font-display); font-size: clamp(1.6rem, 3.4vw, 2.4rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 var(--space-4); }
+    .pubpage-authors { font-size: var(--fs-lead); margin: 0 0 var(--space-3); color: var(--text); }
+    .pubpage-venue { font-size: var(--fs-body); color: var(--text-muted); margin: 0 0 var(--space-4); }
+    .pubpage-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 var(--space-5); }
+    .pubpage-block { margin-top: var(--space-5); }
+    .pubpage-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: var(--fs-small); }
+    .pubpage-links a { color: var(--text); }
+    .pubpage-back { display: inline-flex; align-items: center; gap: 0.4rem; font-size: var(--fs-meta); color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <header class="pubpage-bar">
+    <div class="container pubpage-bar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-text">Mücahit&nbsp;Soylu<span class="brand-dot">.</span></span>
+      </a>
+      <div class="cv-actions" style="display:flex;align-items:center;gap:.5rem">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" id="pp-tr" aria-pressed="false">TR</button>
+          <button type="button" id="pp-en" aria-pressed="true">EN</button>
+        </div>
+        <a class="btn btn-ghost" href="index.html#publications"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> <span id="pp-back">Publications</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container pubpage-main" id="pub-main">
+    <div id="pub-root" aria-live="polite"><p class="meta">Loading publication…</p></div>
+  </main>
+
+  <script>
+  (function () {
+    'use strict';
+    var root = document.getElementById('pub-root');
+    var I18N = {
+      en: { back: 'Publications', loading: 'Loading publication…', notfound: 'Publication not found.', abstract: 'Abstract (source language)', keywords: 'Keywords', links: 'Links', bibtex: 'BibTeX', apa: 'APA 7', details: 'Details', type: 'Type', year: 'Year', venue: 'Venue', volume: 'Volume', issue: 'Issue', pages: 'Pages', articleNumber: 'Article number', doi: 'DOI', oa: 'Open access', index: 'Index / quartile', citations: 'Citations', authors: 'Authors', source: 'Source', cite: 'Cite this publication' },
+      tr: { back: 'Yayınlar', loading: 'Yayın yükleniyor…', notfound: 'Yayın bulunamadı.', abstract: 'Özet (kaynak dilde)', keywords: 'Anahtar Kelimeler', links: 'Bağlantılar', bibtex: 'BibTeX', apa: 'APA 7', details: 'Ayrıntılar', type: 'Tür', year: 'Yıl', venue: 'Dergi / Konferans', volume: 'Cilt', issue: 'Sayı', pages: 'Sayfa', articleNumber: 'Makale numarası', doi: 'DOI', oa: 'Açık erişim', index: 'İndeks / çeyrek', citations: 'Atıf', authors: 'Yazarlar', source: 'Kaynak', cite: 'Bu yayına atıf ver' }
+    };
+    var DATA = null, P = null, lang = 'en';
+    try {
+      var m = (location.search || '').match(/[?&]lang=(tr|en)\b/);
+      lang = m ? m[1] : (localStorage.getItem('ms-lang') || 'en');
+      if (lang !== 'tr' && lang !== 'en') lang = 'en';
+    } catch (e) { lang = 'en'; }
+
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+    function L(o) { if (o == null) return ''; return (typeof o === 'string') ? o : (o[lang] != null ? o[lang] : o.en); }
+    function pair(t) { return (typeof t === 'string') ? { en: t, tr: t } : t; }
+    function bibtexFor(p) {
+      var first = (p.authors && p.authors[0] ? p.authors[0].a : 'soylu').split(',')[0].toLowerCase().replace(/[^a-z]/g, '');
+      var words = String(p.title.en || '').replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü ]/g, ' ').split(/\s+/).filter(function (w) { return w.length > 3; });
+      var key = first + p.year + (words[0] || 'ref').toLowerCase().replace(/[^a-z0-9]/g, '');
+      var l = ['@' + p.bibType + '{' + key + ','];
+      l.push('  author = {' + (p.authors || []).map(function (a) { return a.a; }).join(' and ') + '},');
+      l.push('  title = {' + p.title.en + '},');
+      if (p.type === 'article') l.push('  journal = {' + p.venue.en + '},');
+      else if (p.type === 'conf') l.push('  booktitle = {' + p.venue.en + '},');
+      else l.push('  school = {' + p.venue.en + '},');
+      l.push('  year = {' + p.year + '},');
+      if (p.volume) l.push('  volume = {' + p.volume + '},');
+      if (p.issue) l.push('  number = {' + p.issue + '},');
+      if (p.pages) l.push('  pages = {' + String(p.pages).replace(/–/g, '--') + '},');
+      if (p.doi) l.push('  doi = {' + p.doi + '},');
+      var u = p.links && (p.links.doi || p.links.landing);
+      if (u) l.push('  url = {' + u + '},');
+      l.push('}');
+      return l.join('\n');
+    }
+    function apaFor(p) {
+      var a = (p.authors || []).map(function (x) { return x.a; });
+      var au = a.length === 1 ? a[0] : a.length === 2 ? a[0] + ', & ' + a[1] : a.slice(0, -1).join(', ') + ', & ' + a[a.length - 1];
+      var title = String(p.title.en || '').replace(/[.?!]+$/, '');
+      var s = au + ' (' + p.year + '). ' + title + '. ';
+      if (p.type === 'article') { s += p.venue.en + (p.volume ? ', ' + p.volume + (p.issue ? '(' + p.issue + ')' : '') : '') + (p.pages ? ', ' + p.pages : '') + '.'; }
+      else if (p.type === 'conf') { s += 'In ' + p.venue.en + (p.pages ? ' (pp. ' + p.pages + ')' : '') + '.'; }
+      else { s += '[' + (p.id === 'thesis2025-phd' ? 'Doctoral dissertation' : "Master's thesis") + ']. ' + p.venue.en + '.'; }
+      var u = p.links && (p.links.doi || p.links.landing);
+      if (u) s += ' ' + u;
+      return s;
+    }
+    function meta(name, content) {
+      if (!content) return;
+      var el = document.querySelector('meta[name="' + name + '"]');
+      if (!el) { el = document.createElement('meta'); el.setAttribute('name', name); document.head.appendChild(el); }
+      el.setAttribute('content', content);
+    }
+    function jsonLd(p) {
+      var type = { article: 'ScholarlyArticle', conf: 'ScholarlyArticle', thesis: 'Thesis' }[p.type] || 'ScholarlyArticle';
+      var ld = {
+        '@context': 'https://schema.org', '@type': type,
+        name: p.title.en, headline: p.title.en,
+        author: (p.authors || []).map(function (a) { return { '@type': 'Person', name: a.me ? 'Mücahit Soylu' : a.n }; }),
+        datePublished: String(p.year),
+        isPartOf: p.type === 'article' ? { '@type': 'Periodical', name: p.venue.en } : undefined,
+        publisher: p.type === 'conf' ? { '@type': 'Organization', name: p.venue.en } : undefined,
+        identifier: p.doi ? 'https://doi.org/' + p.doi : undefined,
+        url: (p.links && (p.links.doi || p.links.landing)) || ('https://mucahit.org/publication.html?id=' + p.id),
+        sameAs: p.doi ? 'https://doi.org/' + p.doi : undefined,
+        description: p.abstract || undefined,
+        keywords: (p.keywords || []).join(', ') || undefined
+      };
+      var sc = document.createElement('script');
+      sc.type = 'application/ld+json';
+      sc.textContent = JSON.stringify(ld);
+      document.head.appendChild(sc);
+    }
+
+    function render() {
+      if (!P) return;
+      var t = I18N[lang];
+      var title = L(pair(P.title));
+      var venue = pair(P.venue);
+      var indexLabel = [P.index, P.quartile].filter(Boolean).join(' · ');
+      var oaLabels = { gold: 'Gold', green: 'Green', bronze: 'Bronze', diamond: 'Diamond', hybrid: 'Hybrid', closed: lang === 'tr' ? 'Kapalı' : 'Closed' };
+      var html = '';
+      html += '<p class="pubpage-back"><a href="index.html#publications">← ' + esc(t.back) + '</a></p>';
+      html += '<h1 class="pubpage-title">' + esc(title) + '</h1>';
+      html += '<p class="pubpage-authors">' + (P.authors || []).map(function (a) { return a.me ? '<strong>' + esc(lang === 'tr' ? 'Mücahit Soylu' : 'Mücahit Soylu') + '</strong>' : esc(a.n); }).join(', ') + '</p>';
+      var venueLine = '<em>' + esc(L(venue)) + '</em>';
+      if (P.year) venueLine += ' · ' + P.year;
+      if (P.volume) venueLine += ' · ' + esc(P.volume) + (P.issue ? '(' + esc(P.issue) + ')' : '');
+      if (P.pages) venueLine += ' · ' + esc(P.pages);
+      html += '<p class="pubpage-venue">' + venueLine + '</p>';
+      html += '<div class="pubpage-badges">' +
+        '<span class="pub-badge ' + P.badgeClass + '">' + esc(L(P.typeLabel)) + '</span>' +
+        (indexLabel ? '<span class="pub-jcr">' + esc(indexLabel) + '</span>' : '') +
+        (P.citations !== null && P.citations !== undefined ? '<span class="pub-cites"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> ' + P.citations + ' · OpenAlex</span>' : '') +
+        (P.oa ? '<span class="pub-jcr">' + esc(oaLabels[P.oa.status] || '') + '</span>' : '') +
+        '</div>';
+
+      // Links
+      var links = [];
+      if (P.links) {
+        if (P.links.doi) links.push('<a href="' + esc(P.links.doi) + '" target="_blank" rel="noopener">DOI: ' + esc(P.doi) + '</a>');
+        else if (P.links.landing) links.push('<a href="' + esc(P.links.landing) + '" target="_blank" rel="noopener">' + (lang === 'tr' ? 'Yayın sayfası' : 'Publication page') + '</a>');
+        if (P.links.pdf) links.push('<a href="' + esc(P.links.pdf) + '" target="_blank" rel="noopener">' + (lang === 'tr' ? 'Tam metin (PDF)' : 'Full text (PDF)') + '</a>');
+        if (P.links.scholar) links.push('<a href="' + esc(P.links.scholar) + '" target="_blank" rel="noopener">Google Scholar</a>');
+      }
+      if (links.length) html += '<div class="pubpage-block"><p class="area-label">' + esc(t.links) + '</p><div class="pubpage-links">' + links.join(' · ') + '</div></div>';
+
+      if (P.abstract) {
+        html += '<div class="pubpage-block"><p class="area-label">' + esc(t.abstract) + '</p><p lang="' + (P.abstractLang || 'en') + '">' + esc(P.abstract) + '</p></div>';
+      }
+      if (P.keywords && P.keywords.length) {
+        html += '<div class="pubpage-block"><p class="area-label">' + esc(t.keywords) + '</p><div class="chip-row">' + P.keywords.map(function (k) { return '<span class="chip">' + esc(k) + '</span>'; }).join('') + '</div></div>';
+      }
+
+      // Details table
+      var kv = [];
+      function row(l, v) { if (v) kv.push('<div><dt>' + esc(l) + '</dt><dd>' + v + '</dd></div>'); }
+      row(t.type, esc(L(P.typeLabel)));
+      row(t.year, String(P.year));
+      row(t.venue, esc(L(venue)));
+      if (P.volume) row(t.volume, esc(P.volume));
+      if (P.issue) row(t.issue, esc(P.issue));
+      if (P.pages) row(t.pages, esc(P.pages));
+      if (P.articleNumber) row(t.articleNumber, esc(P.articleNumber));
+      if (P.doi) row(t.doi, '<a href="https://doi.org/' + esc(P.doi) + '" target="_blank" rel="noopener">' + esc(P.doi) + '</a>');
+      if (P.oa) row(t.oa, esc(oaLabels[P.oa.status] || '') + (P.oa.url ? ' · <a href="' + esc(P.oa.url) + '" target="_blank" rel="noopener">' + esc(P.oa.url) + '</a>' : ''));
+      if (indexLabel) row(t.index, esc(indexLabel));
+      if (P.citations !== null && P.citations !== undefined) row(t.citations, P.citations + ' (OpenAlex, 2026-12-29)');
+      html += '<div class="pubpage-block"><p class="area-label">' + esc(t.details) + '</p><dl class="pub-kv">' + kv.join('') + '</dl></div>';
+
+      html += '<div class="pubpage-block"><p class="area-label">' + esc(t.bibtex) + '</p><pre class="pub-code">' + esc(bibtexFor(P)) + '</pre></div>';
+      html += '<div class="pubpage-block"><p class="area-label">' + esc(t.apa) + '</p><p class="pub-apa">' + esc(apaFor(P)) + '</p></div>';
+
+      root.innerHTML = html;
+      document.title = title + ' — Mücahit Soylu';
+      var md = document.querySelector('meta[name="description"]');
+      if (md) md.setAttribute('content', clipText(P.abstract || title, 220));
+      document.documentElement.setAttribute('lang', lang);
+      var pr = document.getElementById('pp-back'); if (pr) pr.textContent = t.back;
+      var tr = document.getElementById('pp-tr'), en = document.getElementById('pp-en');
+      if (tr) tr.setAttribute('aria-pressed', String(lang === 'tr'));
+      if (en) en.setAttribute('aria-pressed', String(lang === 'en'));
+    }
+    function clipText(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+
+    function setLang(l) { lang = l === 'tr' ? 'tr' : 'en'; try { localStorage.setItem('ms-lang', lang); } catch (e) {} render(); }
+    document.getElementById('pp-tr').addEventListener('click', function () { setLang('tr'); });
+    document.getElementById('pp-en').addEventListener('click', function () { setLang('en'); });
+    root.innerHTML = '<p class="meta">' + esc(I18N[lang].loading) + '</p>';
+
+    var id = (location.search.match(/[?&]id=([^&#]+)/) || [])[1];
+    fetch('data/academic.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d) throw new Error('data');
+        DATA = d;
+        P = id ? DATA.publications.filter(function (x) { return x.id === decodeURIComponent(id); })[0] : null;
+        if (!P) { root.innerHTML = '<p class="meta">' + esc(I18N[lang].notfound) + '</p>'; return; }
+        // canonical + citation meta tags (Highwire) + JSON-LD
+        var cl = document.querySelector('link[rel="canonical"]');
+        if (cl) cl.setAttribute('href', 'https://mucahit.org/publication.html?id=' + encodeURIComponent(P.id));
+        meta('citation_title', P.title.en);
+        (P.authors || []).forEach(function (a) { var ca = document.createElement('meta'); ca.setAttribute('name', 'citation_author'); ca.setAttribute('content', a.me ? 'Soylu, Mücahit' : a.a); document.head.appendChild(ca); });
+        meta('citation_publication_date', String(P.year));
+        if (P.doi) meta('citation_doi', P.doi);
+        if (P.links && P.links.pdf) meta('citation_pdf_url', P.links.pdf);
+        if (P.volume) meta('citation_volume', P.volume);
+        if (P.issue) meta('citation_issue', P.issue);
+        if (P.pages) meta('citation_firstpage', String(P.pages).split('–')[0]);
+        if (P.venue) meta('citation_journal_title', P.type === 'conf' ? P.venue.en : P.venue.en);
+        meta('citation_language', 'en');
+        jsonLd(P);
+        render();
+      })
+      .catch(function () { root.innerHTML = '<p class="meta">' + esc(I18N[lang].notfound) + '</p>'; });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://mucahit.org/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="en" href="https://mucahit.org/?lang=en"/><xhtml:link rel="alternate" hreflang="tr" href="https://mucahit.org/?lang=tr"/><xhtml:link rel="alternate" hreflang="x-default" href="https://mucahit.org/"/></url>
+  <url><loc>https://mucahit.org/cv.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=jes2026-thermal</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=jes2026-noise</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=tjst2026-ids</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=idap2026-curvature</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=cose2025-gat</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=access2025-hybrid-gnn</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=idap2025-kgviz</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=thesis2025-phd</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=chemolab2023-review</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=eswa2023-attitude</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=bajece2022-cti</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=firat2022-qr</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=thesis2016-msc</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=ice2012-countries</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mucahit.org/publication.html?id=eebes2011-bio</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+</urlset>

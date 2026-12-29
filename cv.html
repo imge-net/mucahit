@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academic CV — Mücahit Soylu</title>
+  <meta name="description" content="Academic CV of Mücahit Soylu, PhD — Assistant Professor, Department of Software Engineering, İnönü University. Education, publications, projects, teaching and academic activities.">
+  <link rel="canonical" href="https://mucahit.org/cv.html">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/avatar.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20270123">
+  <style>
+    /* CV sayfasına özgü küçük yardımcı stiller (mevcut tasarım değişkenleriyle) */
+    .cv-bar { position: sticky; top: 0; z-index: 20; background: var(--glass-bg); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--border); }
+    .cv-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); min-height: 56px; flex-wrap: wrap; }
+    .cv-actions { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .cv-main { padding: clamp(2rem, 5vw, 3.5rem) 0 4rem; }
+    .cv-head { border-bottom: 1px solid var(--border); padding-bottom: var(--space-6); margin-bottom: var(--space-6); }
+    .cv-head h1 { font-family: var(--font-display); font-size: var(--fs-section); font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; margin: 0 0 0.4rem; }
+    .cv-role { font-size: var(--fs-lead); color: var(--text); margin: 0 0 0.25rem; }
+    .cv-org { font-size: var(--fs-small); color: var(--text-muted); margin: 0 0 var(--space-3); }
+    .cv-contact { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; font-size: var(--fs-meta); color: var(--text-muted); }
+    .cv-contact a { color: var(--text); }
+    .cv-section { margin-top: var(--space-7); }
+    .cv-section > h2 { font-size: var(--fs-step); font-weight: 700; letter-spacing: -0.03em; margin: 0 0 var(--space-3); }
+    .cv-section > h3 { font-size: var(--fs-body); font-weight: 600; margin: var(--space-4) 0 var(--space-2); }
+    .cv-list { margin: 0; padding-left: 1.15rem; display: grid; gap: 0.55rem; }
+    .cv-list li { font-size: var(--fs-small); line-height: 1.55; color: var(--text-muted); }
+    .cv-list li strong { color: var(--text); }
+    .cv-list li a { color: var(--text); }
+    .cv-sub { font-size: var(--fs-meta); color: var(--text-faint); }
+    .cv-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+    @media (max-width: 700px) { .cv-grid { grid-template-columns: 1fr; } }
+    @media print {
+      @page { size: A4; margin: 14mm 14mm 14mm 14mm; }
+      body { background: #fff !important; color: #111 !important; }
+      .cv-bar, .to-top, .skip-link { display: none !important; }
+      .cv-main { padding: 0 !important; }
+      .container { width: 100% !important; max-width: none !important; }
+      .cv-head h1 { font-size: 24pt; }
+      .cv-section { margin-top: 14pt; break-inside: auto; }
+      .cv-section > h2 { font-size: 13pt; margin-bottom: 5pt; border-bottom: 0.6pt solid #999; padding-bottom: 2pt; }
+      .cv-list li, .cv-list li * { color: #111 !important; font-size: 9.4pt !important; line-height: 1.4 !important; }
+      .cv-sub { color: #444 !important; }
+      .card, .cv-card { box-shadow: none !important; background: #fff !important; border: 0.5pt solid #bbb !important; padding: 6pt 8pt !important; }
+      .chip { border: 0.5pt solid #999; background: transparent !important; color: #111 !important; }
+      .cv-section, .cv-head { break-inside: avoid; }
+      a { text-decoration: none !important; color: #111 !important; }
+      .cv-print-break { break-before: page; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#cv-main">Skip to CV content</a>
+  <header class="cv-bar">
+    <div class="container cv-bar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-text">Mücahit&nbsp;Soylu<span class="brand-dot">.</span></span>
+      </a>
+      <div class="cv-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" id="cv-tr" aria-pressed="false">TR</button>
+          <button type="button" id="cv-en" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="btn btn-primary" id="cv-print"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> <span id="cv-print-label">Download PDF</span></button>
+        <a class="btn btn-ghost" href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> <span id="cv-back">Back to portal</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container cv-main" id="cv-main">
+    <div id="cv-root" aria-live="polite"></div>
+  </main>
+
+  <script>
+  (function () {
+    'use strict';
+    var root = document.getElementById('cv-root');
+    var I18N = {
+      en: {
+        print: 'Download PDF', back: 'Back to portal', loading: 'Loading CV…', error: 'CV data could not be loaded.',
+        research: 'Research Areas', education: 'Education', experience: 'Academic Experience', publications: 'Publications',
+        articles: 'Journal Articles', conferences: 'Conference Papers', theses: 'Theses', projects: 'Research Projects',
+        applied: 'Applied Software Projects', teaching: 'Teaching', currentCourses: 'Current Courses (2025–2026)',
+        catalogue: 'Course Catalogue (earlier years)', activities: 'Academic Activities', editorial: 'Editorial Activities',
+        confs: 'Conferences & Symposia', peer: 'Peer Review Activities', wg: 'International Working Groups',
+        contact: 'Contact', orcid: 'ORCID', source: 'All data compiled from İnönü University Academic Data System, AVESIS, ORCID, OpenAlex and Crossref records (retrieved 29 December 2026).'
+      },
+      tr: {
+        print: 'PDF olarak indir', back: 'Portala dön', loading: 'CV yükleniyor…', error: 'CV verisi yüklenemedi.',
+        research: 'Araştırma Alanları', education: 'Eğitim', experience: 'Akademik Deneyim', publications: 'Yayınlar',
+        articles: 'Dergi Makaleleri', conferences: 'Konferans Bildirileri', theses: 'Tezler', projects: 'Araştırma Projeleri',
+        applied: 'Uygulamalı Yazılım Projeleri', teaching: 'Öğretim', currentCourses: 'Güncel Dersler (2025–2026)',
+        catalogue: 'Ders Kataloğu (önceki yıllar)', activities: 'Akademik Faaliyetler', editorial: 'Editörlük Faaliyetleri',
+        confs: 'Kongre ve Sempozyumlar', peer: 'Hakemlik Faaliyetleri', wg: 'Uluslararası Çalışma Grupları',
+        contact: 'İletişim', orcid: 'ORCID', source: 'Tüm veriler İnönü Üniversitesi Akademik Veri Sistemi, AVESIS, ORCID, OpenAlex ve Crossref kayıtlarından derlenmiştir (29 Aralık 2026).'
+      }
+    };
+    var DATA = null;
+    var lang = 'en';
+    try {
+      var m = (location.search || '').match(/[?&]lang=(tr|en)\b/);
+      lang = m ? m[1] : (localStorage.getItem('ms-lang') || 'en');
+      if (lang !== 'tr' && lang !== 'en') lang = 'en';
+    } catch (e) { lang = 'en'; }
+
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+    function L(o) { if (o == null) return ''; return (typeof o === 'string') ? o : (o[lang] != null ? o[lang] : o.en); }
+    function link(url, text) { return url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(text) + '</a>' : ''; }
+    function apaAuthors(authors) {
+      var a = (authors || []).map(function (x) { return x.a; });
+      if (a.length === 1) return a[0];
+      if (a.length === 2) return a[0] + ', & ' + a[1];
+      return a.slice(0, -1).join(', ') + ', & ' + a[a.length - 1];
+    }
+    function refText(p) {
+      var title = String(p.title.en || '').replace(/[.?!]+$/, '');
+      var s = apaAuthors(p.authors) + ' (' + p.year + '). ' + title + '. ';
+      if (p.type === 'article') {
+        s += L(p.venue);
+        if (p.volume) s += ', ' + p.volume + (p.issue ? '(' + p.issue + ')' : '');
+        if (p.pages) s += ', ' + p.pages;
+        s += '.';
+      } else if (p.type === 'conf') {
+        s += 'In ' + L(p.venue) + (p.pages ? ' (pp. ' + p.pages + ')' : '') + '.';
+      } else {
+        s += '[' + (p.id === 'thesis2025-phd' ? 'Doctoral dissertation' : "Master's thesis") + ']. ' + L(p.venue) + '.';
+      }
+      var u = p.links && (p.links.doi || p.links.landing);
+      if (u) s += ' ' + u;
+      return s;
+    }
+
+    function render() {
+      if (!DATA) return;
+      var t = I18N[lang];
+      var p = DATA.profile;
+      var html = '';
+      html += '<header class="cv-head">' +
+        '<h1>' + esc(p.name[lang]) + '</h1>' +
+        '<p class="cv-role">' + esc(L(p.title)) + ' · ' + esc(L(p.department)) + '</p>' +
+        '<p class="cv-org">' + esc(L(p.faculty)) + ' · ' + esc(L(p.university)) + ' · ' + esc(L(p.location)) + '</p>' +
+        '<div class="cv-contact">' +
+          '<a href="mailto:' + esc(p.email) + '">' + esc(p.email) + '</a>' +
+          '<span>ORCID: <a href="https://orcid.org/' + esc(p.orcid) + '" target="_blank" rel="noopener">' + esc(p.orcid) + '</a></span>' +
+          '<a href="https://mucahit.org/">mucahit.org</a>' +
+        '</div>' +
+      '</header>';
+
+      // Research areas
+      html += '<section class="cv-section"><h2>' + esc(t.research) + '</h2><ul class="cv-list">' +
+        DATA.researchAreas.map(function (a) {
+          return '<li><strong>' + esc(L(a.name)) + '</strong> — ' + esc(L(a.desc)) + '</li>';
+        }).join('') + '</ul></section>';
+
+      // Education
+      html += '<section class="cv-section"><h2>' + esc(t.education) + '</h2><ul class="cv-list">' +
+        DATA.education.map(function (e) {
+          return '<li><strong>' + esc(e.period) + ' · ' + esc(L(e.title)) + '</strong>, ' + esc(L(e.field)) + ' — ' + esc(L(e.org)) + '.</li>';
+        }).join('') + '</ul></section>';
+
+      // Experience
+      html += '<section class="cv-section"><h2>' + esc(t.experience) + '</h2><ul class="cv-list">' +
+        DATA.experience.map(function (e) {
+          var period = lang === 'tr' ? (e.periodTr || e.period) : e.period;
+          return '<li><strong>' + esc(period) + ' · ' + esc(L(e.title)) + '</strong> — ' + esc(L(e.org)) + '.</li>';
+        }).join('') + '</ul></section>';
+
+      // Publications
+      function pubGroup(type, label) {
+        var list = DATA.publications.filter(function (x) { return x.type === type; }).sort(function (a, b) { return b.year - a.year; });
+        if (!list.length) return '';
+        return '<h3>' + esc(label) + '</h3><ol class="cv-list">' + list.map(function (x) {
+          return '<li>' + esc(refText(x)) + (x.index || x.quartile ? ' <span class="cv-sub">[' + esc([x.index, x.quartile].filter(Boolean).join(' · ')) + ']</span>' : '') + '</li>';
+        }).join('') + '</ol>';
+      }
+      html += '<section class="cv-section"><h2>' + esc(t.publications) + '</h2>' +
+        pubGroup('article', t.articles) + pubGroup('conf', t.conferences) + pubGroup('thesis', t.theses) + '</section>';
+
+      // Projects
+      var research = DATA.projects.filter(function (x) { return x.kind === 'research'; });
+      var applied = DATA.projects.filter(function (x) { return x.kind === 'applied'; });
+      html += '<section class="cv-section"><h2>' + esc(t.projects) + '</h2><ul class="cv-list">' +
+        research.map(function (x) {
+          var period = (x.start || '') + ' – ' + (x.end || '');
+          var parts = [L(x.role), L(x.statusLabel), period].filter(function (v) { return v && String(v).replace(/[–\s]/g, ''); });
+          return '<li><strong>' + esc(L(x.title)) + '</strong>' + (x.number ? ' (' + esc(x.number) + ')' : '') + ' — ' + esc(x.funder || '') + '. ' + esc(parts.join(' · ')) + '.</li>';
+        }).join('') + '</ul>' +
+        (applied.length ? '<h3>' + esc(t.applied) + '</h3><ul class="cv-list">' + applied.map(function (x) {
+          return '<li><strong>' + esc(L(x.title)) + '</strong> (' + esc(x.year || '') + ') — ' + esc(L(x.desc)) + '</li>';
+        }).join('') + '</ul>' : '') + '</section>';
+
+      // Teaching
+      var cur = DATA.teaching.courses.filter(function (c) { return c.year === 2026; });
+      var earlier = DATA.teaching.courses.filter(function (c) { return c.year !== 2026; });
+      html += '<section class="cv-section"><h2>' + esc(t.teaching) + '</h2><h3>' + esc(t.currentCourses) + '</h3><ul class="cv-list">' +
+        cur.map(function (c) { return '<li><strong>' + esc(c.code) + '</strong> ' + esc(L(c.name)) + '</li>'; }).join('') + '</ul>' +
+        '<h3>' + esc(t.catalogue) + '</h3><ul class="cv-list">' +
+        earlier.map(function (c) {
+          var lvl = (lang === 'tr' ? (c.level === 'graduate' ? 'Lisansüstü' : 'Lisans/Ön Lisans') : (c.level === 'graduate' ? 'Graduate' : 'Undergraduate'));
+          return '<li><strong>' + esc([c.code, L(c.name)].join(' ')) + '</strong>' + (c.year ? ' (' + c.year + ')' : '') + ' <span class="cv-sub">· ' + esc(lvl) + '</span></li>';
+        }).join('') + '</ul></section>';
+
+      // Activities
+      var a = DATA.activities || {};
+      var act = '';
+      function simpleList(label, items, fmt) {
+        if (!items || !items.length) return '';
+        return '<h3>' + esc(label) + '</h3><ul class="cv-list">' + items.map(function (it) { return '<li>' + fmt(it) + '</li>'; }).join('') + '</ul>';
+      }
+      act += simpleList(t.editorial, a.editorial, function (e) { return '<strong>' + esc(L(e.title)) + '</strong> — ' + esc(e.org) + ', ' + esc(L(e.role)) + ' (' + esc(e.period) + ')'; });
+      act += simpleList(t.confs, a.conferences, function (c) { return '<strong>' + esc(L(c.title)) + '</strong> — ' + esc(c.org || '') + ', ' + esc(L(c.role)) + ' (' + esc(c.date) + ')'; });
+      act += simpleList(t.peer, a.peerReview, function (r) { return esc(r.journal) + ' — ' + esc(r.period || '') + (r.index ? ' · ' + esc(r.index) : '') + (r.issn ? ' · ISSN ' + esc(r.issn) : ''); });
+      act += simpleList(t.wg, a.workingGroups, function (w) { return esc(w.title) + (w.period ? ' (' + esc(w.period) + ')' : ''); });
+      html += '<section class="cv-section"><h2>' + esc(t.activities) + '</h2>' + act + '</section>';
+
+      // Contact / source
+      html += '<section class="cv-section"><h2>' + esc(t.contact) + '</h2>' +
+        '<ul class="cv-list"><li><strong>' + esc(p.email) + '</strong> · ' + esc(L(p.department)) + ', ' + esc(L(p.university)) + ', ' + esc(L(p.location)) + '</li>' +
+        '<li>ORCID: ' + esc(p.orcid) + ' · ' + DATA.profile.links.map(function (l) { return link(l.url, l.label); }).join(' · ') + '</li></ul>' +
+        '<p class="cv-sub">' + esc(t.source) + '</p></section>';
+
+      root.innerHTML = html;
+      document.title = (lang === 'tr' ? 'Akademik CV — Mücahit Soylu' : 'Academic CV — Mücahit Soylu');
+      document.documentElement.setAttribute('lang', lang);
+      var pr = document.getElementById('cv-print-label'); if (pr) pr.textContent = t.print;
+      var bk = document.getElementById('cv-back'); if (bk) bk.textContent = t.back;
+      var tr = document.getElementById('cv-tr'), en = document.getElementById('cv-en');
+      if (tr) tr.setAttribute('aria-pressed', String(lang === 'tr'));
+      if (en) en.setAttribute('aria-pressed', String(lang === 'en'));
+    }
+
+    function setLang(l) {
+      lang = l === 'tr' ? 'tr' : 'en';
+      try { localStorage.setItem('ms-lang', lang); } catch (e) {}
+      render();
+    }
+    document.getElementById('cv-tr').addEventListener('click', function () { setLang('tr'); });
+    document.getElementById('cv-en').addEventListener('click', function () { setLang('en'); });
+    document.getElementById('cv-print').addEventListener('click', function () { window.print(); });
+
+    root.innerHTML = '<p class="meta">' + esc(I18N[lang].loading) + '</p>';
+    fetch('data/academic.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d) { root.innerHTML = '<p class="meta">' + esc(I18N[lang].error) + '</p>'; return; }
+        DATA = d;
+        render();
+        if (/[?&]print=1/.test(location.search)) {
+          setTimeout(function () { window.print(); }, 500);
+        }
+      })
+      .catch(function () { root.innerHTML = '<p class="meta">' + esc(I18N[lang].error) + '</p>'; });
+  })();
+  </script>
+</body>
+</html>

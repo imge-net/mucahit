@@ -1,0 +1,2976 @@
+{
+ "meta": {
+  "version": "1.0",
+  "updated": "2026-12-29",
+  "sources": [
+   {
+    "id": "akademi",
+    "name": "İnönü Üniversitesi Akademik Veri Sistemi",
+    "url": "https://akademi.inonu.edu.tr/mucahit",
+    "retrieved": "2026-12-29",
+    "usedFor": [
+     "education",
+     "experience",
+     "courses",
+     "articles",
+     "conference papers",
+     "projects",
+     "editorial & peer-review activities",
+     "conference organization",
+     "metrics"
+    ]
+   },
+   {
+    "id": "avesis",
+    "name": "AVESIS — İnönü University Research Information System",
+    "url": "https://avesis.inonu.edu.tr/mucahit.sulu",
+    "retrieved": "2026-12-29",
+    "usedFor": [
+     "education cross-check",
+     "theses",
+     "conference papers",
+     "page ranges cross-check"
+    ]
+   },
+   {
+    "id": "openalex",
+    "name": "OpenAlex",
+    "url": "https://openalex.org/A5053141674",
+    "retrieved": "2026-12-29",
+    "usedFor": [
+     "DOI",
+     "open access status",
+     "citation counts",
+     "keywords",
+     "abstracts",
+     "author full names",
+     "datasets & software (Zenodo, Mendeley Data)"
+    ]
+   },
+   {
+    "id": "orcid",
+    "name": "ORCID",
+    "url": "https://orcid.org/0000-0002-4114-1390",
+    "retrieved": "2026-12-29",
+    "usedFor": [
+     "identity",
+     "publication DOI list"
+    ]
+   },
+   {
+    "id": "crossref",
+    "name": "Crossref",
+    "url": "https://api.crossref.org",
+    "retrieved": "2026-12-29",
+    "usedFor": [
+     "publication date / volume / article number verification"
+    ]
+   },
+   {
+    "id": "github",
+    "name": "GitHub",
+    "url": "https://github.com/imge-net",
+    "retrieved": "2026-12-29",
+    "usedFor": [
+     "source code repositories"
+    ]
+   }
+  ],
+  "editorialNote": {
+   "en": "Area assignments of publications and the selection of featured publications are editorial classifications based on titles and metadata. Metrics from different sources are reported separately and are not merged.",
+   "tr": "Yayınların araştırma alanlarına atanması ve seçilmiş yayınlar kümesi, başlık ve üst verilere dayanan editoryal bir sınıflandırmadır. Farklı kaynaklardan gelen göstergeler ayrı ayrı raporlanır ve birleştirilmez."
+  }
+ },
+ "profile": {
+  "name": {
+   "en": "Mücahit Soylu",
+   "tr": "Mücahit Soylu"
+  },
+  "title": {
+   "en": "Assistant Professor",
+   "tr": "Dr. Öğretim Üyesi"
+  },
+  "department": {
+   "en": "Department of Software Engineering",
+   "tr": "Yazılım Mühendisliği Bölümü"
+  },
+  "faculty": {
+   "en": "Faculty of Engineering",
+   "tr": "Mühendislik Fakültesi"
+  },
+  "university": {
+   "en": "İnönü University",
+   "tr": "İnönü Üniversitesi"
+  },
+  "email": "mucahit@inonu.edu.tr",
+  "orcid": "0000-0002-4114-1390",
+  "location": {
+   "en": "Malatya, Türkiye",
+   "tr": "Malatya, Türkiye"
+  },
+  "links": [
+   {
+    "id": "orcid",
+    "label": "ORCID",
+    "url": "https://orcid.org/0000-0002-4114-1390",
+    "icon": "fa-brands fa-orcid",
+    "verified": true,
+    "note": "ORCID public API: 200"
+   },
+   {
+    "id": "scholar",
+    "label": "Google Scholar",
+    "url": "https://scholar.google.com/citations?user=ifl37bMAAAAJ",
+    "icon": "fa-brands fa-google-scholar",
+    "verified": true,
+    "note": "HTTP 200"
+   },
+   {
+    "id": "openalex",
+    "label": "OpenAlex",
+    "url": "https://openalex.org/authors/A5053141674",
+    "icon": "fa-solid fa-diagram-project",
+    "verified": true,
+    "note": "OpenAlex API: author linked to ORCID"
+   },
+   {
+    "id": "scopus",
+    "label": "Scopus",
+    "url": "https://www.scopus.com/authid/detail.uri?authorId=58316107100",
+    "icon": "fa-solid fa-book",
+    "verified": true,
+    "note": "Same author ID as institutional profile; bot access blocked (403)"
+   },
+   {
+    "id": "wos",
+    "label": "Web of Science",
+    "url": "https://www.webofscience.com/wos/author/record/3050431",
+    "icon": "fa-solid fa-globe",
+    "verified": true,
+    "note": "HTTP 200"
+   },
+   {
+    "id": "yoksis",
+    "label": "YÖKSİS",
+    "url": "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=2E7A3AA10D204287",
+    "icon": "fa-solid fa-building-columns",
+    "verified": true,
+    "note": "HTTP 200; page content requires JavaScript session"
+   },
+   {
+    "id": "akademi",
+    "label": "İnönü University",
+    "url": "https://akademi.inonu.edu.tr/mucahit",
+    "icon": "fa-solid fa-university",
+    "verified": true,
+    "note": "HTTP 200"
+   },
+   {
+    "id": "avesis",
+    "label": "AVESIS",
+    "url": "https://avesis.inonu.edu.tr/mucahit.sulu",
+    "icon": "fa-solid fa-id-card",
+    "verified": true,
+    "note": "HTTP 200"
+   }
+  ],
+  "unverifiedLinks": [
+   {
+    "id": "researchgate",
+    "label": "ResearchGate",
+    "note": "No verified profile URL found; not added. Candidate URL returned HTTP 403 to automated check."
+   },
+   {
+    "id": "linkedin",
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/imge-net",
+    "note": "Link kept from existing site; automated verification blocked (HTTP 999)."
+   }
+  ]
+ },
+ "seo": {
+  "title": {
+   "en": "Dr. Mücahit Soylu — Assistant Professor of Software Engineering, İnönü University",
+   "tr": "Dr. Mücahit Soylu — İnönü Üniversitesi, Yazılım Mühendisliği Bölümü"
+  },
+  "description": {
+   "en": "Mücahit Soylu, PhD, is an Assistant Professor in the Department of Software Engineering at İnönü University. Research: graph machine learning, graph neural networks, cybersecurity, knowledge graphs, trustworthy AI and large language models.",
+   "tr": "Dr. Mücahit Soylu, İnönü Üniversitesi Yazılım Mühendisliği Bölümü'nde Dr. Öğretim Üyesidir. Araştırma alanları: graf makine öğrenmesi, graf sinir ağları, siber güvenlik, bilgi grafikleri, güvenilir yapay zekâ ve büyük dil modelleri."
+  },
+  "canonical": "https://mucahit.org/",
+  "siteUrl": "https://mucahit.org/",
+  "author": "Mücahit Soylu"
+ },
+ "researchAreas": [
+  {
+   "id": "ai-ml",
+   "icon": "fa-solid fa-brain",
+   "name": {
+    "en": "Artificial Intelligence & Machine Learning",
+    "tr": "Yapay Zekâ ve Makine Öğrenmesi"
+   },
+   "status": "supported",
+   "desc": {
+    "en": "Machine-learning methods for scientific and engineering data, focusing on robustness under noise and distribution shifts, benchmark design, and interpretable descriptors for materials and energy-storage applications.",
+    "tr": "Bilimsel ve mühendislik verileri için makine öğrenmesi yöntemleri; gürültü ve dağılım kaymalarına karşı dayanıklılık, kıyaslama tasarımı ile malzeme ve enerji depolama uygulamaları için yorumlanabilir tanımlayıcılar."
+   },
+   "subtopics": [
+    {
+     "en": "Robustness under distribution and noise shift",
+     "tr": "Dağılım ve gürültü kaymasına karşı dayanıklılık"
+    },
+    {
+     "en": "ML for energy-storage materials",
+     "tr": "Enerji depolama malzemeleri için makine öğrenmesi"
+    },
+    {
+     "en": "Benchmark design & evaluation",
+     "tr": "Kıyaslama tasarımı ve değerlendirme"
+    },
+    {
+     "en": "Text mining in academic discourse",
+     "tr": "Akademik söylemde metin madenciliği"
+    }
+   ],
+   "pubs": [
+    "jes2026-thermal",
+    "jes2026-noise",
+    "eswa2023-attitude"
+   ],
+   "projects": [],
+   "oss": []
+  },
+  {
+   "id": "graph-ml",
+   "icon": "fa-solid fa-diagram-project",
+   "name": {
+    "en": "Graph Machine Learning & Graph Neural Networks",
+    "tr": "Graf Makine Öğrenmesi ve Graf Sinir Ağları"
+   },
+   "status": "supported",
+   "desc": {
+    "en": "Graph attention networks and hybrid GNN models for heterogeneous and dynamic graphs, spectral and curvature-based representations, and robustness phenomena such as shortcut learning in graph learning.",
+    "tr": "Heterojen ve dinamik graflar için graf dikkat ağları ve hibrit GNN modelleri, spektral ve eğrilik tabanlı temsiller ile graf öğrenmesinde kısayol öğrenmesi gibi dayanıklılık olguları."
+   },
+   "subtopics": [
+    {
+     "en": "Graph attention networks",
+     "tr": "Graf dikkat ağları"
+    },
+    {
+     "en": "Heterogeneous & dynamic graphs",
+     "tr": "Heterojen ve dinamik graflar"
+    },
+    {
+     "en": "Spectral and curvature-based representations",
+     "tr": "Spektral ve eğrilik tabanlı temsiller"
+    },
+    {
+     "en": "Shortcut learning in GNNs",
+     "tr": "GNN'lerde kısayol öğrenmesi"
+    }
+   ],
+   "pubs": [
+    "cose2025-gat",
+    "access2025-hybrid-gnn",
+    "idap2026-curvature",
+    "thesis2025-phd",
+    "firat2022-qr"
+   ],
+   "projects": [
+    "bap-2024"
+   ],
+   "oss": [
+    "zenodo-22813320"
+   ]
+  },
+  {
+   "id": "cybersecurity",
+   "icon": "fa-solid fa-shield-halved",
+   "name": {
+    "en": "Cybersecurity & Cyber Threat Intelligence",
+    "tr": "Siber Güvenlik ve Siber Tehdit İstihbaratı"
+   },
+   "status": "supported",
+   "desc": {
+    "en": "Graph-based prediction and visualization of cyber attacks, cyber threat intelligence analysis, and deployment validity of flow-based intrusion detection under temporal and telemetry shifts.",
+    "tr": "Siber saldırıların graf tabanlı tahmini ve görselleştirilmesi, siber tehdit istihbaratı analizi ve akış tabanlı saldırı tespitinin zamansal ve telemetri kaymaları altında dağıtım geçerliliği."
+   },
+   "subtopics": [
+    {
+     "en": "Intrusion detection & deployment validity",
+     "tr": "Saldırı tespiti ve dağıtım geçerliliği"
+    },
+    {
+     "en": "Cyber threat intelligence",
+     "tr": "Siber tehdit istihbaratı"
+    },
+    {
+     "en": "Attack prediction with GNNs",
+     "tr": "GNN'lerle saldırı tahmini"
+    },
+    {
+     "en": "Temporal and telemetry shift",
+     "tr": "Zamansal ve telemetri kayması"
+    }
+   ],
+   "pubs": [
+    "tjst2026-ids",
+    "cose2025-gat",
+    "access2025-hybrid-gnn",
+    "idap2026-curvature",
+    "bajece2022-cti",
+    "thesis2025-phd"
+   ],
+   "projects": [
+    "bap-2024"
+   ],
+   "oss": [
+    "zenodo-21419352",
+    "zenodo-24725348",
+    "github-reproduct",
+    "github-mycelium_sigma"
+   ]
+  },
+  {
+   "id": "trustworthy-ai",
+   "icon": "fa-solid fa-scale-balanced",
+   "name": {
+    "en": "Trustworthy & Explainable AI",
+    "tr": "Güvenilir ve Açıklanabilir Yapay Zekâ"
+   },
+   "status": "ongoing",
+   "desc": {
+    "en": "Ongoing direction on auditing machine-learning models for sufficiency, shortcut behaviour and sanitization effects, and on transparent, auditable descriptors in scientific machine learning. No dedicated peer-reviewed publication yet; a related 2026 research-software artifact is listed under Open Science.",
+    "tr": "Makine öğrenmesi modellerinin yeterlilik, kısayol davranışı ve sanılaştırma etkileri açısından denetlenmesi ile bilimsel makine öğrenmesinde şeffaf ve denetlenebilir tanımlayıcılar üzerine devam eden bir araştırma yönü. Bu alanda henüz özgün hakem değerlendirmeli yayın yoktur; ilişkili 2026 tarihli araştırma yazılımı Açık Bilim bölümünde listelenmiştir."
+   },
+   "subtopics": [
+    {
+     "en": "Model auditing & sufficiency",
+     "tr": "Model denetimi ve yeterlilik"
+    },
+    {
+     "en": "Shortcut learning",
+     "tr": "Kısayol öğrenmesi"
+    },
+    {
+     "en": "Explainable & auditable ML",
+     "tr": "Açıklanabilir ve denetlenebilir makine öğrenmesi"
+    },
+    {
+     "en": "Reproducible evaluation protocols",
+     "tr": "Yeniden üretilebilir değerlendirme protokolleri"
+    }
+   ],
+   "pubs": [],
+   "projects": [],
+   "oss": [
+    "zenodo-22813320"
+   ]
+  },
+  {
+   "id": "llm-rag",
+   "icon": "fa-solid fa-comments",
+   "name": {
+    "en": "Large Language Models & Retrieval-Augmented Generation",
+    "tr": "Büyük Dil Modelleri ve Geri Erişim Destekli Üretim"
+   },
+   "status": "ongoing",
+   "desc": {
+    "en": "Ongoing direction on large language model evaluation, prompt and output auditing, retrieval-augmented generation and knowledge-graph-grounded retrieval, pursued within the COST Action CA24121 (KGELL) network. No peer-reviewed publication yet.",
+    "tr": "Büyük dil modeli değerlendirmesi, istem ve çıktı denetimi, geri erişim destekli üretim ve bilgi grafiği temelli erişim üzerine COST Action CA24121 (KGELL) ağı kapsamında yürütülen devam eden araştırma yönü. Henüz hakem değerlendirmeli yayın yoktur."
+   },
+   "subtopics": [
+    {
+     "en": "LLM evaluation & benchmarking",
+     "tr": "LLM değerlendirmesi ve kıyaslaması"
+    },
+    {
+     "en": "Retrieval-augmented generation",
+     "tr": "Geri erişim destekli üretim"
+    },
+    {
+     "en": "Knowledge-graph-grounded retrieval",
+     "tr": "Bilgi grafiği temelli erişim"
+    },
+    {
+     "en": "Prompt & output reproducibility",
+     "tr": "İstem ve çıktı yeniden üretilebilirliği"
+    }
+   ],
+   "pubs": [],
+   "projects": [
+    "cost-ca24121"
+   ],
+   "oss": [
+    "zenodo-24759203"
+   ]
+  },
+  {
+   "id": "knowledge-graphs",
+   "icon": "fa-solid fa-circle-nodes",
+   "name": {
+    "en": "Knowledge Graphs & Graph Visualization",
+    "tr": "Bilgi Grafikleri ve Graf Görselleştirme"
+   },
+   "status": "supported",
+   "desc": {
+    "en": "Knowledge graph construction and interactive visualization, visual analytics of cyber threat intelligence, and knowledge graphs in the era of large language models.",
+    "tr": "Bilgi grafiği oluşturma ve etkileşimli görselleştirme, siber tehdit istihbaratının görsel analitiği ve büyük dil modelleri çağında bilgi grafikleri."
+   },
+   "subtopics": [
+    {
+     "en": "Knowledge graph visualization",
+     "tr": "Bilgi grafiği görselleştirmesi"
+    },
+    {
+     "en": "Interactivity & visual analytics",
+     "tr": "Etkileşim ve görsel analitik"
+    },
+    {
+     "en": "Threat intelligence graphs",
+     "tr": "Tehdit istihbaratı grafları"
+    },
+    {
+     "en": "Knowledge graphs & LLMs",
+     "tr": "Bilgi grafikleri ve LLM'ler"
+    }
+   ],
+   "pubs": [
+    "idap2025-kgviz",
+    "bajece2022-cti",
+    "cose2025-gat",
+    "thesis2025-phd"
+   ],
+   "projects": [
+    "cost-ca24121"
+   ],
+   "oss": []
+  },
+  {
+   "id": "applied-math",
+   "icon": "fa-solid fa-square-root-variable",
+   "name": {
+    "en": "Applied Mathematics, Optimization & Algorithms",
+    "tr": "Uygulamalı Matematik, Optimizasyon ve Algoritmalar"
+   },
+   "status": "supported",
+   "desc": {
+    "en": "Spectral graph partitioning and eigenvalue methods (Fiedler vectors, QR algorithm), graph-theoretic modeling of relational systems, graph-based pattern discovery, and asymptotically optimal screening algorithms.",
+    "tr": "Spektral graf bölümleme ve özdeğer yöntemleri (Fiedler vektörleri, QR algoritması), ilişkisel sistemlerin graf-teorik modellenmesi, graf tabanlı örüntü keşfi ve asimptotik olarak optimal tarama algoritmaları."
+   },
+   "subtopics": [
+    {
+     "en": "Spectral partitioning & Fiedler vectors",
+     "tr": "Spektral bölümleme ve Fiedler vektörleri"
+    },
+    {
+     "en": "Laplacian eigenvalue methods",
+     "tr": "Laplasyen özdeğer yöntemleri"
+    },
+    {
+     "en": "Graph-based pattern discovery",
+     "tr": "Graf tabanlı örüntü keşfi"
+    },
+    {
+     "en": "Asymptotically optimal screening",
+     "tr": "Asimptotik olarak optimal tarama"
+    }
+   ],
+   "pubs": [
+    "firat2022-qr",
+    "thesis2016-msc",
+    "eebes2011-bio",
+    "ice2012-countries"
+   ],
+   "projects": [
+    "cost-ca18232"
+   ],
+   "oss": [
+    "mendeley-tracs",
+    "zenodo-24999159"
+   ]
+  }
+ ],
+ "showcase": [
+  "applied-math",
+  "graph-ml",
+  "cybersecurity",
+  "knowledge-graphs"
+ ],
+ "publications": [
+  {
+   "id": "jes2026-thermal",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "Auditable thermal descriptors for machine-learning-assisted supercapacitor electrode design: A critical review and framework for sustainable energy storage",
+    "tr": "Auditable thermal descriptors for machine-learning-assisted supercapacitor electrode design: A critical review and framework for sustainable energy storage"
+   },
+   "authors": [
+    {
+     "n": "A. Bingöl",
+     "a": "Bingöl, A.",
+     "me": false
+    },
+    {
+     "n": "H. Kaya",
+     "a": "Kaya, H.",
+     "me": false
+    },
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "S. O. Ismail",
+     "a": "Ismail, S. O.",
+     "me": false
+    }
+   ],
+   "year": 2026,
+   "venue": {
+    "en": "Journal of Energy Storage",
+    "tr": "Journal of Energy Storage"
+   },
+   "volume": "183",
+   "issue": null,
+   "pages": "125367",
+   "articleNumber": "125367",
+   "doi": "10.1016/j.est.2026.125367",
+   "index": "SCIE",
+   "quartile": "Q1",
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "ai-ml"
+   ],
+   "selected": false,
+   "links": {
+    "doi": "https://doi.org/10.1016/j.est.2026.125367",
+    "landing": "https://doi.org/10.1016/j.est.2026.125367",
+    "pdf": "https://uhra.herts.ac.uk/id/eprint/27559/1/Accepted_Author_Manuscript_SOI.pdf",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:5nxA0vEk-isC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://uhra.herts.ac.uk/id/eprint/27559/1/Accepted_Author_Manuscript_SOI.pdf"
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2026-11-06",
+   "keywords": [
+    "supercapacitor electrodes",
+    "machine learning",
+    "thermogravimetric analysis",
+    "derivative thermogravimetry",
+    "model-free kinetics",
+    "activation energy",
+    "reporting gaps",
+    "carbon materials",
+    "transition metal oxides",
+    "conducting polymers",
+    "MXene",
+    "metal-organic framework derived materials"
+   ],
+   "abstract": null,
+   "abstractLang": null
+  },
+  {
+   "id": "jes2026-noise",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "Noise regime determines model choice: A frequency-selective robustness benchmark for lithium-ion battery prognostics",
+    "tr": "Noise regime determines model choice: A frequency-selective robustness benchmark for lithium-ion battery prognostics"
+   },
+   "authors": [
+    {
+     "n": "A. Bingöl",
+     "a": "Bingöl, A.",
+     "me": false
+    },
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    }
+   ],
+   "year": 2026,
+   "venue": {
+    "en": "Journal of Energy Storage",
+    "tr": "Journal of Energy Storage"
+   },
+   "volume": "183",
+   "issue": null,
+   "pages": "125315",
+   "articleNumber": "125315",
+   "doi": "10.1016/j.est.2026.125315",
+   "index": "SCIE",
+   "quartile": "Q1",
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "ai-ml"
+   ],
+   "selected": false,
+   "links": {
+    "doi": "https://doi.org/10.1016/j.est.2026.125315",
+    "landing": "https://doi.org/10.1016/j.est.2026.125315",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:0EnyYjriUFMC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://doi.org/10.2139/ssrn.6685514"
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2026-11-03",
+   "keywords": [
+    "state of health estimation",
+    "remaining useful life prediction",
+    "robustness benchmark",
+    "sensor noise",
+    "domain shift",
+    "zero-shot transfer learning",
+    "partial discharge",
+    "model selection"
+   ],
+   "abstract": null,
+   "abstractLang": null
+  },
+  {
+   "id": "tjst2026-ids",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "Regime-Aware Deployment Validity of Flow-Based IDS",
+    "tr": "Regime-Aware Deployment Validity of Flow-Based IDS"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    }
+   ],
+   "year": 2026,
+   "venue": {
+    "en": "Turkish Journal of Science and Technology",
+    "tr": "Turkish Journal of Science and Technology"
+   },
+   "volume": "21",
+   "issue": "2",
+   "pages": "449–468",
+   "articleNumber": null,
+   "doi": "10.55525/tjst.1957896",
+   "index": "TR Dizin",
+   "quartile": null,
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "cybersecurity"
+   ],
+   "selected": true,
+   "links": {
+    "doi": "https://doi.org/10.55525/tjst.1957896",
+    "landing": "https://doi.org/10.55525/tjst.1957896",
+    "pdf": "https://dergipark.org.tr/en/download/article-file/6046142",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:LkGwnXOMwfcC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "bronze",
+    "url": "https://dergipark.org.tr/en/download/article-file/6046142"
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2026-09-30",
+   "keywords": [
+    "flow-based intrusion detection",
+    "out-of-distribution generalization",
+    "domain shift",
+    "temporal shifts",
+    "botnet detection",
+    "XGBoost",
+    "CICIDS2017",
+    "UNSW-NB15",
+    "transfer learning"
+   ],
+   "abstract": "Flow-based intrusion detection studies often report strong benchmark scores, but their relevance to future traffic remains uncertain. This paper treats IDS behavior as regime-dependent and proposes an evaluation protocol under temporal shift, family novelty, and combined shift. Flow-only, context-only, selected-context, and full-context XGBoost variants are evaluated on CICIDS2017 and UNSW-NB15 using regime composition, ablations, bootstrap confidence intervals, five-seed sensitivity for corrected family holdouts, diagnostic score distributions, precision–recall analyses, and approximate runtime. CICIDS2017 random-split performance is near perfect, whereas future and family-novel regimes differ sharply. Selected graph-derived context improves Thursday web OOD and combined shift, while full context can reduce transfer. Friday botnet distribution shift and the botnet-family holdout remain severe failures, with zero F1 and recall for several feature sets. In contrast, the record-disjoint UNSW-NB15 Generic/Exploits holdout remains strong for the flow-only model, showing that OOD difficulty is regime-dependent. The results demonstrate that high random-split performance does not establish deployment readiness; temporal evaluation can also mislead when attack-family structure is not separated, and graph-context transfer varies by feature set and operating regime.",
+   "abstractLang": "en"
+  },
+  {
+   "id": "idap2026-curvature",
+   "type": "conf",
+   "typeLabel": {
+    "en": "Paper",
+    "tr": "Bildiri"
+   },
+   "badgeClass": "badge-conf",
+   "bibType": "inproceedings",
+   "thesisLabel": null,
+   "title": {
+    "en": "Cyberattacks as Topological Distortions: A Spectral-Curvature Framework for Geometric Deep Learning-Based Security Analysis",
+    "tr": "Cyberattacks as Topological Distortions: A Spectral-Curvature Framework for Geometric Deep Learning-Based Security Analysis"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    }
+   ],
+   "year": 2026,
+   "venue": {
+    "en": "2026 10th International Artificial Intelligence and Data Processing Symposium (IDAP)",
+    "tr": "2026 10th International Artificial Intelligence and Data Processing Symposium (IDAP)"
+   },
+   "volume": null,
+   "issue": null,
+   "pages": "1–7",
+   "articleNumber": null,
+   "doi": "10.1109/idap71869.2026.11727889",
+   "index": "Scopus",
+   "quartile": null,
+   "quartileSource": null,
+   "areas": [
+    "graph-ml",
+    "cybersecurity",
+    "applied-math"
+   ],
+   "selected": false,
+   "links": {
+    "doi": "https://doi.org/10.1109/idap71869.2026.11727889",
+    "landing": "https://doi.org/10.1109/idap71869.2026.11727889",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:hqOjcs7Dif8C"
+   },
+   "oa": {
+    "isOa": false,
+    "status": "closed",
+    "url": null
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2026-09-01",
+   "keywords": [
+    "cyberattack detection",
+    "network topology",
+    "graph curvature",
+    "Laplacian spectrum",
+    "Forman-Ricci curvature",
+    "geometric deep learning",
+    "intrusion detection",
+    "weighted directed graphs",
+    "graph projection",
+    "port scanning",
+    "lateral movement",
+    "privilege escalation"
+   ],
+   "abstract": "In cybersecurity, intrusion detection is often approached as the classification of features extracted from network flows, system logs, or endpoint events. While this approach is practical, it does not adequately represent the relational, directional, weighted, and time-dependent nature of modern cyber systems. In this study, cyberattacks are conceptualized as intrusions that disrupt the local and global topology of a reference cyber network graph. The proposed conceptual mathematical framework examines attack-associated structural changes at three complementary levels: global deviation in the Laplacian spectrum, local variation in graph curvature, and representational divergence in geometric deep learning models. To avoid ambiguity between cyber graph modeling and topological analysis, the framework distinguishes the original directed and weighted cyber graph from the weighted undirected projection used for standard spectral analysis and from the binary undirected projection used by the simplified Forman–Ricci expression. It also states the assumptions required for eigenvalue ordering, zero-degree nodes, comparison domains, and scale normalization. In this context, the topological traces that attack types such as port scanning, lateral movement, botnet behavior, privilege escalation, command-and-control behavior, and data exfiltration can leave on the graph are discussed. The aim of this study is not to present an empirical classifier or a proved universal attack criterion, but to establish a precise conceptual security-analysis bridge between graph theory, spectral analysis, graph curvature, and message-passing-based geometric deep learning. The proposed spectral-curvature perspective can provide a basis for explainable and topology-aware cybersecurity models, provided that baseline construction, projection-induced information loss, and temporal context are explicitly considered.",
+   "abstractLang": "en"
+  },
+  {
+   "id": "cose2025-gat",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "Prediction and graph visualization of cyber attacks using graph attention networks",
+    "tr": "Prediction and graph visualization of cyber attacks using graph attention networks"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "R. Daş",
+     "a": "Daş, R.",
+     "me": false
+    }
+   ],
+   "year": 2025,
+   "venue": {
+    "en": "Computers & Security",
+    "tr": "Computers & Security"
+   },
+   "volume": "157",
+   "issue": null,
+   "pages": "104534",
+   "articleNumber": "104534",
+   "doi": "10.1016/j.cose.2025.104534",
+   "index": "SCIE",
+   "quartile": "Q1",
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "graph-ml",
+    "cybersecurity",
+    "knowledge-graphs"
+   ],
+   "selected": true,
+   "links": {
+    "doi": "https://doi.org/10.1016/j.cose.2025.104534",
+    "landing": "https://doi.org/10.1016/j.cose.2025.104534",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:eQOLeE2rZwMC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://hdl.handle.net/11508/59611"
+   },
+   "citations": 17,
+   "citationsSource": "OpenAlex",
+   "date": "2025-05-26",
+   "keywords": [
+    "cyberattack detection",
+    "graph attention networks",
+    "network visualization",
+    "UNSW-NB15",
+    "heterogeneous graphs",
+    "attack pattern detection",
+    "network security",
+    "interactive visualization"
+   ],
+   "abstract": null,
+   "abstractLang": null
+  },
+  {
+   "id": "access2025-hybrid-gnn",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "A Hybrid Graph Neural Network Model for Predicting Cyber Attacks From Heterogeneous and Dynamic Network Data",
+    "tr": "A Hybrid Graph Neural Network Model for Predicting Cyber Attacks From Heterogeneous and Dynamic Network Data"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "R. Daş",
+     "a": "Daş, R.",
+     "me": false
+    }
+   ],
+   "year": 2025,
+   "venue": {
+    "en": "IEEE Access",
+    "tr": "IEEE Access"
+   },
+   "volume": "13",
+   "issue": null,
+   "pages": "151512–151526",
+   "articleNumber": null,
+   "doi": "10.1109/access.2025.3603403",
+   "index": "SCIE",
+   "quartile": "Q1",
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "graph-ml",
+    "cybersecurity"
+   ],
+   "selected": true,
+   "links": {
+    "doi": "https://doi.org/10.1109/access.2025.3603403",
+    "landing": "https://doi.org/10.1109/access.2025.3603403",
+    "pdf": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/11142862.pdf?arnumber=11142862",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:WF5omc3nYNoC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "gold",
+    "url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/11142862.pdf?arnumber=11142862"
+   },
+   "citations": 17,
+   "citationsSource": "OpenAlex",
+   "date": "2025-01-01",
+   "keywords": [
+    "cyberattack prediction",
+    "graph neural networks",
+    "heterogeneous networks",
+    "gated recurrent unit",
+    "temporal dependencies",
+    "proactive cybersecurity",
+    "false positive reduction",
+    "evolutionary patterns"
+   ],
+   "abstract": "With valuable data constantly under attack, reactive security measures are no longer sufficient. Predicting cyber threats before they emerge is crucial. Cyberattacks do not occur randomly; they have a systematic underlying pattern. By discovering these patterns, it is possible to predict cyberattacks in advance. Unraveling the mysteries of these evolutionary patterns is quite challenging. Considering the potential of Graph Neural Networks to strengthen cybersecurity defenses, this paper proposes a new hybrid model, DyMHAG (Dynamic Meta-Path Heterogeneous Attention Graph). We propose a novel hybrid GNN model that integrates meta-path-based graph attention networks with the Gated Recurrent Unit (GRU) mechanism for temporal data processing. Our method consists of three layers: node-level attention-based graph embedding, meta-path-level attention-based graph embedding, and evolutionary pattern learning. This model aims to effectively capture complex relational structures and temporal dependencies in heterogeneous and temporally dynamic network data and provide a proactive solution for cyberthreat prediction. Preliminary evaluations indicate that our hybrid model not only improves prediction accuracy but also reduces the false positive rate, providing a more reliable defense against emerging cyber threats.",
+   "abstractLang": "en"
+  },
+  {
+   "id": "idap2025-kgviz",
+   "type": "conf",
+   "typeLabel": {
+    "en": "Paper",
+    "tr": "Bildiri"
+   },
+   "badgeClass": "badge-conf",
+   "bibType": "inproceedings",
+   "thesisLabel": null,
+   "title": {
+    "en": "Knowledge Graph Visualization: Methods, Interactivity and Practical Considerations",
+    "tr": "Knowledge Graph Visualization: Methods, Interactivity and Practical Considerations"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "R. Daş",
+     "a": "Daş, R.",
+     "me": false
+    }
+   ],
+   "year": 2025,
+   "venue": {
+    "en": "2025 9th International Artificial Intelligence and Data Processing Symposium (IDAP)",
+    "tr": "2025 9th International Artificial Intelligence and Data Processing Symposium (IDAP)"
+   },
+   "volume": null,
+   "issue": null,
+   "pages": "1–5",
+   "articleNumber": null,
+   "doi": "10.1109/idap68205.2025.11222287",
+   "index": "Scopus",
+   "quartile": null,
+   "quartileSource": null,
+   "areas": [
+    "knowledge-graphs"
+   ],
+   "selected": false,
+   "links": {
+    "doi": "https://doi.org/10.1109/idap68205.2025.11222287",
+    "landing": "https://doi.org/10.1109/idap68205.2025.11222287",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:ufrVoPGSRksC"
+   },
+   "oa": {
+    "isOa": false,
+    "status": "closed",
+    "url": null
+   },
+   "citations": 2,
+   "citationsSource": "OpenAlex",
+   "date": "2025-09-06",
+   "keywords": [
+    "knowledge graph visualization",
+    "node-link diagrams",
+    "force-directed layout",
+    "interactive visualization",
+    "filtering",
+    "clustering",
+    "zooming",
+    "visual clutter",
+    "dynamic data visualization",
+    "augmented reality",
+    "virtual reality"
+   ],
+   "abstract": "While knowledge graphs are invaluable to fields such as artificial intelligence and data analysis, their size and complexity make them difficult to understand. This study examines how we can make large and complex knowledge graphs more understandable, that is, how we can effectively “visualize” them. First, we cover basic visualization methods such as node-link diagrams and force-oriented layouts. We compare which method works best when, as well as their advantages and disadvantages. We then focus on interactive techniques that enable users to explore the data independently, beyond simply viewing a static image. We show how features such as filtering, clustering, and zooming simplify and enrich the analysis process with examples. Finally, we discuss today's challenging problems, such as reducing visual clutter and displaying constantly changing (dynamic) data. We conclude by offering a perspective on what opportunities new technologies, such as augmented and virtual reality, can offer in this area. This paper aims to provide both a theoretical foundation and a practical roadmap for anyone interested in knowledge graph visualization.",
+   "abstractLang": "en"
+  },
+  {
+   "id": "thesis2025-phd",
+   "type": "thesis",
+   "typeLabel": {
+    "en": "Thesis",
+    "tr": "Tez"
+   },
+   "badgeClass": "badge-thesis",
+   "bibType": "phdthesis",
+   "thesisLabel": {
+    "en": "PhD Thesis",
+    "tr": "Doktora Tezi"
+   },
+   "title": {
+    "en": "Development of Novel Approaches Based on Geometric Deep Learning for Graph Visualization of Cyber Attacks",
+    "tr": "Siber Saldırıların Çizge Görselleştirmesinde Geometrik Derin Öğrenme Temelli Yeni Yaklaşımların Geliştirilmesi"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    }
+   ],
+   "year": 2025,
+   "venue": {
+    "en": "Fırat University, Graduate School of Natural and Applied Sciences, PhD Thesis",
+    "tr": "Fırat Üniversitesi, Fen Bilimleri Enstitüsü, Doktora Tezi"
+   },
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "articleNumber": null,
+   "doi": "10.13140/rg.2.2.30995.44327",
+   "index": null,
+   "quartile": null,
+   "quartileSource": null,
+   "areas": [
+    "graph-ml",
+    "cybersecurity",
+    "knowledge-graphs"
+   ],
+   "selected": false,
+   "links": {
+    "doi": "https://doi.org/10.13140/rg.2.2.30995.44327",
+    "landing": "https://hdl.handle.net/11508/21600",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:_FxGoFyzp5QC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://hdl.handle.net/11508/21600"
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2025-01-01",
+   "keywords": [
+    "cyberattack detection",
+    "network visualization",
+    "graph attention networks",
+    "geometric deep learning",
+    "cyber threat intelligence",
+    "interactive visualization",
+    "feature engineering",
+    "human-in-the-loop analysis"
+   ],
+   "abstract": "Dijital ekosistemin maruz kaldığı siber tehditler, giderek artan bir karmaşıklık ve giriftlik sergilemektedir. Bu saldırılar, izole olaylar değil, çok katmanlı ve sistematik yapılardır. Bu yapı, geleneksel Öklidyen veri modellemelerinin yetersiz kaldığı bir zemin oluşturmaktadır. Bu tez, siber tehdit istihbaratını çizge yapılarıyla modelleyerek, yeni bir yaklaşım sunmaktadır. Amaç, Öklidyen derin öğrenme kalıplarının ötesine geçerek siber saldırıların erken tespiti ve proaktif savunma stratejilerinin geliştirilmesine yeni bir bakış açısı kazandırmaktır. Bu doğrultuda tez kapsamında siber saldırıların tespiti ve görselleştirilmesine yönelik iki temel yaklaşım sunulmaktadır. İlk katkı, siber saldırıların tespiti ve analizi için Çizge Dikkat Ağı (Graph Attention Network) tabanlı, etkileşimli bir görselleştirme ve analiz mimarisinin geliştirilmesidir. Bu sistem, ham verileri statik bir bilgi yığını olmaktan çıkararak, güvenlik analistlerine yönelik dinamik ve sezgisel bir keşif ortamına dönüştürmektedir. Analistler bu platform aracılığıyla saldırıların zamansal değişimini izleyebilir, tehdit vektörlerini karşılaştırabilir ve somut verilere dayalı savunma stratejileri geliştirebilirler. Bu sürecin temelinde, özenli ön işleme ve öznitelik mühendisliği ile elde edilen verilerin anlamlı ilişkileri yansıtan bir çizge yapısına dönüştürülmesi yer almaktadır. Ortaya çıkan yapı, JavaScript tabanlı SigmaJS kütüphanesi kullanılarak, analistlerin verilerle doğrudan etkileşime girebildiği dinamik bir arayüzde sunulmaktadır. Böylece gelişmiş makine öğrenmesi teknikleri ile insan-merkezli bir görselleştirme deneyimi bütünleştirilmiş ve siber tehdit istihbaratının yorumlanmasında yeni bir standart oluşturulmuştur. İkinci katkı, siber saldırıları henüz gerçekleşmeden öngörmeye odaklanan hibrit bir modelin sunulmasıdır. Bu amaçla, Gated Recurrent Unit (GRU) yapısını meta-yol tabanlı bir dikkat mekanizması ile birleştiren, üç katmanlı bir Dinamik Çizge Sinir Ağı (DÇSA) mimarisi önerilmektedir. Modelin özgünlüğü, hem düğüm hem de meta-yol düzeyinde dikkat tabanlı gömme katmanları içermesi ve evrimsel örüntüleri öğrenen özel bir modül barındırmasından kaynaklanmaktadır. Bu sayede model, karmaşık ve sürekli değişen çizge verilerindeki yapısal ve zamansal bağıntıları derinlemesine analiz edebilmektedir. Elde edilen ilk sonuçlar, modelin saldırıları yüksek doğrulukla öngördüğünü ve yanlış alarm oranını anlamlı ölçüde azalttığını göstermektedir. Tezin genel sonucu, çizge tabanlı yapay zekânın siber güvenlikte öngörü yeteneğini ve sezgisel veri görselleştirmeyi büyük ölçüde güçlendirdiğidir.",
+   "abstractLang": "tr"
+  },
+  {
+   "id": "chemolab2023-review",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "A key review on graph data science: The power of graphs in scientific studies",
+    "tr": "A key review on graph data science: The power of graphs in scientific studies"
+   },
+   "authors": [
+    {
+     "n": "R. Daş",
+     "a": "Daş, R.",
+     "me": false
+    },
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    }
+   ],
+   "year": 2023,
+   "venue": {
+    "en": "Chemometrics and Intelligent Laboratory Systems",
+    "tr": "Chemometrics and Intelligent Laboratory Systems"
+   },
+   "volume": "240",
+   "issue": null,
+   "pages": "104896",
+   "articleNumber": "104896",
+   "doi": "10.1016/j.chemolab.2023.104896",
+   "index": "SCIE",
+   "quartile": "Q1",
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "graph-ml",
+    "knowledge-graphs"
+   ],
+   "selected": true,
+   "links": {
+    "doi": "https://doi.org/10.1016/j.chemolab.2023.104896",
+    "landing": "https://doi.org/10.1016/j.chemolab.2023.104896",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:W7OEmFMy1HYC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://hdl.handle.net/11508/63101"
+   },
+   "citations": 84,
+   "citationsSource": "OpenAlex",
+   "date": "2023-06-16",
+   "keywords": [
+    "graph theory",
+    "network visualization",
+    "knowledge graphs",
+    "infographics",
+    "directed graphs",
+    "weighted graphs",
+    "bipartite graphs",
+    "complete graphs",
+    "trees",
+    "social networks",
+    "network analysis",
+    "complex systems modeling"
+   ],
+   "abstract": null,
+   "abstractLang": null
+  },
+  {
+   "id": "eswa2023-attitude",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "A new approach to recognizing the use of attitude markers by authors of academic journal articles",
+    "tr": "A new approach to recognizing the use of attitude markers by authors of academic journal articles"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "A. Soylu",
+     "a": "Soylu, A.",
+     "me": false
+    },
+    {
+     "n": "R. Daş",
+     "a": "Daş, R.",
+     "me": false
+    }
+   ],
+   "year": 2023,
+   "venue": {
+    "en": "Expert Systems with Applications",
+    "tr": "Expert Systems with Applications"
+   },
+   "volume": "230",
+   "issue": null,
+   "pages": "120538",
+   "articleNumber": "120538",
+   "doi": "10.1016/j.eswa.2023.120538",
+   "index": "SCIE",
+   "quartile": "Q1",
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "ai-ml"
+   ],
+   "selected": true,
+   "links": {
+    "doi": "https://doi.org/10.1016/j.eswa.2023.120538",
+    "landing": "https://doi.org/10.1016/j.eswa.2023.120538",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:Tyk-4Ss8FVUC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://hdl.handle.net/11508/63085"
+   },
+   "citations": 21,
+   "citationsSource": "OpenAlex",
+   "date": "2023-06-07",
+   "keywords": [
+    "attitude markers",
+    "stance",
+    "academic writing",
+    "English for academic purposes",
+    "native English speakers",
+    "teacher professional development",
+    "corpus construction",
+    "knowledge graph visualization",
+    "English as a second language"
+   ],
+   "abstract": null,
+   "abstractLang": null
+  },
+  {
+   "id": "bajece2022-cti",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "Graph Visualization of Cyber Threat Intelligence Data for Analysis of Cyber Attacks",
+    "tr": "Graph Visualization of Cyber Threat Intelligence Data for Analysis of Cyber Attacks"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "R. Daş",
+     "a": "Daş, R.",
+     "me": false
+    }
+   ],
+   "year": 2022,
+   "venue": {
+    "en": "Balkan Journal of Electrical and Computer Engineering",
+    "tr": "Balkan Journal of Electrical and Computer Engineering"
+   },
+   "volume": "10",
+   "issue": "3",
+   "pages": "300–306",
+   "articleNumber": null,
+   "doi": "10.17694/bajece.1090145",
+   "index": "TR Dizin",
+   "quartile": null,
+   "quartileSource": "İnönü Üniversitesi Akademik Veri Sistemi (JCR / ULAKBİM kayıtları)",
+   "areas": [
+    "cybersecurity",
+    "knowledge-graphs"
+   ],
+   "selected": false,
+   "links": {
+    "doi": "https://doi.org/10.17694/bajece.1090145",
+    "landing": "https://doi.org/10.17694/bajece.1090145",
+    "pdf": "https://dergipark.org.tr/en/download/article-file/2319235",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:9yKSN-GCB0IC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "diamond",
+    "url": "https://dergipark.org.tr/en/download/article-file/2319235"
+   },
+   "citations": 19,
+   "citationsSource": "OpenAlex",
+   "date": "2022-07-30",
+   "keywords": [
+    "cyber threat intelligence",
+    "network visualization",
+    "dynamic graphs",
+    "network attacks",
+    "visual analytics"
+   ],
+   "abstract": "Threat intelligence enables us to make faster, more informed, data-backed security decisions and change their behavior from reactive to proactive in the fight against threat actors. Cyber threat intelligence sources include open-source intelligence, social media intelligence, human intelligence, technical intelligence, device log files, forensically acquired data or intelligence from the internet traffic, and data derived for the deep and dark web. In this study, graph visualization is discussed for the intelligible and accurate analysis of complex cyber threat intelligence data, including network attacks. The processes of collecting, cleaning, organizing, and visualizing cyber intelligence data in different formats and contents on a single platform are given step by step. Dynamic graphs play an active role in these systems, where the attack locations and targets from different points are constantly variable. Therefore, research on dynamic graph solutions and visualization in the visual analysis of cyberattacks is presented.",
+   "abstractLang": "en"
+  },
+  {
+   "id": "firat2022-qr",
+   "type": "article",
+   "typeLabel": {
+    "en": "Article",
+    "tr": "Makale"
+   },
+   "badgeClass": "badge-article",
+   "bibType": "article",
+   "thesisLabel": null,
+   "title": {
+    "en": "Spectral Graph Partitioning Using the QR Algorithm",
+    "tr": "QR Algoritması Kullanarak Spektral Çizge Bölümleme"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "R. Daş",
+     "a": "Daş, R.",
+     "me": false
+    }
+   ],
+   "year": 2022,
+   "venue": {
+    "en": "Fırat University Journal of Natural and Applied Sciences",
+    "tr": "Fırat Üniversitesi Fen Bilimleri Dergisi"
+   },
+   "volume": "34",
+   "issue": "2",
+   "pages": "207–218",
+   "articleNumber": null,
+   "doi": null,
+   "index": "Ulusal Hakemli Dergi",
+   "quartile": null,
+   "quartileSource": null,
+   "areas": [
+    "applied-math",
+    "graph-ml"
+   ],
+   "selected": false,
+   "links": {
+    "doi": null,
+    "landing": "https://dergipark.org.tr/tr/pub/fufbd/issue/72741/1142224",
+    "pdf": "https://dergipark.org.tr/tr/download/article-file/2532040",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:zYLM7Y9cAGgC"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "bronze",
+    "url": "https://dergipark.org.tr/tr/download/article-file/2532040"
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2022-01-01",
+   "keywords": [
+    "spectral partitioning",
+    "QR algorithm",
+    "Laplacian matrix",
+    "Fiedler vector",
+    "weighted graphs",
+    "graph clustering"
+   ],
+   "abstract": "In this study, spectral graph segmentation algorithm, which is one of the graph analysis methods calculated using numerical methods, has been implemented. In practice, data from the BBC's Doctor Who television series, which continued for 39 seasons from 1963 to the present, were used. In the Doctor Who simple diagram from this television series, the nodes represent the characters' names in the series. The weight $w$ between nodes $i,j$ is created to represent an undirected edge where the characters play together $w$ times in the same section. In this data set, the question of what kind of separation would be if the movie actors who played together in the same episode were to be divided into two groups according to the intensity of playing together was started. The weighted relations in these data were modeled with the graph, and the Laplace matrix of the graph was calculated. Eigenvalues and eigenvectors belonging to this calculated Laplace matrix were obtained with the help of QR algorithm and the graph was divided into two parts so that the negative and positive values in the eigenvector line corresponding to the second smallest eigenvalue (Fiedler vector) form different groups.",
+   "abstractLang": "en"
+  },
+  {
+   "id": "thesis2016-msc",
+   "type": "thesis",
+   "typeLabel": {
+    "en": "Thesis",
+    "tr": "Tez"
+   },
+   "badgeClass": "badge-thesis",
+   "bibType": "mastersthesis",
+   "thesisLabel": {
+    "en": "Master's Thesis",
+    "tr": "Yüksek Lisans Tezi"
+   },
+   "title": {
+    "en": "Modeling and Decomposition of Relations between Countries Actively Involved in World War II Using Graph Theory",
+    "tr": "İkinci Dünya Savaşı'nda Aktif Rol Alan Ülkeler Arasındaki İlişkilerin Graf Teorisi ile Modellenmesi ve Ayrışımı"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    }
+   ],
+   "year": 2016,
+   "venue": {
+    "en": "İnönü University, Graduate School of Natural and Applied Sciences, MSc Thesis",
+    "tr": "İnönü Üniversitesi, Fen Bilimleri Enstitüsü, Yüksek Lisans Tezi"
+   },
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "articleNumber": null,
+   "doi": null,
+   "index": null,
+   "quartile": null,
+   "quartileSource": null,
+   "areas": [
+    "applied-math"
+   ],
+   "selected": false,
+   "links": {
+    "doi": null,
+    "landing": "https://avesis.inonu.edu.tr/advisingTheses/details/61d77c5a-8cf9-4108-9359-78503f0f6b8b/oai",
+    "pdf": "https://avesis.inonu.edu.tr/file?id=e9d03216-62b0-465e-9fcd-aeaf671d7517",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:u5HHmVD_uO8C"
+   },
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://avesis.inonu.edu.tr/file?id=e9d03216-62b0-465e-9fcd-aeaf671d7517"
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2016-06-30",
+   "keywords": [
+    "World War II",
+    "international relations",
+    "graph theory",
+    "graph partitioning",
+    "Laplacian matrix",
+    "Fiedler vector",
+    "eigenvectors",
+    "social networks",
+    "weak ties",
+    "border conflict",
+    "natural resources",
+    "power competition"
+   ],
+   "abstract": "Bu çalışma sosyal ağların bir konusu olan İkinci Dünya Savaşında aktif rol alan arasındak i il işk iler in ma te ma t ikse l o la rak inc e le nmes i ko nus una Savaşta aktif rol alan, savaş sırasında en fazla kayıpları veren ve savaşa giden yolda en fazla katkısı olan 14 ülke ele alınmıştır. Bu ülkelerin savaş öncesi ve savaş esnasında olan din, komşuluk, sınır kavgası, doğal kaynak, güç yarışı ve politik ilişkileri incelenmiştir. İncelenen bu ilişkiler graf ile modellenmiştir ve bu grafın Laplace matrisi elde edilmiştir. Laplace matrisinin özdeğer ve özvektörleri elde edilerek ikinci en küçük özdeğere karşılık gelen özvektör (Fiedler vektörü) grafın bölünmesinde kullanılmıştır. Savaş esnasındaki gerçek bölünme elde edilene kadar ülkeler arasındaki din, komşuluk, sınır kavgası, doğal kaynak, güç yarışı ve politik ilişkiler tahmini olarak puanlanmıştır. Bu puanlama ile elde edilen sonuçlar, günümüz dünyasında ülkeler arasındaki zayıf bağları ortaya koymaktadır. Bu sonuçlardan yararlanılarak zayıf bağların giderilmesi için çalışmalar yapılabilecek ve böylelikle olası bir dünya savaşını engellemek mümkün olabilecektir. ANAHTAR KELİMELER: graf teori, graf bölümleme, özdeğer, özvektör, sosyal ağ, uygulamalı bilişim, veri madenciliği, ikinci dünya savaşı",
+   "abstractLang": "tr"
+  },
+  {
+   "id": "ice2012-countries",
+   "type": "conf",
+   "typeLabel": {
+    "en": "Paper",
+    "tr": "Bildiri"
+   },
+   "badgeClass": "badge-conf",
+   "bibType": "inproceedings",
+   "thesisLabel": null,
+   "title": {
+    "en": "Computer and Computation Modeling the Relations between Countries with Graph Theory and Possible Separations",
+    "tr": "Computer and Computation Modeling the Relations between Countries with Graph Theory and Possible Separations"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "A. Karcı",
+     "a": "Karcı, A.",
+     "me": false
+    },
+    {
+     "n": "İ. İçen",
+     "a": "İçen, İ.",
+     "me": false
+    }
+   ],
+   "year": 2012,
+   "venue": {
+    "en": "9th International Conference on Electronics (ICEE), Ankara, Türkiye",
+    "tr": "9. International Conference on Electronics, Ankara, Türkiye"
+   },
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "articleNumber": null,
+   "doi": null,
+   "index": null,
+   "quartile": null,
+   "quartileSource": null,
+   "areas": [
+    "applied-math"
+   ],
+   "selected": false,
+   "links": {
+    "doi": null,
+    "landing": null,
+    "pdf": null,
+    "scholar": null
+   },
+   "oa": null,
+   "citations": null,
+   "citationsSource": null,
+   "date": null,
+   "keywords": [],
+   "abstract": null,
+   "abstractLang": null
+  },
+  {
+   "id": "eebes2011-bio",
+   "type": "conf",
+   "typeLabel": {
+    "en": "Paper",
+    "tr": "Bildiri"
+   },
+   "badgeClass": "badge-conf",
+   "bibType": "inproceedings",
+   "thesisLabel": null,
+   "title": {
+    "en": "Graph-Based Pattern Discovery in Biological Sequences",
+    "tr": "Graf Tabanlı Biyolojik Dizilerde Örüntü Keşfi"
+   },
+   "authors": [
+    {
+     "n": "M. Soylu",
+     "a": "Soylu, M.",
+     "me": true
+    },
+    {
+     "n": "K. İnce",
+     "a": "İnce, K.",
+     "me": false
+    },
+    {
+     "n": "N. Alpaslan",
+     "a": "Alpaslan, N.",
+     "me": false
+    },
+    {
+     "n": "O. Boy",
+     "a": "Boy, O.",
+     "me": false
+    },
+    {
+     "n": "İ. İçen",
+     "a": "İçen, İ.",
+     "me": false
+    }
+   ],
+   "year": 2011,
+   "venue": {
+    "en": "Electrical-Electronics and Computer Symposium (EEBES), Elazığ, vol. 2, pp. 252–254",
+    "tr": "Fırat Üniversitesi Elektrik-Elektronik ve Bilgisayar Sempozyumu (EEBES), Elazığ, cilt 2, 252–254"
+   },
+   "volume": "2",
+   "issue": null,
+   "pages": "252–254",
+   "articleNumber": null,
+   "doi": null,
+   "index": null,
+   "quartile": null,
+   "quartileSource": null,
+   "areas": [
+    "applied-math"
+   ],
+   "selected": false,
+   "links": {
+    "doi": null,
+    "landing": "https://avesis.inonu.edu.tr/publication/details/f0461049-90e7-402c-8418-53134cb4f649/oai",
+    "pdf": null,
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ifl37bMAAAAJ&citation_for_view=ifl37bMAAAAJ:d1gkVwhDpl0C"
+   },
+   "oa": {
+    "isOa": false,
+    "status": "closed",
+    "url": null
+   },
+   "citations": 0,
+   "citationsSource": "OpenAlex",
+   "date": "2011-10-07",
+   "keywords": [
+    "Tabanidae",
+    "biological sequences",
+    "bioinformatics"
+   ],
+   "abstract": null,
+   "abstractLang": null
+  }
+ ],
+ "openScience": [
+  {
+   "id": "zenodo-21419352",
+   "type": "datasets",
+   "typeLabel": {
+    "en": "Dataset",
+    "tr": "Veri Kümesi"
+   },
+   "title": "BENCHMARK-TO-DEPLOYMENT GAPS IN INTRUSION DETECTION SYSTEM EVALUATION UNDER TEMPORAL AND TELEMETRY SHIFT",
+   "authors": [
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-07-17",
+   "publisher": {
+    "en": "Zenodo",
+    "tr": "Zenodo"
+   },
+   "doi": "10.5281/zenodo.21419352",
+   "url": "https://doi.org/10.5281/zenodo.21419352",
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://doi.org/10.5281/zenodo.21419352"
+   },
+   "keywords": [
+    "intrusion detection systems",
+    "temporal shifts",
+    "random forest",
+    "CICIDS2017",
+    "UNSW-NB15",
+    "network traffic capture",
+    "false positive rate"
+   ],
+   "abstract": "High offline benchmark performance does not imply deployment-valid performance for intrusion detection systems under temporal and telemetry shift. This paper contributes a reusable evaluation ladder rather than a new detector: leakage-safe benchmark validation, matched split-regime controls, day-based temporal stress testing, and paired deployment-proxy assessment under shared leakage safeguards with regime-specific operating-point reporting. On UNSW-NB15, the leakage-safe random forest anchor achieves a precision-recall area under the curve of 0.983. Using the identical 77-feature CICIDS2017 pipeline, random forest achieves precision-recall areas of 0.9997 under random stratified splitting and 0.9998 under blocked in-domain splitting, with recall of 0.9998 and 0.9996 at validation-selected 1% false-positive-rate budgets. Under the Tuesday+Wednesday-to-Thursday-to-Friday protocol, precision-recall area falls to 0.9138 and recall to 0.2849 at a realized Friday false-positive rate of 0.0103. In a paired ThreeFold Mycelium testbed, profile counts are balanced across source namespaces, and leave-one-namespace-out controls retain same-capture precision-recall areas of 0.9975-1.0000. Nevertheless, cross-capture operating thresholds are not portable: random forest preserves target precision-recall area of 1.000 while source-selected thresholds produce zero or low recall. Preserved primary-cohort predictions support conditional stratified-bootstrap intervals, collection-order block-bootstrap sensitivity, and 30 repeated split/refit runs; the ranking/threshold separation remains while source-threshold recall is split-dependent. Logistic-regression and feedforward multilayer-perceptron controls reproduce the direction- and learner-dependent transfer pattern. Target-labeled threshold reselection restores detection in matched sensitivity analyses. In a matched-seed sensitivity run, generic receive offload was already disabled; disabling generic segmentation offload and TCP segmentation offload removed oversized-frame artifacts while cross-capture threshold-transfer failure remained. The main contribution is a transparent protocol that separates ranking, operating-point portability, measurement-chain effects, source controls, mitigation evidence, and analysis-layer-specific uncertainty. The conclusions are restricted to attack-enriched controlled cohorts; no domain-adaptation, sequence-model, or production-base-rate claim is made.",
+   "areas": [
+    "cybersecurity"
+   ]
+  },
+  {
+   "id": "zenodo-22813320",
+   "type": "software",
+   "typeLabel": {
+    "en": "Research Software",
+    "tr": "Araştırma Yazılımı"
+   },
+   "title": "Identifier-Derived Signal and Sanitization Degeneracy in Graph Learning: A Sufficiency-Aware Audit",
+   "authors": [
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-09-17",
+   "publisher": {
+    "en": "Zenodo",
+    "tr": "Zenodo"
+   },
+   "doi": "10.5281/zenodo.22813320",
+   "url": "https://doi.org/10.5281/zenodo.22813320",
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://doi.org/10.5281/zenodo.22813320"
+   },
+   "keywords": [
+    "graph neural networks",
+    "shortcut learning",
+    "mantras",
+    "graph classification",
+    "cubic graphs",
+    "ModelNet10"
+   ],
+   "abstract": "Feature sanitization can reveal reliance on undesirable input cues, but it can also remove information needed by the retained representation. We audit this distinction for primal and simplex-dual graph lifts on MANTRA-2D and MANTRA-3D using matched-seed inference, coordinate-specific ablations, identifier controls, ModelNet10, and synthetic regular graphs. In the original simplex-dual feature design, removing four identifier-derived simplex statistics causes all tested backbones to fall to chance. This identifier-removed (\\NoID{}) collapse is not standalone evidence of shortcut learning. For a closed triangulated $d$-manifold, the top-simplex dual graph is $(d+1)$-regular, and the retained raw \\NoID{} channels are constant within each graph. If normalization maps these fixed-dimensional constants to a common vector across graphs, standard message-passing GNNs with global mean pooling cannot distinguish the resulting regular graphs. Zero masking reproduces the collapse without reducing input dimensionality, while shuffling and noise controls show that the identifier-derived feature family carries strong label-aligned signal. ModelNet10 does not exhibit the same failure when geometric information remains available. A size-controlled synthetic experiment with four non-isomorphic 10-node 3-regular graphs further shows that basis-free random-walk structural encoding can break constant-feature collapse. The evidence therefore supports a narrower conclusion: MANTRA performance under the evaluated simplex-dual feature design is strongly coupled to identifier-derived channels, whereas the \\NoID{} failure is most consistently explained by post-intervention representation degeneracy rather than causal proof of identifier shortcut use. We therefore advocate sufficiency-aware sanitization audits that test both cue dependence and the information retained after intervention.",
+   "areas": [
+    "trustworthy-ai",
+    "graph-ml"
+   ]
+  },
+  {
+   "id": "zenodo-24725348",
+   "type": "reproducibility",
+   "typeLabel": {
+    "en": "Reproducibility Package",
+    "tr": "Yeniden Üretilebilirlik Paketi"
+   },
+   "title": "Reproducibility Artifact for Metadata Dependence in Security Detection Rule Retrieval: A Longitudinal and Product-Controlled Study of Sigma, Splunk, and Elastic",
+   "authors": [
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-12-01",
+   "publisher": {
+    "en": "Zenodo",
+    "tr": "Zenodo"
+   },
+   "doi": "10.5281/zenodo.24725348",
+   "url": "https://doi.org/10.5281/zenodo.24725348",
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://doi.org/10.5281/zenodo.24725348"
+   },
+   "keywords": [
+    "rule retrieval",
+    "sigma",
+    "retrieval accuracy",
+    "product discrimination",
+    "security information and event management"
+   ],
+   "abstract": "A search system can retrieve a rule by recognizing a product name even when it struggles to distinguish vulnerabilities in that product. I traced structured vulnerability references in Sigma, Splunk Security Content, and Elastic Detection Rules across 58 month-end snapshots. At the cutoff, 196 of 1,779 entries in the Known Exploited Vulnerabilities catalog linked to an active rule. After masking explicit vulnerability identifiers, I compared rankings for 102 eligible vulnerabilities across 28 product groups. Each query retained its documented targets, scores, and number of rivals. Pairwise accuracy was 64.10% against same-product rivals and 89.19% against matched rivals from other products, a paired difference of 25.08 percentage points. The gap was 24.18 points when same-product rivals had to overlap in affected versions. Masking vendor and product names in the queries reduced the original gap to 10.09 points. An exploratory comparison on 76 other vulnerabilities in the ET Open network signature archive yielded a 22.29-point gap. These results support reporting within-product discrimination alongside collection-wide retrieval. The outcome measures recovery of documented links. Whether the retrieved rules detect attacks in deployment remains an open question.",
+   "areas": [
+    "cybersecurity"
+   ]
+  },
+  {
+   "id": "zenodo-24759203",
+   "type": "supplementary",
+   "typeLabel": {
+    "en": "Supplementary Materials",
+    "tr": "Ek Materyaller"
+   },
+   "title": "SAFE-Batch: Supplementary Code, Prompts, and Raw Model Outputs",
+   "authors": [
+    "A. Kayabaş",
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-12-02",
+   "publisher": {
+    "en": "Zenodo",
+    "tr": "Zenodo"
+   },
+   "doi": "10.5281/zenodo.24759203",
+   "url": "https://doi.org/10.5281/zenodo.24759203",
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://doi.org/10.5281/zenodo.24759203"
+   },
+   "keywords": [
+    "large language models",
+    "risk control",
+    "prefix caching",
+    "prompt engineering",
+    "token usage",
+    "safety verification",
+    "open-weight models",
+    "vLLM",
+    "SGLang"
+   ],
+   "abstract": "This archive contains the materials underlying the experiments reported in the paper \"SAFE-Batch: Risk-Controlled, Cache-Invariant Adaptive Verification for Shared-Context Question Batching in Large Language Models\" and its supplementary material. It includes the analysis and serving code, the prompt/job files, the raw model outputs (JSONL, including returned log-probabilities and token-usage metadata), and the analysis reports from which the reported numbers were taken. Experiments use open-weight models in BF16 with greedy decoding (temperature 0, seed 0), served with vLLM 0.33.0 and SGLang v0.5.12 with prefix caching enabled. Source datasets: Belebele (CC BY-SA 4.0), XQuAD (CC BY-SA 4.0), and QuALITY (CC BY 4.0). Data and outputs: CC BY-SA 4.0. Code: MIT License. File integrity can be verified with the included SHA256SUMS file.",
+   "areas": [
+    "llm-rag"
+   ]
+  },
+  {
+   "id": "zenodo-24999159",
+   "type": "software",
+   "typeLabel": {
+    "en": "Research Software",
+    "tr": "Araştırma Yazılımı"
+   },
+   "title": "Mycelium-inspired self-adaptive software architectures: evidence and VGAR simulation package",
+   "authors": [
+    "Y. Öcal",
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-12-09",
+   "publisher": {
+    "en": "Zenodo",
+    "tr": "Zenodo"
+   },
+   "doi": "10.5281/zenodo.24999159",
+   "url": "https://doi.org/10.5281/zenodo.24999159",
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://doi.org/10.5281/zenodo.24999159"
+   },
+   "keywords": [
+    "software architecture",
+    "fungal networks"
+   ],
+   "abstract": "Third-revision package (9 Dec 2026): VGAR code (Exp. 1–7, 19 unit tests, SHA-256 manifest, verify.sh), Supplementary File S1, manuscript source. Code: MIT; data and text: CC BY 4.0. The Lee, Fricker & Porter (2017) fungal-network archive is not included.",
+   "areas": [
+    "applied-math"
+   ]
+  },
+  {
+   "id": "mendeley-tracs",
+   "type": "reproducibility",
+   "typeLabel": {
+    "en": "Reproducibility Package",
+    "tr": "Yeniden Üretilebilirlik Paketi"
+   },
+   "title": "TRACS: Reproducibility Package for Three-Term Asymptotically Optimal Screening under Limited Adaptivity",
+   "authors": [
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-12-22",
+   "publisher": {
+    "en": "Mendeley Data",
+    "tr": "Mendeley Data"
+   },
+   "doi": "10.17632/phjxft5m56",
+   "url": "https://doi.org/10.17632/phjxft5m56",
+   "oa": {
+    "isOa": true,
+    "status": "green",
+    "url": "https://doi.org/10.17632/phjxft5m56"
+   },
+   "keywords": [],
+   "abstract": "This repository contains supplementary computational materials for the TRACS study on resource-optimal multistage screening under limited adaptivity. The study investigates three-term asymptotic resource bounds, fully adaptive benchmarks, finite-horizon allocation, and heterogeneous controlled sensing. The accompanying computational materials are intended to facilitate independent verification and reproducibility of the reported numerical results. No personal or real-world observational data are used.",
+   "areas": [
+    "applied-math"
+   ]
+  },
+  {
+   "id": "github-reproduct",
+   "type": "source",
+   "typeLabel": {
+    "en": "Source Code",
+    "tr": "Kaynak Kodu"
+   },
+   "title": {
+    "en": "GitHub repository: reproduct",
+    "tr": "GitHub deposu: reproduct"
+   },
+   "authors": [
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-03-05",
+   "publisher": {
+    "en": "GitHub",
+    "tr": "GitHub"
+   },
+   "doi": null,
+   "url": "https://github.com/imge-net/reproduct",
+   "description": {
+    "en": "Benchmark-to-Deployment Gap in Network Intrusion Detection, Reproducible Experiments with Benchmark, Day-Shift, and Overlay Testbeds",
+    "tr": "Siber saldırı tespiti kıyaslama ve yeniden üretilebilirlik paketi (GitHub deposu)."
+   },
+   "repoDescription": "Benchmark-to-Deployment Gap in Network Intrusion Detection, Reproducible Experiments with Benchmark, Day-Shift, and Overlay Testbeds",
+   "language": "Shell",
+   "keywords": [],
+   "abstract": null,
+   "areas": [
+    "cybersecurity"
+   ]
+  },
+  {
+   "id": "github-mycelium_sigma",
+   "type": "source",
+   "typeLabel": {
+    "en": "Source Code",
+    "tr": "Kaynak Kodu"
+   },
+   "title": {
+    "en": "GitHub repository: mycelium_sigma",
+    "tr": "GitHub deposu: mycelium_sigma"
+   },
+   "authors": [
+    "M. Soylu"
+   ],
+   "year": 2026,
+   "date": "2026-07-17",
+   "publisher": {
+    "en": "GitHub",
+    "tr": "GitHub"
+   },
+   "doi": null,
+   "url": "https://github.com/imge-net/mycelium_sigma",
+   "description": {
+    "en": "Intrusion Detection, Temporal Shift, Telemetry Shift, Deployment Validity,  Operating Points, Evaluation Protocol",
+    "tr": "Saldırı tespiti, zamansal ve telemetri kayması deney düzeneği (GitHub deposu)."
+   },
+   "repoDescription": "Intrusion Detection, Temporal Shift, Telemetry Shift, Deployment Validity,  Operating Points, Evaluation Protocol",
+   "language": null,
+   "keywords": [],
+   "abstract": null,
+   "areas": [
+    "cybersecurity"
+   ]
+  }
+ ],
+ "metrics": {
+  "official": {
+   "sourceId": "akademi",
+   "source": {
+    "en": "İnönü University Academic Data System",
+    "tr": "İnönü Üniversitesi Akademik Veri Sistemi"
+   },
+   "sourceUrl": "https://akademi.inonu.edu.tr/mucahit",
+   "retrieved": "2026-12-29",
+   "items": [
+    {
+     "key": "articles",
+     "label": {
+      "en": "Journal articles",
+      "tr": "Makale"
+     },
+     "value": 9
+    },
+    {
+     "key": "confs",
+     "label": {
+      "en": "Conference papers",
+      "tr": "Bildiri"
+     },
+     "value": 6
+    },
+    {
+     "key": "projects",
+     "label": {
+      "en": "Projects",
+      "tr": "Proje"
+     },
+     "value": 4
+    },
+    {
+     "key": "patents",
+     "label": {
+      "en": "Patents",
+      "tr": "Patent"
+     },
+     "value": 0
+    },
+    {
+     "key": "citations",
+     "label": {
+      "en": "Citations",
+      "tr": "Atıf"
+     },
+     "value": 122
+    },
+    {
+     "key": "h-google",
+     "label": {
+      "en": "Google Scholar h-index",
+      "tr": "Google Scholar h-index"
+     },
+     "value": 5
+    },
+    {
+     "key": "h-scopus",
+     "label": {
+      "en": "Scopus h-index",
+      "tr": "Scopus h-index"
+     },
+     "value": 4
+    },
+    {
+     "key": "h-wos",
+     "label": {
+      "en": "Web of Science h-index",
+      "tr": "Web of Science h-index"
+     },
+     "value": 4
+    }
+   ],
+   "yearly": [
+    {
+     "year": 2011,
+     "publications": 1,
+     "citations": 0
+    },
+    {
+     "year": 2012,
+     "publications": 1,
+     "citations": 0
+    },
+    {
+     "year": 2022,
+     "publications": 2,
+     "citations": 0
+    },
+    {
+     "year": 2023,
+     "publications": 2,
+     "citations": 9
+    },
+    {
+     "year": 2024,
+     "publications": 0,
+     "citations": 18
+    },
+    {
+     "year": 2025,
+     "publications": 4,
+     "citations": 36
+    },
+    {
+     "year": 2026,
+     "publications": 5,
+     "citations": 59
+    }
+   ],
+   "yearlyNote": {
+    "en": "Yearly publication and citation counts reported by the Academic Data System.",
+    "tr": "Akademik Veri Sistemi'nin raporladığı yıllık yayın ve atıf sayıları."
+   }
+  },
+  "openalex": {
+   "sourceId": "openalex",
+   "source": {
+    "en": "OpenAlex author record",
+    "tr": "OpenAlex yazar kaydı"
+   },
+   "sourceUrl": "https://openalex.org/authors/A5053141674",
+   "retrieved": "2026-12-29",
+   "items": [
+    {
+     "key": "works",
+     "label": {
+      "en": "Indexed works (all types)",
+      "tr": "Dizinlenen çalışma (tüm türler)"
+     },
+     "value": 17
+    },
+    {
+     "key": "citations",
+     "label": {
+      "en": "Citations",
+      "tr": "Atıf"
+     },
+     "value": 141
+    },
+    {
+     "key": "h",
+     "label": {
+      "en": "h-index",
+      "tr": "h-index"
+     },
+     "value": 4
+    },
+    {
+     "key": "i10",
+     "label": {
+      "en": "i10-index",
+      "tr": "i10-index"
+     },
+     "value": 4
+    }
+   ],
+   "note": {
+    "en": "Includes journal articles, conference papers, the PhD thesis, datasets and software indexed under the author's ORCID record; counts differ from the institutional system by source coverage.",
+    "tr": "Yazarın ORCID kaydı altında dizinlenen makale, bildiri, doktora tezi, veri kümesi ve yazılımları içerir; kapsam farkı nedeniyle kurumsal sistemden farklıdır."
+   }
+  },
+  "derived": {
+   "source": {
+    "en": "Publication records in this portal (compiled from the sources above)",
+    "tr": "Bu portaldaki yayın kayıtları (yukarıdaki kaynaklardan derlenmiştir)"
+   },
+   "retrieved": "2026-12-29",
+   "total": 15,
+   "items": [
+    {
+     "label": {
+      "en": "Journal articles",
+      "tr": "Makale"
+     },
+     "value": 9
+    },
+    {
+     "label": {
+      "en": "Conference papers",
+      "tr": "Bildiri"
+     },
+     "value": 4
+    },
+    {
+     "label": {
+      "en": "Theses",
+      "tr": "Tez"
+     },
+     "value": 2
+    },
+    {
+     "label": {
+      "en": "SCIE-indexed articles",
+      "tr": "SCIE indeksli makale"
+     },
+     "value": 6
+    },
+    {
+     "label": {
+      "en": "SSCI-indexed articles",
+      "tr": "SSCI indeksli makale"
+     },
+     "value": 0
+    },
+    {
+     "label": {
+      "en": "Q1 articles",
+      "tr": "Q1 makale"
+     },
+     "value": 6
+    },
+    {
+     "label": {
+      "en": "Q2 articles",
+      "tr": "Q2 makale"
+     },
+     "value": 0
+    },
+    {
+     "label": {
+      "en": "TR Dizin-indexed articles",
+      "tr": "TR Dizin indeksli makale"
+     },
+     "value": 2
+    }
+   ]
+  }
+ },
+ "projects": [
+  {
+   "id": "cost-ca24121",
+   "kind": "research",
+   "categories": [
+    "international",
+    "ongoing"
+   ],
+   "title": {
+    "en": "Knowledge Graphs in the Era of Large Language Models (KGELL)",
+    "tr": "Knowledge Graphs in the Era of Large Language Models (KGELL)"
+   },
+   "number": "CA24121",
+   "funder": "COST (European Cooperation in Science and Technology)",
+   "program": "COST Action",
+   "role": {
+    "en": "Project Partner",
+    "tr": "Proje Ortağı"
+   },
+   "start": "2025-10-23",
+   "end": "2029-07-22",
+   "status": "ongoing",
+   "statusLabel": {
+    "en": "Ongoing",
+    "tr": "Devam Ediyor"
+   },
+   "scope": "international",
+   "desc": {
+    "en": "COST Action on knowledge graphs in the era of large language models; research network on knowledge-graph-grounded retrieval, LLM evaluation and graph-based knowledge representation.",
+    "tr": "Büyük dil modelleri çağında bilgi grafiklerine yönelik COST Aksiyonu; bilgi grafiği temelli erişim, LLM değerlendirmesi ve graf tabanlı bilgi temsili üzerine araştırma ağı."
+   },
+   "link": "https://www.cost.eu/actions/CA24121/",
+   "pubs": [],
+   "oss": []
+  },
+  {
+   "id": "cost-ca18232",
+   "kind": "research",
+   "categories": [
+    "international",
+    "completed"
+   ],
+   "title": {
+    "en": "Mathematical Models for Interacting Dynamics on Networks",
+    "tr": "Mathematical Models for Interacting Dynamics on Networks"
+   },
+   "number": "CA18232",
+   "funder": "COST (European Cooperation in Science and Technology)",
+   "program": "COST Action",
+   "role": {
+    "en": "Project Partner (Working Group 4)",
+    "tr": "Proje Ortağı (Çalışma Grubu 4)"
+   },
+   "start": "2019-04-10",
+   "end": "2023-03-10",
+   "status": "completed",
+   "statusLabel": {
+    "en": "Completed",
+    "tr": "Tamamlandı"
+   },
+   "scope": "international",
+   "desc": {
+    "en": "European network bringing together analytical and numerical approaches to modelling and analysing interacting dynamical systems on networks.",
+    "tr": "Ağlar üzerinde etkileşimli dinamik sistemlerin modellenmesi ve analizine yönelik analitik ve sayısal yaklaşımları bir araya getiren Avrupa araştırma ağı."
+   },
+   "link": "https://www.mat-dyn-net.eu/en/working-groups/wg4",
+   "pubs": [],
+   "oss": []
+  },
+  {
+   "id": "tubitak-4004-startuplab",
+   "kind": "research",
+   "categories": [
+    "funded",
+    "completed"
+   ],
+   "title": {
+    "en": "StartUpLab: Artificial Intelligence Entrepreneurship Workshop for High School Students",
+    "tr": "StartUpLab: Liseliler İçin Yapay Zekâ Girişimciliği Atölyesi"
+   },
+   "number": null,
+   "funder": "TÜBİTAK",
+   "program": "4004 Nature Education and Science Schools",
+   "role": {
+    "en": "Researcher",
+    "tr": "Araştırmacı"
+   },
+   "start": "2026-06-08",
+   "end": "2026-06-30",
+   "status": "completed",
+   "statusLabel": {
+    "en": "Completed",
+    "tr": "Tamamlandı"
+   },
+   "scope": "national",
+   "desc": {
+    "en": "TÜBİTAK 4004 project developing an artificial-intelligence entrepreneurship workshop for high-school students.",
+    "tr": "TÜBİTAK 4004 programı kapsamında liselilere yönelik yapay zekâ girişimciliği atölyesi geliştiren proje."
+   },
+   "link": null,
+   "pubs": [],
+   "oss": []
+  },
+  {
+   "id": "bap-2024",
+   "kind": "research",
+   "categories": [
+    "funded",
+    "completed"
+   ],
+   "title": {
+    "en": "Detection of Cyber Attacks from Network Packets and Data Visualization Using Artificial Intelligence Methods",
+    "tr": "Yapay Zekâ Yöntemleri Kullanarak Ağ Paketlerinden Siber Atakların Tespiti ve Veri Görselleştirilmesi"
+   },
+   "number": "TEKF.24.09",
+   "funder": "Fırat University Scientific Research Projects (BAP)",
+   "program": "BAP",
+   "role": {
+    "en": "Project Partner",
+    "tr": "Proje Ortağı"
+   },
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "status": "completed",
+   "statusLabel": {
+    "en": "Completed",
+    "tr": "Tamamlandı"
+   },
+   "scope": "national",
+   "desc": {
+    "en": "BAP project on detecting cyber attacks from network packets with artificial-intelligence methods and visualizing the resulting data (project partners: R. Daş, M. Soylu).",
+    "tr": "Ağ paketlerinden yapay zekâ yöntemleriyle siber saldırıların tespiti ve veri görselleştirilmesi üzerine BAP projesi (proje ortakları: R. Daş, M. Soylu)."
+   },
+   "link": "https://bap.firat.edu.tr/?act=guest&act2=projeler&act3=detay&mode=clear&id=10363",
+   "pubs": [],
+   "oss": []
+  },
+  {
+   "id": "app-academic-data-system",
+   "kind": "applied",
+   "categories": [
+    "applied"
+   ],
+   "year": "2023 –",
+   "title": {
+    "en": "Academic Data System",
+    "tr": "Akademik Veri Sistemi"
+   },
+   "desc": {
+    "en": "İnönü University's academic profile, publication and duty management system; source of the academic content of this website.",
+    "tr": "İnönü Üniversitesi'nin akademik profil, yayın ve görev yönetim sistemi; bu sitenin içerik kaynağı."
+   },
+   "tech": [
+    "Jakarta EE",
+    "JSF",
+    "PostgreSQL"
+   ],
+   "link": "https://akademi.inonu.edu.tr/mucahit",
+   "linkLabel": "akademi.inonu.edu.tr"
+  },
+  {
+   "id": "app-alumni",
+   "kind": "applied",
+   "categories": [
+    "applied"
+   ],
+   "year": "2023 –",
+   "title": {
+    "en": "Alumni Information System",
+    "tr": "Mezun Bilgi Sistemi"
+   },
+   "desc": {
+    "en": "Information system for university alumni registration, communication and event management.",
+    "tr": "Üniversite mezunlarının kayıt, iletişim ve etkinlik yönetimini içeren bilgi sistemi."
+   },
+   "tech": [
+    "Jakarta EE",
+    "Vue.js"
+   ],
+   "link": null
+  },
+  {
+   "id": "app-asm",
+   "kind": "applied",
+   "categories": [
+    "applied"
+   ],
+   "year": "2023 –",
+   "title": {
+    "en": "Family Health Center System",
+    "tr": "ASM Bilişim Sistemi"
+   },
+   "desc": {
+    "en": "Family Health Center information management system digitizing patient registration and center operations.",
+    "tr": "Aile Sağlığı Merkezi bilgi yönetim sistemi; hasta kayıt ve merkez operasyonlarını dijitalleştirir."
+   },
+   "tech": [
+    "Jakarta EE"
+   ],
+   "link": "https://asmbul.com/",
+   "linkLabel": "asmbul.com"
+  },
+  {
+   "id": "app-ethics",
+   "kind": "applied",
+   "categories": [
+    "applied"
+   ],
+   "year": "2019 –",
+   "title": {
+    "en": "Ethics Committees Automation",
+    "tr": "Etik Kurulları Otomasyonu"
+   },
+   "desc": {
+    "en": "Automation system running the application, review and decision processes of the university ethics committees.",
+    "tr": "Üniversite etik kurullarının başvuru, değerlendirme ve karar süreçlerini yürüten otomasyon sistemi."
+   },
+   "tech": [
+    "Jakarta EE"
+   ],
+   "link": null
+  },
+  {
+   "id": "app-senate",
+   "kind": "applied",
+   "categories": [
+    "applied"
+   ],
+   "year": "2019 –",
+   "title": {
+    "en": "Senate & Protocol Automation",
+    "tr": "Senato & Protokol Otomasyonu"
+   },
+   "desc": {
+    "en": "Automation systems digitizing university senate proceedings and protocol correspondence.",
+    "tr": "Üniversite senato işleri ve protokol yazışmalarının dijital olarak yürütüldüğü otomasyon sistemleri."
+   },
+   "tech": [
+    "Jakarta EE"
+   ],
+   "link": null
+  },
+  {
+   "id": "app-enterprise",
+   "kind": "applied",
+   "categories": [
+    "applied"
+   ],
+   "year": "2008 –",
+   "title": {
+    "en": "Enterprise Info & Content Systems",
+    "tr": "Kurumsal Bilgi & İçerik Sistemleri"
+   },
+   "desc": {
+    "en": "A family of enterprise systems continuously extended over the years: content management system, academic information system and tender automation.",
+    "tr": "İçerik yönetim sistemi, akademik bilgi sistemi ve ihale otomasyonunu kapsayan, yıllar içinde sürekli genişletilen kurumsal sistem grubu."
+   },
+   "tech": [
+    "Jakarta EE",
+    "Vue.js",
+    "PostgreSQL"
+   ],
+   "link": null
+  }
+ ],
+ "infrastructure": [
+  {
+   "id": "dgx-spark",
+   "icon": "fa-solid fa-microchip",
+   "title": {
+    "en": "NVIDIA DGX Spark-based AI computing",
+    "tr": "NVIDIA DGX Spark tabanlı yapay zekâ hesaplama"
+   },
+   "desc": {
+    "en": "Local GPU-capable compute environment used for model training, inference and large language model experiments.",
+    "tr": "Model eğitimi, çıkarım ve büyük dil modeli deneyleri için kullanılan yerel GPU destekli hesaplama ortamı."
+   }
+  },
+  {
+   "id": "distributed",
+   "icon": "fa-solid fa-network-wired",
+   "title": {
+    "en": "Distributed AI experiment environments",
+    "tr": "Dağıtık yapay zekâ deney ortamları"
+   },
+   "desc": {
+    "en": "Multi-node experiment setups for distributed inference, model evaluation and reproducibility studies.",
+    "tr": "Dağıtık çıkarım, model değerlendirmesi ve yeniden üretilebilirlik çalışmaları için çok düğümlü deney düzenekleri."
+   }
+  },
+  {
+   "id": "apple-silicon",
+   "icon": "fa-solid fa-laptop",
+   "title": {
+    "en": "Apple Silicon-based local AI research",
+    "tr": "Apple Silicon tabanlı yerel yapay zekâ araştırmaları"
+   },
+   "desc": {
+    "en": "Local experimentation with on-device models, quantization and efficiency-oriented evaluation on Apple Silicon hardware.",
+    "tr": "Apple Silicon donanımında cihaz üzeri modeller, kuantizasyon ve verimlilik odaklı değerlendirme ile yerel deneyler."
+   }
+  },
+  {
+   "id": "llm-eval",
+   "icon": "fa-solid fa-comments",
+   "title": {
+    "en": "Large language model evaluation",
+    "tr": "Büyük dil modeli değerlendirme çalışmaları"
+   },
+   "desc": {
+    "en": "Benchmark design, prompt and raw model output auditing for large language models; artifacts published as supplementary materials (e.g. SAFE-Batch).",
+    "tr": "Büyük dil modelleri için kıyaslama tasarımı, istem ve ham model çıktısı denetimi; ek materyal olarak yayımlanan çıktılar (örn. SAFE-Batch)."
+   }
+  },
+  {
+   "id": "automation",
+   "icon": "fa-solid fa-gears",
+   "title": {
+    "en": "Automated experiment and benchmark pipelines",
+    "tr": "Otomatik deney ve benchmark süreçleri"
+   },
+   "desc": {
+    "en": "Scripted, repeatable experiment runs and benchmark generation to reduce manual error and support reproducibility.",
+    "tr": "Manuel hatayı azaltmak ve yeniden üretilebilirliği desteklemek için betik tabanlı, yinelenebilir deney ve kıyaslama üretimi."
+   }
+  },
+  {
+   "id": "reproducible",
+   "icon": "fa-solid fa-box-archive",
+   "title": {
+    "en": "Reproducible research environments",
+    "tr": "Yeniden üretilebilir araştırma ortamları"
+   },
+   "desc": {
+    "en": "Recorded environments and artifacts published through Zenodo, Mendeley Data and GitHub with persistent identifiers.",
+    "tr": "Zenodo, Mendeley Data ve GitHub üzerinden kalıcı tanımlayıcılarla yayımlanan kayıtlı ortamlar ve çıktılar."
+   }
+  }
+ ],
+ "activities": {
+  "editorial": [
+   {
+    "id": "jcs-editorial",
+    "title": {
+     "en": "Journal of Computer Science (JCS) — Editorial Board",
+     "tr": "Journal of Computer Science (JCS) — Editörler Kurulu"
+    },
+    "org": "Journal of Computer Science (JCS)",
+    "issn": "2548-1304",
+    "role": {
+     "en": "Editorial board member",
+     "tr": "Editörler listesinde yer alma"
+    },
+    "period": "2025-08 – 2026-08",
+    "url": "https://dergipark.org.tr/tr/pub/bbd/board",
+    "source": "İnönü Üniversitesi Akademik Veri Sistemi"
+   }
+  ],
+  "peerReview": [
+   {
+    "journal": "Internet of Things (Elsevier)",
+    "issn": "2542-6605",
+    "period": "2023–2025",
+    "index": "SCIE"
+   },
+   {
+    "journal": "Alexandria Engineering Journal",
+    "issn": "1110-0168",
+    "period": "2024–2025",
+    "index": "SCIE"
+   },
+   {
+    "journal": "Journal of Information Technologies (Gazi University)",
+    "issn": "1307-9697",
+    "period": "2023–2024"
+   },
+   {
+    "journal": "Gazi University Journal of the Faculty of Engineering and Architecture",
+    "issn": "1300-1884",
+    "period": "2024"
+   },
+   {
+    "journal": "European Journal of Technique",
+    "issn": "2536-5010",
+    "period": "2023"
+   },
+   {
+    "journal": "Balkan Journal of Electrical and Computer Engineering",
+    "issn": "2147-284X",
+    "period": "2022–2023"
+   },
+   {
+    "journal": "IEEE Access",
+    "issn": "2169-3536",
+    "period": "2021",
+    "index": "SCIE"
+   }
+  ],
+  "conferences": [
+   {
+    "id": "idap2025-org",
+    "title": {
+     "en": "9th International Artificial Intelligence and Data Processing Symposium (IDAP 2025)",
+     "tr": "9. Uluslararası Yapay Zekâ ve Veri İşleme Sempozyumu (IDAP 2025)"
+    },
+    "org": "İnönü University",
+    "date": "2025-09-06",
+    "role": {
+     "en": "Organizing Committee Member",
+     "tr": "Düzenleme Kurul Üyesi"
+    },
+    "place": "Online (Malatya, Türkiye & Seoul, Republic of Korea)",
+    "url": "http://idap.inonu.edu.tr",
+    "source": "İnönü Üniversitesi Akademik Veri Sistemi"
+   }
+  ],
+  "workingGroups": [
+   {
+    "title": "COST Action CA18232 — Working Group 4 (Mathematical models for interacting dynamics on networks)",
+    "period": "2019–2023",
+    "url": "https://www.mat-dyn-net.eu/en/working-groups/wg4"
+   },
+   {
+    "title": "COST Action CA24121 — KGELL Working Groups (Knowledge Graphs in the Era of Large Language Models)",
+    "period": "2025–2029",
+    "url": "https://www.cost.eu/actions/CA24121/#tabs+Name:Working%20Groups%20and%20Membership"
+   }
+  ],
+  "invitedTalks": [],
+  "seminars": [],
+  "scientificCommittees": [],
+  "professionalMemberships": [],
+  "awards": []
+ },
+ "teaching": {
+  "currentPeriod": "2025–2026",
+  "courses": [
+   {
+    "code": "YZL109",
+    "name": {
+     "tr": "Bilgisayar Sistemlerine Giriş",
+     "en": "Introduction to Computer Systems"
+    },
+    "year": 2026,
+    "level": "undergraduate",
+    "link": "https://akademi.inonu.edu.tr/mucahit/menu/65/bilgisayar-sistemlerine-giris",
+    "desc": {
+     "tr": "Veri temsili, bilgisayar mimarisi, işletim sistemleri, ağlar ve bulut altyapısı, algoritmalar, yapay zekâ ve büyük dil modeli (LLM) temelleri; yazılım mühendisliğine giriş, UML, test ve yazılım güvenliği.",
+     "en": "Data representation, computer architecture, operating systems, networks and cloud infrastructure, algorithms, AI and large language model (LLM) fundamentals; introduction to software engineering, UML, testing and software security."
+    },
+    "icon": "fa-solid fa-microchip"
+   },
+   {
+    "code": "YZL133 (S)",
+    "name": {
+     "tr": "Bilim Tarihi",
+     "en": "History of Science"
+    },
+    "year": 2026,
+    "level": "undergraduate",
+    "link": null,
+    "icon": "fa-solid fa-landmark"
+   },
+   {
+    "code": "YZL303",
+    "name": {
+     "tr": "Veritabanı Yönetim Sistemleri",
+     "en": "Database Management Systems"
+    },
+    "year": 2021,
+    "level": "undergraduate",
+    "link": "https://akademi.inonu.edu.tr/mucahit/menu/64/veritabani-yonetim-sistemleri",
+    "desc": {
+     "tr": "Verinin modellenmesi, ilişkisel veritabanı tasarımı ve normalizasyon, ileri düzey SQL ve PostgreSQL, işlem yönetimi ile eşzamanlılık (ACID, MVCC), veri ambarları (OLAP) ve NoSQL / dağıtık veri mimarileri.",
+     "en": "Data modeling, relational database design and normalization, advanced SQL with PostgreSQL, transaction management and concurrency (ACID, MVCC), data warehousing (OLAP) and NoSQL / distributed data architectures."
+    },
+    "icon": "fa-solid fa-database"
+   },
+   {
+    "code": "YZL101",
+    "name": {
+     "tr": "Yazılım Mühendisliğinin Temelleri",
+     "en": "Foundations of Software Engineering"
+    },
+    "year": 2021,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "YZL304",
+    "name": {
+     "tr": "İnternet Programlama",
+     "en": "Internet Programming"
+    },
+    "year": 2021,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "YZL204",
+    "name": {
+     "tr": "Kullanıcı Etkileşimli Programlama",
+     "en": "User-Interactive Programming"
+    },
+    "year": 2021,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "BİLP202",
+    "name": {
+     "tr": "İşletmede Mesleki Eğitim",
+     "en": "Workplace Professional Training"
+    },
+    "year": 2022,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "BİL-131",
+    "name": {
+     "tr": "Matematik",
+     "en": "Mathematics"
+    },
+    "year": 2019,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "BİL-235",
+    "name": {
+     "tr": "Nesne Tabanlı Programlama",
+     "en": "Object-Oriented Programming"
+    },
+    "year": 2019,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "BİL-247",
+    "name": {
+     "tr": "Java Programlama ve Mobil Uygulama",
+     "en": "Java Programming and Mobile Applications"
+    },
+    "year": 2019,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "BİL-231",
+    "name": {
+     "tr": "Mesleki Yabancı Dil-I",
+     "en": "Vocational Foreign Language I"
+    },
+    "year": 2019,
+    "level": "undergraduate",
+    "link": null
+   },
+   {
+    "code": "YM363222519",
+    "name": {
+     "tr": "Nesnelerin İnterneti",
+     "en": "Internet of Things"
+    },
+    "year": null,
+    "level": "graduate",
+    "link": null
+   },
+   {
+    "code": "YM363222513",
+    "name": {
+     "tr": "İleri Yazılım Mühendisliği",
+     "en": "Advanced Software Engineering"
+    },
+    "year": null,
+    "level": "graduate",
+    "link": null
+   },
+   {
+    "code": "SB363322519",
+    "name": {
+     "tr": "IoT ve Siber Güvenlik",
+     "en": "IoT and Cybersecurity"
+    },
+    "year": null,
+    "level": "graduate",
+    "link": null
+   },
+   {
+    "code": "SB363322520",
+    "name": {
+     "tr": "Siber Güvenlikte Yapay Zeka",
+     "en": "Artificial Intelligence in Cybersecurity"
+    },
+    "year": null,
+    "level": "graduate",
+    "link": null
+   }
+  ],
+  "supervision": {
+   "title": {
+    "en": "Prospective graduate research topics",
+    "tr": "Potansiyel lisansüstü araştırma konuları"
+   },
+   "note": {
+    "en": "Prospective MSc/PhD students interested in the following directions are welcome to get in touch by e-mail. Formal supervision availability should be confirmed directly.",
+    "tr": "Aşağıdaki konularda çalışmak isteyen potansiyel yüksek lisans/doktora öğrencileri e-posta ile iletişime geçebilir. Resmî danışmanlık olanakları doğrudan teyit edilmelidir."
+   },
+   "topics": [
+    {
+     "en": "Graph machine learning and graph neural networks",
+     "tr": "Graf makine öğrenmesi ve graf sinir ağları"
+    },
+    {
+     "en": "Cybersecurity and cyber threat intelligence",
+     "tr": "Siber güvenlik ve siber tehdit istihbaratı"
+    },
+    {
+     "en": "Knowledge graphs and graph visualization",
+     "tr": "Bilgi grafikleri ve graf görselleştirme"
+    },
+    {
+     "en": "Trustworthy and explainable AI",
+     "tr": "Güvenilir ve açıklanabilir yapay zekâ"
+    },
+    {
+     "en": "Large language models, RAG and evaluation",
+     "tr": "Büyük dil modelleri, RAG ve değerlendirme"
+    },
+    {
+     "en": "Applied mathematics, spectral methods and algorithms",
+     "tr": "Uygulamalı matematik, spektral yöntemler ve algoritmalar"
+    }
+   ]
+  }
+ },
+ "collaborations": [
+  {
+   "id": "collab-international",
+   "title": {
+    "en": "International research networks",
+    "tr": "Uluslararası araştırma ağları"
+   },
+   "items": [
+    {
+     "en": "COST Action CA24121 (KGELL) — knowledge graphs and large language models; project partner (ongoing, 2025–2029).",
+     "tr": "COST Action CA24121 (KGELL) — bilgi grafikleri ve büyük dil modelleri; proje ortağı (devam ediyor, 2025–2029)."
+    },
+    {
+     "en": "COST Action CA18232 — mathematical models for interacting dynamics on networks; Working Group 4 member (2019–2023).",
+     "tr": "COST Action CA18232 — ağlar üzerinde etkileşimli dinamiklerin matematiksel modelleri; Çalışma Grubu 4 üyesi (2019–2023)."
+    }
+   ]
+  },
+  {
+   "id": "collab-national",
+   "title": {
+    "en": "National research collaborations",
+    "tr": "Ulusal araştırma iş birlikleri"
+   },
+   "items": [
+    {
+     "en": "Fırat University BAP project TEKF.24.09 (2024) — project partner on AI-based cyber-attack detection from network packets and data visualization.",
+     "tr": "Fırat Üniversitesi BAP projesi TEKF.24.09 (2024) — ağ paketlerinden yapay zekâ tabanlı siber saldırı tespiti ve veri görselleştirme; proje ortağı."
+    },
+    {
+     "en": "TÜBİTAK 4004 StartUpLab project (2026) — researcher on an AI entrepreneurship workshop for high-school students.",
+     "tr": "TÜBİTAK 4004 StartUpLab projesi (2026) — liselilere yönelik yapay zekâ girişimciliği atölyesi; araştırmacı."
+    }
+   ]
+  },
+  {
+   "id": "collab-industry",
+   "title": {
+    "en": "University–industry collaboration",
+    "tr": "Üniversite–sanayi iş birliği"
+   },
+   "items": [
+    {
+     "en": "İMLEÇ A.Ş. — Technopark company partnership (2013–2016, 50% partner) within İnönü University Technology Development Zone.",
+     "tr": "İMLEÇ A.Ş. — İnönü Üniversitesi Teknokent bölgesinde teknoloji şirketi ortaklığı (2013–2016, %50 ortak)."
+    }
+   ]
+  },
+  {
+   "id": "collab-interdisciplinary",
+   "title": {
+    "en": "Interdisciplinary research",
+    "tr": "Disiplinler arası araştırmalar"
+   },
+   "items": [
+    {
+     "en": "Machine learning for energy storage and materials (Journal of Energy Storage, 2026) — joint work with materials and energy researchers.",
+     "tr": "Enerji depolama ve malzemeler için makine öğrenmesi (Journal of Energy Storage, 2026) — malzeme ve enerji araştırmacılarıyla ortak çalışma."
+    },
+    {
+     "en": "Natural language processing and academic discourse analysis (Expert Systems with Applications, 2023) — joint work with language and education researchers.",
+     "tr": "Doğal dil işleme ve akademik söylem analizi (Expert Systems with Applications, 2023) — dil ve eğitim araştırmacılarıyla ortak çalışma."
+    },
+    {
+     "en": "Graph theory and mathematics (MSc thesis, spectral partitioning, QR algorithm) applied to software engineering and cybersecurity problems.",
+     "tr": "Graf teorisi ve matematik (yüksek lisans tezi, spektral bölümleme, QR algoritması) — yazılım mühendisliği ve siber güvenlik problemlerine uygulanması."
+    }
+   ]
+  },
+  {
+   "id": "collab-potential",
+   "title": {
+    "en": "Potential collaboration topics",
+    "tr": "Potansiyel iş birliği konuları"
+   },
+   "potential": true,
+   "items": [
+    {
+     "en": "Graph neural networks and geometric deep learning for structured and temporal data.",
+     "tr": "Yapısal ve zamansal veriler için graf sinir ağları ve geometrik derin öğrenme."
+    },
+    {
+     "en": "Knowledge graphs, retrieval-augmented generation and LLM evaluation.",
+     "tr": "Bilgi grafikleri, geri erişim destekli üretim ve LLM değerlendirmesi."
+    },
+    {
+     "en": "Trustworthy and explainable machine learning; auditing and reproducibility.",
+     "tr": "Güvenilir ve açıklanabilir makine öğrenmesi; denetim ve yeniden üretilebilirlik."
+    },
+    {
+     "en": "Cyber threat intelligence, intrusion detection and deployment validity.",
+     "tr": "Siber tehdit istihbaratı, saldırı tespiti ve dağıtım geçerliliği."
+    }
+   ]
+  }
+ ],
+ "education": [
+  {
+   "period": "2019 – 2025",
+   "icon": "fa-solid fa-graduation-cap",
+   "title": {
+    "en": "PhD",
+    "tr": "Doktora"
+   },
+   "field": {
+    "en": "Software Engineering",
+    "tr": "Yazılım Mühendisliği"
+   },
+   "org": {
+    "en": "Fırat University, Elazığ, Türkiye",
+    "tr": "Fırat Üniversitesi, Elazığ, Türkiye"
+   },
+   "note": {
+    "en": "Faculty of Technology, Department of Software Engineering",
+    "tr": "Teknoloji Fakültesi, Yazılım Mühendisliği Bölümü"
+   },
+   "source": "İnönü Üniversitesi Akademik Veri Sistemi; AVESIS"
+  },
+  {
+   "period": "2010 – 2012",
+   "icon": "fa-solid fa-graduation-cap",
+   "title": {
+    "en": "MSc (with thesis)",
+    "tr": "Yüksek Lisans (Tezli)"
+   },
+   "field": {
+    "en": "Mathematics (Topology)",
+    "tr": "Matematik (Topoloji)"
+   },
+   "org": {
+    "en": "İnönü University, Malatya, Türkiye",
+    "tr": "İnönü Üniversitesi, Malatya, Türkiye"
+   },
+   "note": {
+    "en": "Faculty of Arts and Sciences, Department of Mathematics, Topology Division",
+    "tr": "Fen-Edebiyat Fakültesi, Matematik Bölümü, Topoloji Ana Bilim Dalı"
+   },
+   "source": "İnönü Üniversitesi Akademik Veri Sistemi; AVESIS"
+  },
+  {
+   "period": "2008 – 2010",
+   "icon": "fa-solid fa-graduation-cap",
+   "title": {
+    "en": "MSc (without thesis)",
+    "tr": "Yüksek Lisans (Tezsiz)"
+   },
+   "field": {
+    "en": "Mathematics Education",
+    "tr": "Matematik Eğitimi"
+   },
+   "org": {
+    "en": "İnönü University, Malatya, Türkiye",
+    "tr": "İnönü Üniversitesi, Malatya, Türkiye"
+   },
+   "note": {
+    "en": "Faculty of Education, Department of Mathematics and Science Education",
+    "tr": "Eğitim Fakültesi, Matematik ve Fen Bilimleri Eğitimi Bölümü, Matematik Eğitimi Ana Bilim Dalı"
+   },
+   "source": "İnönü Üniversitesi Akademik Veri Sistemi"
+  },
+  {
+   "period": "2003 – 2007",
+   "icon": "fa-solid fa-graduation-cap",
+   "title": {
+    "en": "BSc",
+    "tr": "Lisans"
+   },
+   "field": {
+    "en": "Mathematics",
+    "tr": "Matematik"
+   },
+   "org": {
+    "en": "İnönü University, Malatya, Türkiye",
+    "tr": "İnönü Üniversitesi, Malatya, Türkiye"
+   },
+   "note": {
+    "en": "Faculty of Arts and Sciences, Department of Mathematics",
+    "tr": "Fen-Edebiyat Fakültesi, Matematik Bölümü"
+   },
+   "source": "İnönü Üniversitesi Akademik Veri Sistemi; AVESIS"
+  }
+ ],
+ "experience": [
+  {
+   "period": "2025 – Present",
+   "periodTr": "2025 – Günümüz",
+   "icon": "fa-solid fa-user-tie",
+   "title": {
+    "en": "Assistant Professor",
+    "tr": "Dr. Öğretim Üyesi"
+   },
+   "org": {
+    "en": "Department of Software Engineering · İnönü University, Malatya, Türkiye",
+    "tr": "Yazılım Mühendisliği Bölümü · İnönü Üniversitesi, Malatya, Türkiye"
+   },
+   "source": "İnönü Üniversitesi Akademik Veri Sistemi"
+  },
+  {
+   "period": "2008 – Present",
+   "periodTr": "2008 – Günümüz",
+   "icon": "fa-solid fa-laptop-code",
+   "title": {
+    "en": "Software Developer",
+    "tr": "Yazılım Geliştirici"
+   },
+   "org": {
+    "en": "IT Department · İnönü University, Malatya, Türkiye",
+    "tr": "Bilgi İşlem Daire Başkanlığı · İnönü Üniversitesi, Malatya, Türkiye"
+   },
+   "source": "Mevcut site kaydı"
+  },
+  {
+   "period": "2010 – 2025",
+   "periodTr": "2010 – 2025",
+   "icon": "fa-solid fa-chalkboard",
+   "title": {
+    "en": "Lecturer",
+    "tr": "Öğretim Görevlisi"
+   },
+   "org": {
+    "en": "Department of Computer Programming · İnönü University, Malatya, Türkiye",
+    "tr": "Bilgisayar Programcılığı Bölümü · İnönü Üniversitesi, Malatya, Türkiye"
+   },
+   "source": "İnönü Üniversitesi Akademik Veri Sistemi"
+  },
+  {
+   "period": "2012 – 2016",
+   "periodTr": "2012 – 2016",
+   "icon": "fa-solid fa-building",
+   "title": {
+    "en": "Software Developer",
+    "tr": "Yazılım Geliştirici"
+   },
+   "org": {
+    "en": "İmleç Inc. — own company founded within İnönü University Technopark, Malatya, Türkiye",
+    "tr": "İmleç Bilişim A.Ş. · İnönü Üniversitesi Teknopark bünyesinde kurulan kendi şirketim · Malatya, Türkiye"
+   },
+   "source": "Mevcut site kaydı"
+  }
+ ]
+}

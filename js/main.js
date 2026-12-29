@@ -677,7 +677,7 @@
      --------------------------------------------------------- */
   var SHAPES = {
     partition: {
-      seed: 6101,
+      seed: 6101, scale: 1.3,
       nodes: [
         { x: 215, y: 240, r: 24, c: 0 }, { x: 335, y: 288, r: 24, c: 0 },
         { x: 200, y: 425, r: 24, c: 0 }, { x: 320, y: 458, r: 24, c: 0 },
@@ -695,7 +695,7 @@
       ]
     },
     gnn: {
-      seed: 6202,
+      seed: 6202, scale: 1.24, dy: -11,
       nodes: [
         { x: 210, y: 250, r: 22, c: 1 }, { x: 210, y: 345, r: 22, c: 3 }, { x: 210, y: 440, r: 22, c: 1 },
         { x: 400, y: 215, r: 22, c: 0 }, { x: 400, y: 315, r: 22, c: 0 },
@@ -712,7 +712,7 @@
       ]
     },
     cyber: {
-      seed: 6303,
+      seed: 6303, scale: 1.28, dy: -19,
       nodes: [
         { x: 400, y: 355, r: 30, c: 3 },
         { x: 225, y: 245, r: 23, c: 1 },
@@ -728,7 +728,7 @@
       ]
     },
     viz: {
-      seed: 6404,
+      seed: 6404, scale: 1.14, dx: -16, dy: 10,
       nodes: [
         { x: 400, y: 350, r: 32, c: 0 },
         { x: 400, y: 165, r: 22, c: 1 },
@@ -764,7 +764,7 @@
     var ctx = canvas.getContext('2d');
     if (!ctx || !def) return null;
 
-    var LW = 800, LH = 680, CX = 400, CY = 345;
+    var LW = 800, LH = 680, CX = 400, CY = 356;
     var TAU = Math.PI * 2, DURATION = 10, HOLD = 7.04;
     var seed = def.seed || 7027;
     function rand() { seed = (Math.imul(1664525, seed) + 1013904223) >>> 0; return seed / 4294967296; }
@@ -795,29 +795,35 @@
     function currentTheme() { return doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
 
     // --- hedef noktalar: düğüm diskleri + kenar çizgileri
+    // Şekil, tuvali dolduracak şekilde ölçeklenir (def.scale / dx / dy)
+    var K = def.scale || 1, DX = def.dx || 0, DY = def.dy || 0;
+    function mx(x) { return CX + DX + (x - CX) * K; }
+    function my(y) { return CY + DY + (y - CY) * K; }
+
     var points = [];
     function addPoint(x, y, c, s, w) {
       points.push({
-        x: x - CX, y: y - CY, c: c, s: s, w: w,
+        x: x - CX, y: y - CY, c: c, s: s * K, w: w,
         a: rand() * TAU, r: 229 + rand() * 106,
         z: (rand() - 0.5) * 45, phase: rand(),
-        delay: 0.54 * Math.min(1, Math.max(0, (y - 120) / 430)) + 0.46 * rand()
+        delay: 0.54 * Math.min(1, Math.max(0, (y - 100) / 480)) + 0.46 * rand()
       });
     }
     def.nodes.forEach(function (n) {
-      var step = 4.2;
-      for (var gy = -n.r; gy <= n.r; gy += step) {
-        for (var gx = -n.r; gx <= n.r; gx += step) {
+      var nx = mx(n.x), ny = my(n.y), nr = n.r * K;
+      var step = 4.2 * K;
+      for (var gy = -nr; gy <= nr; gy += step) {
+        for (var gx = -nr; gx <= nr; gx += step) {
           var jx = gx + (rand() - 0.5) * step, jy = gy + (rand() - 0.5) * step;
-          var dd = Math.sqrt(jx * jx + jy * jy) / n.r;
+          var dd = Math.sqrt(jx * jx + jy * jy) / nr;
           if (dd > 1) continue;
           if (rand() > 0.55 + 0.45 * (1 - dd * dd)) continue;
-          addPoint(n.x + jx, n.y + jy, n.c, (5.4 + rand() * 4.4) * (1.04 - 0.28 * dd), 1);
+          addPoint(nx + jx, ny + jy, n.c, (5.4 + rand() * 4.4) * (1.04 - 0.28 * dd), 1);
         }
       }
     });
     (def.edges || []).forEach(function (e) {
-      var x1 = e[0], y1 = e[1], x2 = e[2], y2 = e[3], c = e[4], w = e[5] || 0.72;
+      var x1 = mx(e[0]), y1 = my(e[1]), x2 = mx(e[2]), y2 = my(e[3]), c = e[4], w = e[5] || 0.72;
       var dx = x2 - x1, dy = y2 - y1, len = Math.sqrt(dx * dx + dy * dy) || 1;
       var ux = dx / len, uy = dy / len, nx = -uy, ny = ux;
       var n = Math.max(1, Math.round(len / 5));
@@ -837,8 +843,11 @@
       var th = currentTheme();
       var ink = sprites[th];
       var light = th === 'light';
-      ctx.setTransform(cw / LW, 0, 0, chh / LH, 0, 0);
-      ctx.clearRect(0, 0, LW, LH);
+      var sc = Math.min(cw / LW, chh / LH);
+      var ox = (cw - LW * sc) / 2, oy = (chh - LH * sc) / 2;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, cw, chh);
+      ctx.setTransform(sc, 0, 0, sc, ox, oy);
       ctx.globalCompositeOperation = light ? 'source-over' : 'lighter';
       ctx.globalAlpha = 1;
       var a = t * TAU / DURATION;

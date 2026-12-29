@@ -729,6 +729,8 @@ h2 {
   --stage-dot-active: #32f1d7;
 }
 
+#research { overflow-x: clip; }
+
 .showcase-stage {
   --stage-h: min(58vh, 484px);
   position: sticky;
@@ -737,10 +739,18 @@ h2 {
      tam hizalanır. */
   top: calc(50vh - var(--stage-h) * 0.5);
   height: var(--stage-h);
-  /* Kenarları görünmeyen yumuşak hale: closest-side → dikdörtgen sınırına
-     ulaşmadan şeffaflığa karışır, çerçeve/köşe görünmez. */
-  background: var(--stage-halo);
+  background: none;
   isolation: isolate;
+}
+/* Şeklin çevresindeki hale sahnenin dışına taşar; kenarı görünmeden
+   şeffaflığa karıştığı için çerçeve hissi oluşmaz. */
+.showcase-stage::before {
+  content: "";
+  position: absolute;
+  inset: -18% -14%;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--stage-halo);
 }
 .stage-slide {
   position: absolute;
@@ -1424,6 +1434,7 @@ h2 {
     z-index: 6;
     margin-bottom: var(--space-5);
   }
+  .showcase-stage::before { inset: -8% -8%; }
   .stage-shape { inset: 6px 4px 64px; width: calc(100% - 8px); height: calc(100% - 70px); }
   .showcase-steps { display: block; }
   .research-step { min-height: 0; padding: var(--space-6) 0; opacity: 1; }

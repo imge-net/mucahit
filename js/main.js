@@ -804,7 +804,7 @@
     function addPoint(x, y, c, s, w) {
       points.push({
         x: x - CX, y: y - CY, c: c, s: s * K, w: w,
-        a: rand() * TAU, r: 229 + rand() * 106,
+        a: rand() * TAU, r: 260 + rand() * 140,
         z: (rand() - 0.5) * 45, phase: rand(),
         delay: 0.54 * Math.min(1, Math.max(0, (y - 100) / 480)) + 0.46 * rand()
       });
@@ -860,11 +860,11 @@
       // Parçacıklar: saçılmış yörüngeden hedefe yaklaşıp grafı kurar, sonra dağılır
       for (var n = 0; n < points.length; n++) {
         var p = points[n];
-        var f = ease((t - 0.12 - 1.58 * p.delay) / 1.56) * (1 - ease((t - HOLD - 1.38 * p.phase) / 1.58));
+        var f = ease((t - 0.08 - 1.15 * p.delay) / 1.25) * (1 - ease((t - HOLD - 1.38 * p.phase) / 1.58));
         var u2 = p.a + a * 2 + p.r * 0.011;
         var b2 = 1.2 * Math.sin(u2 * 2 + a) + p.phase * 5;
         var r2 = p.r + 25 * Math.cos(b2), v2 = r2 * Math.sin(u2);
-        var ox = r2 * Math.cos(u2), oy = v2 * 0.86 + 53 * Math.cos(b2 + u2), oz = 117 * Math.sin(u2) + 65 * Math.sin(b2);
+        var ox = r2 * Math.cos(u2), oy = (v2 * 0.86 + 53 * Math.cos(b2 + u2)) * 0.8, oz = 117 * Math.sin(u2) + 65 * Math.sin(b2);
         var theta = 0.15 * Math.sin(a * 2);
         var tx = p.x * Math.cos(theta) + p.z * Math.sin(theta);
         var tz = p.z * Math.cos(theta) - p.x * Math.sin(theta);

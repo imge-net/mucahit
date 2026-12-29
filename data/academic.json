@@ -2364,11 +2364,11 @@
  ],
  "infrastructure": [
   {
-   "id": "dgx-spark",
+   "id": "gpu-compute",
    "icon": "fa-solid fa-microchip",
    "title": {
-    "en": "NVIDIA DGX Spark-based AI computing",
-    "tr": "NVIDIA DGX Spark tabanlı yapay zekâ hesaplama"
+    "en": "GPU-accelerated AI computing environment",
+    "tr": "GPU destekli yapay zekâ hesaplama ortamı"
    },
    "desc": {
     "en": "Local GPU-capable compute environment used for model training, inference and large language model experiments.",
@@ -2388,15 +2388,15 @@
    }
   },
   {
-   "id": "apple-silicon",
+   "id": "local-ai",
    "icon": "fa-solid fa-laptop",
    "title": {
-    "en": "Apple Silicon-based local AI research",
-    "tr": "Apple Silicon tabanlı yerel yapay zekâ araştırmaları"
+    "en": "Local and on-device AI research",
+    "tr": "Yerel ve cihaz üzeri yapay zekâ araştırmaları"
    },
    "desc": {
-    "en": "Local experimentation with on-device models, quantization and efficiency-oriented evaluation on Apple Silicon hardware.",
-    "tr": "Apple Silicon donanımında cihaz üzeri modeller, kuantizasyon ve verimlilik odaklı değerlendirme ile yerel deneyler."
+    "en": "Local experimentation with on-device models, quantization and efficiency-oriented evaluation.",
+    "tr": "Cihaz üzeri modeller, kuantizasyon ve verimlilik odaklı değerlendirme ile yerel deneyler."
    }
   },
   {

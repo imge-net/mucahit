@@ -83,7 +83,7 @@ Her araştırma projesinde: ad, proje no, destekçi/program, görev, başlangı�
 Her kartta tür, başlık, yazarlar, yayımcı, yıl, DOI/URL, kısa açıklama, anahtar kelimeler, kalıcı bağlantı. Lisans/sürüm bilgisi veri kaynağında doğrulanamadığı için gösterilmedi (DOI sayfasına yönlendirilir) — raporda eksik olarak işaretlendi. Kod/veri/DOI uydurulmadı; tümü OpenAlex/GitHub kayıtlarından.
 
 ### 3.8 Araştırma altyapısı
-Research altında “Research & Computing Infrastructure” (6 kapasite: NVIDIA DGX Spark tabanlı yapay zekâ hesaplama; dağıtık deney ortamları; Apple Silicon tabanlı yerel araştırmalar; LLM değerlendirme; otomatik deney/benchmark; yeniden üretilebilir ortamlar). Donanım sayısı/kapasite iddiası yok; “kişisel araştırma altyapısı, resmî üniversite laboratuvarı değildir” uyarısı görünür.
+Research altında “Research & Computing Infrastructure” (6 kapasite: GPU destekli yapay zekâ hesaplama ortamı; dağıtık deney ortamları; yerel ve cihaz üzeri yapay zekâ araştırmaları; LLM değerlendirme; otomatik deney/benchmark; yeniden üretilebilir ortamlar). Donanım markası, adı veya sayısı belirtilmez; “kişisel araştırma altyapısı, resmî üniversite laboratuvarı değildir” uyarısı görünür.
 
 ### 3.9 Akademik faaliyetler
 `#activities`: Editörlük (Journal of Computer Science — Editörler Kurulu, 2025–2026), Kongre (9. IDAP 2025 — Düzenleme Kurul Üyesi), Hakemlik (7 dergi; yalnızca dergi/ISSN/dönem/indeks — gizli hakemlik bilgisi yok), Uluslararası Çalışma Grupları (COST CA18232 WG4; COST CA24121). Veri bulunmayan kategoriler (Invited Talks, Seminars, Awards, Professional Memberships, Scientific Committees) gösterilmedi.
